@@ -1,0 +1,1158 @@
+{
+ "style": "2.5d_cartoon",
+ "fps": 24,
+ "format": "16:9",
+ "renderScale": 0.6,
+ "captions": true,
+ "music": {
+  "bpm": 112,
+  "key": "A"
+ },
+ "notes": "IMAGINA SÓ: what if you got 3% FASTER every day? Bright Brazil Z toon look in 16:9 (the imagina-tamanho world): Tuco goes from 4 km/h (the grandma passes him) to the speed camera (day 100), the cheetah, the bullet train, the sound barrier, a rifle bullet, orbit (day 300), the Moon and, on day 365, rings around the Earth at 188 000 km/h; then the light limit and the lesson of compound growth. HUD: day + speed. Shot list in tools/make-scenes.py.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "object",
+   "mood": "wonder",
+   "keys": [
+    {
+     "id": "h",
+     "at": 9,
+     "sfx": "whoosh",
+     "t": 3.295
+    }
+   ],
+   "title": " ",
+   "t0": 0,
+   "t1": 4.826
+  },
+  {
+   "id": "hook2",
+   "from": 14,
+   "type": "object",
+   "mood": "playful",
+   "keys": [
+    {
+     "id": "p",
+     "at": 22,
+     "sfx": "pop",
+     "t": 6.895
+    }
+   ],
+   "title": " ",
+   "t0": 4.826,
+   "t1": 9.216
+  },
+  {
+   "id": "tease1",
+   "from": 27,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 9.216,
+   "t1": 12.661
+  },
+  {
+   "id": "tease2",
+   "from": 38,
+   "type": "object",
+   "mood": "energetic",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "f",
+     "at": 42,
+     "sfx": "click",
+     "t": 13.513
+    }
+   ],
+   "title": " ",
+   "t0": 12.661,
+   "t1": 14.492
+  },
+  {
+   "id": "tease3",
+   "from": 45,
+   "type": "object",
+   "mood": "wonder",
+   "keys": [
+    {
+     "id": "r",
+     "at": 54,
+     "sfx": "whoosh",
+     "t": 17.233
+    }
+   ],
+   "title": " ",
+   "t0": 14.492,
+   "t1": 20.635
+  },
+  {
+   "id": "math",
+   "from": 63,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "m",
+     "at": 84,
+     "sfx": "impact",
+     "t": 26.441
+    }
+   ],
+   "title": " ",
+   "t0": 20.635,
+   "t1": 28.481
+  },
+  {
+   "id": "guess",
+   "from": 87,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "v",
+     "at": 103,
+     "sfx": "pop",
+     "t": 34.188
+    }
+   ],
+   "title": " ",
+   "t0": 28.481,
+   "t1": 35.698
+  },
+  {
+   "id": "day1",
+   "from": 106,
+   "type": "object",
+   "mood": "calm",
+   "delay": -0.4,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 35.698,
+   "t1": 45.542
+  },
+  {
+   "id": "vovo",
+   "from": 130,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 45.542,
+   "t1": 48.652
+  },
+  {
+   "id": "passed",
+   "from": 137,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "p",
+     "at": 147,
+     "sfx": "whoosh",
+     "t": 52.008
+    }
+   ],
+   "title": " ",
+   "t0": 48.652,
+   "t1": 53.485
+  },
+  {
+   "id": "day10",
+   "from": 151,
+   "type": "object",
+   "mood": "calm",
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 53.485,
+   "t1": 59.467
+  },
+  {
+   "id": "compound",
+   "from": 167,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.3,
+   "keys": [
+    {
+     "id": "s",
+     "at": 178,
+     "sfx": "pop",
+     "t": 62.613
+    },
+    {
+     "id": "m",
+     "at": 180,
+     "sfx": "impact",
+     "t": 63.217
+    }
+   ],
+   "title": " ",
+   "t0": 59.467,
+   "t1": 68.5
+  },
+  {
+   "id": "double",
+   "from": 199,
+   "type": "object",
+   "mood": "curious",
+   "keys": [
+    {
+     "id": "d",
+     "at": 207,
+     "sfx": "pop",
+     "t": 70.495
+    }
+   ],
+   "title": " ",
+   "t0": 68.5,
+   "t1": 74.445
+  },
+  {
+   "id": "day24",
+   "from": 220,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.4,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 74.445,
+   "t1": 82.993
+  },
+  {
+   "id": "gate",
+   "from": 242,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 82.993,
+   "t1": 87.269
+  },
+  {
+   "id": "day47",
+   "from": 251,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.4,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "m",
+     "at": 267,
+     "sfx": "pop",
+     "t": 93.205
+    }
+   ],
+   "title": " ",
+   "t0": 87.269,
+   "t1": 97.928
+  },
+  {
+   "id": "bike",
+   "from": 280,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 97.928,
+   "t1": 108.334
+  },
+  {
+   "id": "day82",
+   "from": 290,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.4,
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "r",
+     "at": 308,
+     "sfx": "impact",
+     "t": 113.854
+    }
+   ],
+   "title": " ",
+   "t0": 108.334,
+   "t1": 117.458
+  },
+  {
+   "id": "hundred",
+   "from": 320,
+   "type": "object",
+   "mood": "energetic",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "s",
+     "at": 326,
+     "sfx": "impact",
+     "t": 118.872
+    }
+   ],
+   "title": " ",
+   "t0": 117.458,
+   "t1": 120.954
+  },
+  {
+   "id": "shoes",
+   "from": 330,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "c",
+     "at": 338,
+     "sfx": "pop",
+     "t": 123.668
+    },
+    {
+     "id": "p",
+     "at": 359,
+     "sfx": "pop",
+     "t": 130.288
+    }
+   ],
+   "title": " ",
+   "t0": 120.954,
+   "t1": 132.212
+  },
+  {
+   "id": "day100",
+   "from": 364,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.4,
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "l",
+     "at": 382,
+     "sfx": "pop",
+     "t": 137.475
+    }
+   ],
+   "title": " ",
+   "t0": 132.212,
+   "t1": 139.075
+  },
+  {
+   "id": "radar",
+   "from": 385,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "f",
+     "at": 385,
+     "sfx": "click",
+     "t": 139.275
+    },
+    {
+     "id": "m",
+     "at": 391,
+     "sfx": "impact",
+     "t": 141.502
+    }
+   ],
+   "title": " ",
+   "t0": 139.075,
+   "t1": 145.765
+  },
+  {
+   "id": "multa",
+   "from": 401,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 145.765,
+   "t1": 149.594
+  },
+  {
+   "id": "cheetah",
+   "from": 414,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.4,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "g",
+     "at": 429,
+     "sfx": "pop",
+     "t": 155.301
+    }
+   ],
+   "title": " ",
+   "t0": 149.594,
+   "t1": 158.157
+  },
+  {
+   "id": "tired",
+   "from": 436,
+   "type": "object",
+   "mood": "playful",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "s",
+     "at": 441,
+     "sfx": "pop",
+     "t": 159.906
+    }
+   ],
+   "title": " ",
+   "t0": 158.157,
+   "t1": 163.877
+  },
+  {
+   "id": "food",
+   "from": 449,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "p",
+     "at": 465,
+     "sfx": "pop",
+     "t": 168.882
+    },
+    {
+     "id": "g",
+     "at": 476,
+     "sfx": "pop",
+     "t": 171.879
+    }
+   ],
+   "title": " ",
+   "t0": 163.877,
+   "t1": 173.297
+  },
+  {
+   "id": "day150",
+   "from": 478,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.4,
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "f",
+     "at": 492,
+     "sfx": "whoosh",
+     "t": 179.311
+    },
+    {
+     "id": "t",
+     "at": 500,
+     "sfx": "whoosh",
+     "t": 181.892
+    }
+   ],
+   "title": " ",
+   "t0": 173.297,
+   "t1": 183.85
+  },
+  {
+   "id": "wind",
+   "from": 503,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "m",
+     "at": 528,
+     "sfx": "hit",
+     "t": 191.113
+    },
+    {
+     "id": "g",
+     "at": 539,
+     "sfx": "pop",
+     "t": 194.547
+    }
+   ],
+   "title": " ",
+   "t0": 183.85,
+   "t1": 197.453
+  },
+  {
+   "id": "curve",
+   "from": 546,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "t",
+     "at": 574,
+     "sfx": "whoosh",
+     "t": 205.344
+    }
+   ],
+   "title": " ",
+   "t0": 197.453,
+   "t1": 207.375
+  },
+  {
+   "id": "wall",
+   "from": 578,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 207.375,
+   "t1": 210.596
+  },
+  {
+   "id": "sorry",
+   "from": 585,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 210.596,
+   "t1": 214.582
+  },
+  {
+   "id": "day185",
+   "from": 594,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.4,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "w",
+     "at": 618,
+     "sfx": "pop",
+     "t": 221.907
+    }
+   ],
+   "title": " ",
+   "t0": 214.582,
+   "t1": 226.075
+  },
+  {
+   "id": "sound",
+   "from": 631,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.4,
+   "keys": [
+    {
+     "id": "s",
+     "at": 657,
+     "sfx": "sting",
+     "t": 235.052
+    }
+   ],
+   "title": " ",
+   "t0": 226.075,
+   "t1": 236.195
+  },
+  {
+   "id": "boom",
+   "from": 659,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "w",
+     "at": 671,
+     "sfx": "riser",
+     "t": 239.917
+    },
+    {
+     "id": "b",
+     "at": 680,
+     "sfx": "boom",
+     "t": 243.069
+    }
+   ],
+   "title": " ",
+   "t0": 236.195,
+   "t1": 248.796
+  },
+  {
+   "id": "echo",
+   "from": 697,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "r",
+     "at": 703,
+     "sfx": "whoosh",
+     "t": 250.684
+    },
+    {
+     "id": "o",
+     "at": 723,
+     "sfx": "pop",
+     "t": 258.114
+    }
+   ],
+   "title": " ",
+   "t0": 248.796,
+   "t1": 259.489
+  },
+  {
+   "id": "biel3",
+   "from": 725,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 259.489,
+   "t1": 262.966
+  },
+  {
+   "id": "bullet",
+   "from": 731,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.4,
+   "keys": [
+    {
+     "id": "b",
+     "at": 755,
+     "sfx": "whoosh",
+     "t": 271.737
+    },
+    {
+     "id": "a",
+     "at": 759,
+     "sfx": "pop",
+     "t": 272.959
+    }
+   ],
+   "title": " ",
+   "t0": 262.966,
+   "t1": 274.514
+  },
+  {
+   "id": "meteor",
+   "from": 761,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "f",
+     "at": 791,
+     "sfx": "hit",
+     "t": 284.425
+    },
+    {
+     "id": "m",
+     "at": 794,
+     "sfx": "riser",
+     "t": 285.601
+    }
+   ],
+   "title": " ",
+   "t0": 274.514,
+   "t1": 287.809
+  },
+  {
+   "id": "news",
+   "from": 798,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "crowd"
+   ],
+   "title": " ",
+   "t0": 287.809,
+   "t1": 296.382
+  },
+  {
+   "id": "suit",
+   "from": 822,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "s",
+     "at": 829,
+     "sfx": "pop",
+     "t": 298.839
+    }
+   ],
+   "title": " ",
+   "t0": 296.382,
+   "t1": 309.456
+  },
+  {
+   "id": "brazil",
+   "from": 860,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.4,
+   "keys": [
+    {
+     "id": "l",
+     "at": 877,
+     "sfx": "whoosh",
+     "t": 315.981
+    }
+   ],
+   "title": " ",
+   "t0": 309.456,
+   "t1": 318.486
+  },
+  {
+   "id": "japan",
+   "from": 884,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.4,
+   "keys": [
+    {
+     "id": "j",
+     "at": 901,
+     "sfx": "pop",
+     "t": 323.977
+    }
+   ],
+   "title": " ",
+   "t0": 318.486,
+   "t1": 327.963
+  },
+  {
+   "id": "hashi",
+   "from": 914,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 327.963,
+   "t1": 331.41
+  },
+  {
+   "id": "round",
+   "from": 920,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "c",
+     "at": 940,
+     "sfx": "whoosh",
+     "t": 337.891
+    }
+   ],
+   "title": " ",
+   "t0": 331.41,
+   "t1": 339.658
+  },
+  {
+   "id": "orbit",
+   "from": 944,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.4,
+   "keys": [
+    {
+     "id": "o",
+     "at": 983,
+     "sfx": "riser",
+     "t": 353.693
+    }
+   ],
+   "title": " ",
+   "t0": 339.658,
+   "t1": 355.971
+  },
+  {
+   "id": "sunsets",
+   "from": 988,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.3,
+   "keys": [
+    {
+     "id": "s",
+     "at": 1006,
+     "sfx": "pop",
+     "t": 362.532
+    }
+   ],
+   "title": " ",
+   "t0": 355.971,
+   "t1": 365.221
+  },
+  {
+   "id": "callhome",
+   "from": 1012,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 365.221,
+   "t1": 369.528
+  },
+  {
+   "id": "escape",
+   "from": 1025,
+   "type": "object",
+   "mood": "epic",
+   "delay": -0.4,
+   "keys": [
+    {
+     "id": "j",
+     "at": 1043,
+     "sfx": "whoosh",
+     "t": 382.303
+    }
+   ],
+   "title": " ",
+   "t0": 369.528,
+   "t1": 394.295
+  },
+  {
+   "id": "moon",
+   "from": 1060,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.4,
+   "keys": [
+    {
+     "id": "l",
+     "at": 1075,
+     "sfx": "pop",
+     "t": 399.145
+    }
+   ],
+   "title": " ",
+   "t0": 394.295,
+   "t1": 405.995
+  },
+  {
+   "id": "day365",
+   "from": 1097,
+   "type": "object",
+   "mood": "epic",
+   "delay": -0.4,
+   "keys": [
+    {
+     "id": "d",
+     "at": 1097,
+     "dt": 0.1,
+     "sfx": "impact",
+     "t": 406.495
+    }
+   ],
+   "title": " ",
+   "t0": 405.995,
+   "t1": 411.632
+  },
+  {
+   "id": "lap",
+   "from": 1114,
+   "type": "object",
+   "mood": "triumphant",
+   "delay": -0.3,
+   "keys": [
+    {
+     "id": "m",
+     "at": 1136,
+     "sfx": "pop",
+     "t": 417.924
+    },
+    {
+     "id": "l",
+     "at": 1143,
+     "sfx": "pop",
+     "t": 419.743
+    }
+   ],
+   "title": " ",
+   "t0": 411.632,
+   "t1": 420.556
+  },
+  {
+   "id": "fastest",
+   "from": 1146,
+   "type": "object",
+   "mood": "triumphant",
+   "title": " ",
+   "t0": 420.556,
+   "t1": 423.518
+  },
+  {
+   "id": "probe",
+   "from": 1155,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.3,
+   "keys": [
+    {
+     "id": "p",
+     "at": 1165,
+     "sfx": "whoosh",
+     "t": 426.677
+    }
+   ],
+   "title": " ",
+   "t0": 423.518,
+   "t1": 429.691
+  },
+  {
+   "id": "light",
+   "from": 1174,
+   "type": "object",
+   "mood": "epic",
+   "keys": [
+    {
+     "id": "l",
+     "at": 1185,
+     "sfx": "riser",
+     "t": 432.935
+    }
+   ],
+   "title": " ",
+   "t0": 429.691,
+   "t1": 434.587
+  },
+  {
+   "id": "limit",
+   "from": 1188,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.3,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "n",
+     "at": 1192,
+     "sfx": "impact",
+     "t": 435.906
+    }
+   ],
+   "title": " ",
+   "t0": 434.587,
+   "t1": 447.421
+  },
+  {
+   "id": "lesson",
+   "from": 1225,
+   "type": "object",
+   "mood": "calm",
+   "delay": -0.4,
+   "keys": [
+    {
+     "id": "x",
+     "at": 1236,
+     "sfx": "impact",
+     "t": 451.095
+    },
+    {
+     "id": "a",
+     "at": 1263,
+     "sfx": "pop",
+     "t": 458.632
+    },
+    {
+     "id": "b",
+     "at": 1265,
+     "sfx": "pop",
+     "t": 459.292
+    },
+    {
+     "id": "c",
+     "at": 1268,
+     "sfx": "pop",
+     "t": 460.079
+    }
+   ],
+   "title": " ",
+   "t0": 447.421,
+   "t1": 462.2
+  },
+  {
+   "id": "onepct",
+   "from": 1272,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "x",
+     "at": 1283,
+     "sfx": "impact",
+     "t": 465.844
+    }
+   ],
+   "title": " ",
+   "t0": 462.2,
+   "t1": 469.562
+  },
+  {
+   "id": "ask",
+   "from": 1290,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "a",
+     "at": 1299,
+     "sfx": "pop",
+     "t": 471.951
+    },
+    {
+     "id": "b",
+     "at": 1306,
+     "sfx": "pop",
+     "t": 473.918
+    },
+    {
+     "id": "c",
+     "at": 1317,
+     "sfx": "pop",
+     "t": 476.993
+    }
+   ],
+   "title": " ",
+   "t0": 469.562,
+   "t1": 479.799
+  },
+  {
+   "id": "sub",
+   "from": 1323,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "i",
+     "at": 1325,
+     "sfx": "impact",
+     "t": 480.295
+    }
+   ],
+   "title": " ",
+   "t0": 479.799,
+   "t1": 485.636
+  },
+  {
+   "id": "endcard",
+   "from": 1341,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "w",
+     "at": 1341,
+     "sfx": "whoosh",
+     "t": 485.836
+    }
+   ],
+   "title": " ",
+   "t0": 485.636,
+   "t1": 497.414
+  }
+ ],
+ "duration": 497.414
+}
