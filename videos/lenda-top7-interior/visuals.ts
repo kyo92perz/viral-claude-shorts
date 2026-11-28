@@ -1,5 +1,5 @@
 // <lines>
-const T7_LINES = [{"who": "t7_narr", "t0": 0.3, "t1": 5.035}, {"who": "t7_narr", "t0": 5.535, "t1": 12.697}, {"who": "t7_narr", "t0": 13.197, "t1": 20.286}, {"who": "t7_narr", "t0": 20.786, "t1": 27.597}, {"who": "t7_narr", "t0": 28.097, "t1": 34.618}, {"who": "t7_narr", "t0": 35.118, "t1": 41.671}, {"who": "t7_narr", "t0": 42.171, "t1": 48.736}, {"who": "t7_narr", "t0": 49.236, "t1": 57.215}, {"who": "t7_narr", "t0": 58.115, "t1": 62.321}];
+const T7_LINES = [{"who": "t7_narr", "t0": 0.3, "t1": 5.035}, {"who": "t7_narr", "t0": 5.535, "t1": 9.527}, {"who": "t7_narr", "t0": 10.027, "t1": 17.188}, {"who": "t7_narr", "t0": 17.688, "t1": 23.008}, {"who": "t7_narr", "t0": 23.508, "t1": 30.597}, {"who": "t7_narr", "t0": 31.097, "t1": 37.4}, {"who": "t7_narr", "t0": 37.9, "t1": 44.711}, {"who": "t7_narr", "t0": 45.211, "t1": 49.054}, {"who": "t7_narr", "t0": 49.554, "t1": 56.074}, {"who": "t7_narr", "t0": 56.574, "t1": 61.523}, {"who": "t7_narr", "t0": 62.023, "t1": 68.576}, {"who": "t7_narr", "t0": 69.076, "t1": 72.56}, {"who": "t7_narr", "t0": 73.06, "t1": 79.625}, {"who": "t7_narr", "t0": 80.125, "t1": 87.133}, {"who": "t7_narr", "t0": 87.633, "t1": 91.919}, {"who": "t7_narr", "t0": 92.419, "t1": 97.357}, {"who": "t7_narr", "t0": 98.257, "t1": 102.463}];
 // </lines>
 // =====================================================================
 //  AS 7 LENDAS MAIS PERIGOSAS DO INTERIOR: the shots. Cast and sets reused in world.ts; shot list in tools/make-scenes.py.
@@ -61,6 +61,34 @@ defineVisuals({
   a1: { bg: '#060c14', html: () => bzShot(`${maJungle()}${maGiant('mapi', 540, 1750, 1.0)}`, `${t7Say('bc', 'BOCA NA BARRIGA', 540, 380, -3, BZ.red, '#fff', 84)}${bzFlash('fl2', '#ff2a1a')}${bzVignette(0.7)}`),
     anim(tl, s, K, $) { maSway(tl, $('#mapi'), s.t0, s.t1); tl.fromTo($('#cam'), { scale: 1.7, svgOrigin: '540 560' }, { scale: 1.9, duration: K('b') - s.t0, ease: 'none' }, s.t0);
       tl.set($('#cam'), { scale: 1.6, svgOrigin: '540 1250' }, K('b')); maMouth(tl, $('#mapi'), K('b')); tl.set($('#bc'), { opacity: 0 }, s.t0); bzShow(tl, $('#bc'), K('b')); bzHit(tl, $('#fl2'), K('b'), 0.3); } },
+  // ---------------- the extra beats (1:40-2:00 cut)
+  h2: { bg: '#060a18', html: () => bzShot(`${t7Porch()}${t7AllEyes()}`, `${t7Say('s71', 'DO Nº 7 AO Nº 1', 540, 380, -4, '#fff', BZ.ink, 96)}${t7Say('q1', 'O Nº 1 NINGUÉM CONHECE', 540, 1600, 3, BZ.red, '#fff', 70)}${bzVignette(0.7)}`),
+    anim(tl, s, K, $) { tl.set($('#s71') + ', ' + $('#q1'), { opacity: 0 }, s.t0); bzShow(tl, $('#s71'), K('s')); bzShow(tl, $('#q1'), K('u')); for (let i = 0; i < 7; i++) tl.to($('#ey' + i), { opacity: 0.3, duration: 0.1, yoyo: true, repeat: 1 }, s.t0 + 0.5 + i * 0.3);
+      bzPush(tl, $('#cam'), s.t0, s.t1, 1.15, 1.3, 540, 1100); } },
+  b7: { bg: '#060a18', html: () => bzShot(`${psRoad(true)}<g id="ln">${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => psPig('l' + i, 40 + i * 130, 1680 + (i % 2) * 20, 0.45, i === 7)).join('')}</g>`, `${t7Say('oi', '8?!', 860, 900, 8, BZ.red, '#fff', 150)}${bzFlash('fl2', '#ff2a1a')}${bzVignette(0.75)}`),
+    anim(tl, s, K, $) { tl.fromTo($('#ln'), { x: -900 }, { x: 0, duration: K('o') - s.t0, ease: 'none' }, s.t0); for (let i = 0; i < 8; i++) psTrot(tl, $('#l' + i), s.t0, s.t1, 0.12);
+      tl.set($('#l7'), { opacity: 0 }, s.t0); tl.to($('#l7'), { opacity: 1, duration: 0.15 }, K('o') - 0.3); tl.set($('#oi'), { opacity: 0 }, s.t0); bzShow(tl, $('#oi'), K('o')); bzHit(tl, $('#fl2'), K('o'), 0.3); bzShake(tl, $('#cam'), K('c'), s.t1, 8); } },
+  b6: { bg: '#0f1530', html: () => bzShot(`${muSquare(1)}${muPrints()}<g id="run">${muMula('mula', 540, 1800, 1.0)}</g>`, `${t7Say('gl', 'ATÉ O GALO CANTAR', 540, 380, -3, '#fff', BZ.ink, 80)}${bzVignette(0.7)}`),
+    anim(tl, s, K, $) { muGallop(tl, $('#mula'), s.t0, s.t1, 0.18); muFlicker(tl, $('#mula'), s.t0, s.t1); tl.fromTo($('#run'), { x: 800 }, { x: -800, duration: s.t1 - s.t0, ease: 'none' }, s.t0);
+      for (let i = 0; i < 6; i++) tl.to($('#hp' + i), { opacity: 1, duration: 0.2 }, K('v') + i * 0.25); tl.set($('#gl'), { opacity: 0 }, s.t0); bzShow(tl, $('#gl'), K('g')); } },
+  b5a: { bg: '#5a3e2a', html: () => bzShot(`${mtRoom()}${mtChar('matinta', 540, 1700, 1.2)}`, `${t7Say('dd', 'DE DIA...', 540, 380, -3, '#fff', BZ.ink, 90)}${bzVignette(0.5)}`),
+    anim(tl, s, K, $) { bzFace(tl, $('#matinta'), s.t0, 'dot', 'smile'); bzBlink(tl, $('#matinta'), s.t0, s.t1); tl.set($('#dd'), { opacity: 0 }, s.t0); bzShow(tl, $('#dd'), s.t0 + 0.2); bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.1, 540, 900); } },
+  b5b: { bg: '#070b1c', html: () => bzShot(`${mtHouse()}${mtBird('bd', 540, 770, 1.0)}`, `${t7Say('dn', '...DE NOITE', 540, 380, -3, BZ.red, '#fff', 90)}${bzVignette(0.7)}`),
+    anim(tl, s, K, $) { tl.from($('#bd'), { opacity: 0, scale: 0.4, svgOrigin: '540 770', duration: 0.4 }, K('p')); tl.set($('#dn'), { opacity: 0 }, s.t0); bzShow(tl, $('#dn'), s.t0 + 0.2); bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.25, 540, 780); } },
+  b4a: { bg: '#1e2a48', html: () => bzShot(`${piRoofs()}${piPis(540, 1160, 0.9)}`, bzVignette(0.7)),
+    anim(tl, s, K, $) { bzFace(tl, $('#pis'), s.t0, 'glow', 'fangs'); bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.2, 540, 900); } },
+  b4b: { bg: '#1e2a48', html: () => bzShot(`${piKitchen()}${piTable()}${piVo(540, 1720, 1.6)}`, `${t7Say('jt', 'DEPOIS DA JANTA...', 540, 380, -3, '#fff', BZ.ink, 80)}${bzVignette(0.6)}`),
+    anim(tl, s, K, $) { bzFace(tl, $('#vo'), s.t0, 'half', 'frown'); bzBlink(tl, $('#vo'), s.t0, s.t1); bzPose(tl, $('#vo'), K('d'), { aR: -120 }, 0.25); tl.set($('#jt'), { opacity: 0 }, s.t0); bzShow(tl, $('#jt'), K('j')); bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.12, 540, 900); } },
+  b3: { bg: '#0f1530', html: () => bzShot(`${loCross()}<g id="rl">${loLobo(540, 1700, 1.1)}</g>`, `${t7Say('ec', 'NA ENCRUZILHADA', 540, 380, -3, '#fff', BZ.ink, 84)}${bzVignette(0.7)}`),
+    anim(tl, s, K, $) { bzFace(tl, $('#lobo'), s.t0, 'glow', 'fangs'); tl.set($('#ec'), { opacity: 0 }, s.t0); bzShow(tl, $('#ec'), K('c'));
+      tl.to($('#rl'), { rotation: 80, svgOrigin: '540 1700', duration: 0.35, yoyo: true, repeat: 3, ease: 'sine.inOut' }, K('e')); bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.12, 540, 1300); } },
+  b2a: { bg: '#0f1530', html: () => bzShot(`${csNight()}${csRoad()}${csTree('tree', 600, 1500, 1.3, true)}${csSeco(560, 1560, 1.0)}${bzFog(1520)}`, `${t7Say('nc', 'NEM O CÉU, NEM O INFERNO', 540, 380, -3, '#fff', BZ.ink, 66)}${bzVignette(0.75)}`),
+    anim(tl, s, K, $) { bzFace(tl, $('#seco'), s.t0, 'closed', 'flat'); bzFace(tl, $('#seco'), K('s'), 'angry', 'grin'); tl.set($('#nc'), { opacity: 0 }, s.t0); bzShow(tl, $('#nc'), s.t0 + 0.3); bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.15, 560, 1100); } },
+  b2b: { bg: '#0f1530', html: () => bzShot(`${csNight()}${csRoad()}<g id="sb">${csSeco(330, 1900, 2.0)}</g>${csTiao(560, 1950, 2.2)}${bzFog(1700)}`, `${t7Say('mo', 'UMA MÃO NO OMBRO', 540, 380, -3, BZ.red, '#fff', 80)}${bzFlash('fl2', '#fff')}${bzVignette(0.8)}`),
+    anim(tl, s, K, $) { bzFace(tl, $('#tiao'), s.t0, 'half', 'flat'); bzFace(tl, $('#seco'), s.t0, 'angry', 'grin'); tl.set($('#sb'), { opacity: 0 }, s.t0); tl.to($('#sb'), { opacity: 1, duration: 0.25 }, K('m') - 0.5);
+      bzFace(tl, $('#tiao'), K('m'), 'wide', 'o'); tl.set($('#mo'), { opacity: 0 }, s.t0); bzShow(tl, $('#mo'), K('m')); bzHit(tl, $('#fl2'), K('m'), 0.3); bzShake(tl, $('#cam'), K('m'), K('m') + 0.4, 8); } },
+  b1: { bg: '#060c14', html: () => bzShot(`${maJungle()}${maGiant('mapi', 540, 1850, 1.15)}`, `${t7Say('bl', 'BALA NÃO ENTRA', 540, 380, -3, '#fff', BZ.ink, 84)}${bzParticles('sp', 'spores', 20, [0, 600, 1080, 1700], 5)}${bzVignette(0.7)}`),
+    anim(tl, s, K, $) { maSway(tl, $('#mapi'), s.t0, s.t1); bzParticlesGo(tl, $('#sp'), 'spores', s.t0, s.t1); tl.set($('#bl'), { opacity: 0 }, s.t0); bzShow(tl, $('#bl'), K('b')); bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.1, 540, 1000); } },
   // ---------------- the silence: the jungle goes quiet and dark, one eye opens
   quiet: { bg: '#060c14', html: () => bzShot(`${maJungle()}<rect width="1080" height="1920" fill="#02040a" opacity="0.75"/>${t7Eyes('big', 540, 900, 22)}`, bzVignette(0.85)),
     anim(tl, s, K, $) { tl.fromTo($('#big'), { opacity: 0 }, { opacity: 1, duration: 0.5 }, K('s')); bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.2, 540, 900); } },
