@@ -1,0 +1,363 @@
+{
+ "lead": 0.3,
+ "tail": 8.0,
+ "lines": [
+  {
+   "id": "a01",
+   "who": "im_narr",
+   "text": "Imagina só: amanhã você acorda três por cento mais rápido. Só três por cento. E todo dia, de novo, você fica mais três por cento mais rápido.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "a02",
+   "who": "im_narr",
+   "text": "No dia um, a vovó da esquina passa você na calçada. No dia cem, o radar te multa. E no dia trezentos e sessenta e cinco, você dá a volta na Terra antes do café esfriar.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "a03",
+   "who": "im_narr",
+   "text": "E tudo aqui é com a conta de verdade. Três por cento por dia parece pouco, mas é a coisa mais perigosa da matemática.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "a04",
+   "who": "im_narr",
+   "text": "Chuta aqui nos comentários: em que dia você fica mais rápido que uma bala de fuzil? Valendo. Dia um.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "b01",
+   "who": "im_narr",
+   "text": "O Tuco anda a quatro quilômetros por hora, igual todo mundo. Mas hoje ele acordou com preguiça. Saiu pra padaria se arrastando, de chinelo.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "v01",
+   "who": "im_vo",
+   "text": "Com licença, meu filho. Tô com pressa.",
+   "pause": 0.9,
+   "emo": 0.7
+  },
+  {
+   "id": "b02",
+   "who": "im_narr",
+   "text": "E a dona Lurdes, oitenta e dois anos, de bengala, passou ele na calçada. No dia dois, ele já anda um pouquinho mais rápido. No dia dez, ninguém percebe nada.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "b03",
+   "who": "im_narr",
+   "text": "Mas aqui vem o segredo dos três por cento: eles não somam, eles multiplicam. Cada dia é três por cento mais rápido do que o dia anterior, que já era mais rápido. É o juro composto. E o juro composto dobra a sua velocidade a cada vinte e três dias, mais ou menos.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "c01",
+   "who": "im_narr",
+   "text": "Dia vinte e quatro. Oito quilômetros por hora. O Tuco agora anda tão rápido que todo mundo acha que ele tá atrasado.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "t01",
+   "who": "im_tuco",
+   "text": "Mãe, eu cheguei na escola antes do portão abrir!",
+   "pause": 0.9,
+   "emo": 0.85
+  },
+  {
+   "id": "c02",
+   "who": "im_narr",
+   "text": "Dia quarenta e sete. Dezesseis quilômetros por hora. Isso é a velocidade de um corredor de maratona. Só que o Tuco nem treinou. Ele está só indo comprar pão.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "k01",
+   "who": "im_biel",
+   "text": "Mano, espera! Eu tô de bicicleta e não te alcanço!",
+   "pause": 0.9,
+   "emo": 0.8
+  },
+  {
+   "id": "c03",
+   "who": "im_narr",
+   "text": "Dia oitenta e dois. Quarenta e quatro quilômetros por hora. Agora o Tuco é mais rápido que o homem mais rápido da história, no pico da corrida dos cem metros. Ele faz os cem metros em oito segundos, de chinelo.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "c04",
+   "who": "im_narr",
+   "text": "Mas tem um problema que ninguém pensou: o chinelo. A essa velocidade, cada passo esfrega a sola no chão com força. O chinelo dura uma manhã. O Tuco agora gasta um tênis por dia.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "d01",
+   "who": "im_narr",
+   "text": "Dia cem. Setenta e cinco quilômetros por hora. O Tuco sai correndo pela avenida, e a placa diz sessenta.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "d02",
+   "who": "im_narr",
+   "text": "Flash. O radar fotografa ele. Uma multa por excesso de velocidade, pra um menino a pé.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "m01",
+   "who": "im_mae",
+   "text": "Tuco! Chegou uma multa aqui no seu nome! Você não tem nem carro!",
+   "pause": 0.9,
+   "emo": 0.85
+  },
+  {
+   "id": "d03",
+   "who": "im_narr",
+   "text": "Dia cento e dez. Cem quilômetros por hora. Agora ele é mais rápido que um guepardo, o animal mais rápido da terra. E o guepardo só aguenta trinta segundos. O Tuco aguenta o dia inteiro.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "d04",
+   "who": "im_narr",
+   "text": "E a fome. Correr gasta energia, e correr rápido gasta muito mais. O Tuco agora come quinze pratos de comida por dia. A mãe dele já tem duas geladeiras.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "e01",
+   "who": "im_narr",
+   "text": "Dia cento e cinquenta. Trezentos e trinta quilômetros por hora. Quase um carro de Fórmula 1 na reta. Mais rápido que o trem-bala do Japão.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "e02",
+   "who": "im_narr",
+   "text": "E aqui o ar vira um problema. A trezentos e trinta por hora, o vento bate na cara dele mais forte que um furacão. Um mosquito no olho dói como uma pedrinha. O Tuco agora usa óculos de natação pra ir pra escola.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "e03",
+   "who": "im_narr",
+   "text": "E ele não pode mais virar a esquina. Pra fazer uma curva nessa velocidade, ele precisa de um espaço do tamanho de um campo de futebol. Senão ele sai voando pela tangente.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "k02",
+   "who": "im_biel",
+   "text": "Tuco, você atravessou o muro da escola!",
+   "pause": 0.9,
+   "emo": 0.8
+  },
+  {
+   "id": "t02",
+   "who": "im_tuco",
+   "text": "Desculpa! Eu freei! Só que eu freei demais tarde!",
+   "pause": 0.9,
+   "emo": 0.85
+  },
+  {
+   "id": "f01",
+   "who": "im_narr",
+   "text": "Dia cento e oitenta e cinco. Novecentos e vinte quilômetros por hora. A velocidade de um avião. O Tuco corre do lado da pista, dá tchau pro piloto, e chega no Nordeste antes do lanche do avião.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "f02",
+   "who": "im_narr",
+   "text": "Dia cento e noventa e cinco. Mil duzentos e trinta e seis quilômetros por hora. E aqui acontece uma coisa muito estranha: ele passa a velocidade do som.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "f03",
+   "who": "im_narr",
+   "text": "O ar na frente dele não consegue sair do caminho. Ele se amassa numa parede de pressão, e quando ela estoura: BUM. Um estrondo sônico. Toda vez que o Tuco sai de casa, as janelas da rua tremem.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "f04",
+   "who": "im_narr",
+   "text": "E o mais doido: se ele grita enquanto corre, ele chega antes do próprio grito. Ele fala oi pro Biel, e só um segundo depois o oi chega.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "k03",
+   "who": "im_biel",
+   "text": "Oi? Oi pra quem? Cadê você?",
+   "pause": 0.9,
+   "emo": 0.8
+  },
+  {
+   "id": "g01",
+   "who": "im_narr",
+   "text": "Dia duzentos e trinta. Três mil e quinhentos quilômetros por hora. A resposta do começo do vídeo: hoje o Tuco é mais rápido que uma bala de fuzil. Você acertou?",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "g02",
+   "who": "im_narr",
+   "text": "E agora o ar não só empurra, ele esquenta. Bater no ar a essa velocidade é como esfregar as mãos milhões de vezes por segundo. A roupa dele começa a soltar fumaça. Ele brilha, como um meteoro.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "r01",
+   "who": "im_rep",
+   "text": "Atenção: uma luz laranja atravessou o estado agora há pouco. Os cientistas dizem que não é um meteoro. É um menino de moletom vermelho.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "g03",
+   "who": "im_narr",
+   "text": "Então os cientistas fazem pra ele um moletom especial, do mesmo material que protege as naves quando voltam do espaço. E o Tuco vira o único menino do mundo que vai pra escola com um moletom de astronauta.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "h01",
+   "who": "im_narr",
+   "text": "Dia duzentos e sessenta. Oito mil e quatrocentos quilômetros por hora. O Tuco atravessa o Brasil inteiro, do Oiapoque ao Chuí, em meia hora.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "h02",
+   "who": "im_narr",
+   "text": "Dia duzentos e oitenta. Quinze mil quilômetros por hora. Ele toma café em casa, almoça um lámen no Japão e volta pro jantar. A mãe nem percebe que ele saiu.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "m02",
+   "who": "im_mae",
+   "text": "Tuco, onde você arrumou esses pauzinhos?",
+   "pause": 0.9,
+   "emo": 0.85
+  },
+  {
+   "id": "h03",
+   "who": "im_narr",
+   "text": "Mas tem um limite que ninguém esperava: a Terra é redonda. Quanto mais rápido você vai, mais o chão parece cair debaixo de você.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "i01",
+   "who": "im_narr",
+   "text": "Dia trezentos. Vinte e sete mil e seiscentos quilômetros por hora. É exatamente a velocidade da estação espacial. Nessa velocidade, o chão se curva na mesma medida em que você cai. O Tuco dá um passo, e o chão some. Ele entra em órbita.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "i02",
+   "who": "im_narr",
+   "text": "Ele fica dando voltas no planeta, como um satélite. Uma volta inteira a cada noventa minutos. Ele vê dezesseis pores do sol por dia.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "t03",
+   "who": "im_tuco",
+   "text": "Mãe! Eu tô passando em cima de casa de novo! Guarda o almoço!",
+   "pause": 0.9,
+   "emo": 0.85
+  },
+  {
+   "id": "i03",
+   "who": "im_narr",
+   "text": "Dia trezentos e catorze. Quarenta e um mil quilômetros por hora. A velocidade de escape. Se o Tuco pular agora, a gravidade da Terra não consegue mais puxar ele de volta. Ele nunca mais cai.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "i04",
+   "who": "im_narr",
+   "text": "Dia trezentos e trinta. Sessenta e sete mil quilômetros por hora. Ele vai até a Lua, que fica a trezentos e oitenta e quatro mil quilômetros, em menos de seis horas. Ida e volta antes do jantar.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "j01",
+   "who": "im_narr",
+   "text": "Dia trezentos e sessenta e cinco. Um ano. Cento e oitenta e oito mil quilômetros por hora.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "j02",
+   "who": "im_narr",
+   "text": "O Tuco que, um ano atrás, perdia corrida pra vovó da esquina, hoje dá uma volta inteira em torno da Terra em treze minutos. Ele vai até a Lua em duas horas. Ele é a pessoa mais rápida que já existiu.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "j03",
+   "who": "im_narr",
+   "text": "E se não parasse? No dia quatrocentos e nove, ele passa a sonda mais rápida já feita pela humanidade. E no dia seiscentos e cinquenta e oito, ele chegaria na velocidade da luz.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "j04",
+   "who": "im_narr",
+   "text": "Mas aí a física diz não. Perto da velocidade da luz, cada pedacinho a mais custa uma energia infinita. O tempo dele começa a passar mais devagar que o nosso. Nem o Tuco consegue passar desse limite.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "z01",
+   "who": "im_narr",
+   "text": "Agora, a parte mais importante. Três por cento por dia virou quarenta e sete mil vezes mais rápido em um ano. Isso não é mágica. É o que acontece com qualquer coisa que cresce um pouquinho todo dia: dinheiro, um vírus, ou você aprendendo uma coisa nova.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "z02",
+   "who": "im_narr",
+   "text": "Um por cento melhor por dia, em um ano, já é trinta e sete vezes melhor. Pensa nisso.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "z03",
+   "who": "im_narr",
+   "text": "E você? Em que dia você ia parar? No dia cem, pra fugir das multas? No dia trezentos, pra ver o mundo do espaço? Ou ia até a Lua? Escreve aqui nos comentários.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "z04",
+   "who": "im_narr",
+   "text": "E se inscreve no Imagina Só, que toda semana tem uma pergunta maluca com a conta de verdade.",
+   "pause": 0.9,
+   "emo": 0.6
+  },
+  {
+   "id": "t04",
+   "who": "im_tuco",
+   "text": "Vovó! Agora a senhora não me passa mais!",
+   "pause": 0.9,
+   "emo": 0.85
+  }
+ ]
+}

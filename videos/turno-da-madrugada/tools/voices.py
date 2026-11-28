@@ -127,6 +127,7 @@ VOICES = {
     "im_mae": ("pf_dora", 1.0, st(-0.5)),
     "im_ger": ("piper:cadu", 0.95, st(-1) + ",highpass=f=300,lowpass=f=3400"),
     "im_rep": ("pf_dora", 1.08, st(1.5) + ",equalizer=f=2500:t=q:w=1:g=2"),
+    "im_vo": ("pf_dora", 0.9, st(-3) + ",equalizer=f=200:t=q:w=1:g=-3,vibrato=f=5:d=0.15"),
     "ap_doc": ("piper:cadu", 0.92, st(-1) + ",highpass=f=200,lowpass=f=5000,aecho=0.6:0.4:40:0.15"),
     # LENDAS EP.13 O SACI: Lia (12, narra) e o vô Zé
     "sa_eu": ("pf_dora", 1.0, st(2) + ",equalizer=f=220:t=q:w=1:g=1.5"),
