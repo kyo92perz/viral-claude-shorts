@@ -1,0 +1,410 @@
+{
+ "lead": 0.3,
+ "tail": 8.0,
+ "lines": [
+  {
+   "id": "a01",
+   "who": "im_narr",
+   "text": "Imagina só: você acorda amanhã, pega o celular, e o seu saldo é zero. Zero reais. E não é só o seu. Todo o dinheiro do mundo sumiu, da noite pro dia.",
+   "pause": 0.8,
+   "emo": 0.6
+  },
+  {
+   "id": "a02",
+   "who": "im_narr",
+   "text": "No dia um, o banco não sabe o que aconteceu. No dia sete, o supermercado vira um campo de batalha. E no dia trinta, a cidade inteira tem uma regra nova.",
+   "pause": 0.8,
+   "emo": 0.6
+  },
+  {
+   "id": "a03",
+   "who": "im_narr",
+   "text": "E a parte mais estranha? O dinheiro sumiu, mas a comida, as casas, as fábricas e as pessoas continuam todas aqui. Então por que tudo desmorona?",
+   "pause": 0.8,
+   "emo": 0.6
+  },
+  {
+   "id": "a04",
+   "who": "im_narr",
+   "text": "Fica até o fim, porque a resposta muda o jeito que você olha pra uma nota de dez reais.",
+   "pause": 1.0
+  },
+  {
+   "id": "b01",
+   "who": "im_narr",
+   "text": "Esse é o Tuco. Hoje é dia de pagamento. Ele chega em casa, abre o aplicativo do banco e vê: dois mil, trezentos e quarenta e sete reais.",
+   "pause": 0.6
+  },
+  {
+   "id": "t01",
+   "who": "im_tuco",
+   "text": "Finalmente! Amanhã eu compro o tênis novo!",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "b02",
+   "who": "im_narr",
+   "text": "Ele guarda a carteira com cento e cinquenta reais em nota e vai dormir. Às três da manhã, no mundo inteiro, ao mesmo tempo, uma coisa acontece. Ninguém vê. Ninguém ouve.",
+   "pause": 1.0,
+   "emo": 0.6
+  },
+  {
+   "id": "c01",
+   "who": "im_narr",
+   "text": "Dia um. Seis e meia da manhã. O despertador toca.",
+   "pause": 0.6
+  },
+  {
+   "id": "t02",
+   "who": "im_tuco",
+   "text": "Saldo... zero? Zero vírgula zero zero?",
+   "pause": 0.5,
+   "emo": 0.7
+  },
+  {
+   "id": "c02",
+   "who": "im_narr",
+   "text": "Ele abre a carteira. Vazia. As notas sumiram também. Nem uma moedinha no fundo do bolso.",
+   "pause": 0.6
+  },
+  {
+   "id": "m01",
+   "who": "im_mae",
+   "text": "Tuco! O meu cartão não passa na padaria, e a dona Cida disse que o dela também tá zerado!",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "c03",
+   "who": "im_narr",
+   "text": "Na frente do banco, às nove da manhã, já tem uma fila dando a volta no quarteirão. Todo mundo com o celular na mão, mostrando o mesmo número.",
+   "pause": 0.6
+  },
+  {
+   "id": "g01",
+   "who": "im_ger",
+   "text": "Pessoal, calma! O sistema não acha dinheiro nenhum. De ninguém. Nem o do banco!",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "r01",
+   "who": "im_rep",
+   "text": "Atenção: não é um problema do seu banco. Bancos no Japão, nos Estados Unidos e na Europa confirmam: todas as contas do planeta estão zeradas.",
+   "pause": 0.8,
+   "emo": 0.6
+  },
+  {
+   "id": "c04",
+   "who": "im_narr",
+   "text": "E aqui vem o primeiro choque: mais de noventa por cento de todo o dinheiro do mundo nunca foi papel. Era só um número num computador. E as notas, que eram o resto, sumiram junto.",
+   "pause": 0.8
+  },
+  {
+   "id": "c05",
+   "who": "im_narr",
+   "text": "E o Pix? Número. O cartão? Número. As criptomoedas? Também números, guardados em computadores. Tudo zerado ao mesmo tempo.",
+   "pause": 0.8
+  },
+  {
+   "id": "d01",
+   "who": "im_narr",
+   "text": "Dia dois. E o mais estranho é que, no começo, quase nada para. A padaria ainda tem pão. O ônibus ainda passa. O motorista abre a porta e deixa todo mundo entrar de graça.",
+   "pause": 0.6
+  },
+  {
+   "id": "k01",
+   "who": "im_biel",
+   "text": "Tuco, e se ninguém recebe salário, por que o motorista vai trabalhar amanhã?",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "d02",
+   "who": "im_narr",
+   "text": "O Biel tocou no ponto certo. O pão de amanhã precisa de farinha. A farinha precisa de um caminhão. E o caminhão precisa de diesel, que alguém tem que vender.",
+   "pause": 0.6
+  },
+  {
+   "id": "e01",
+   "who": "im_narr",
+   "text": "Dia três. O posto de gasolina fecha. Sem dinheiro, o dono não tem como pagar a próxima entrega. Os caminhões param na estrada.",
+   "pause": 0.6
+  },
+  {
+   "id": "e02",
+   "who": "im_narr",
+   "text": "E o Brasil já viu isso. Em dois mil e dezoito, os caminhoneiros pararam por uns dez dias, e em menos de uma semana faltava comida, remédio e gasolina em várias cidades.",
+   "pause": 0.8
+  },
+  {
+   "id": "e03",
+   "who": "im_narr",
+   "text": "Agora imagina a mesma coisa, só que no planeta inteiro, e sem data pra acabar.",
+   "pause": 1.0,
+   "emo": 0.6
+  },
+  {
+   "id": "f01",
+   "who": "im_narr",
+   "text": "Dia cinco. As prateleiras começam a ficar vazias. Primeiro o arroz, depois o feijão, depois a água. Quem chega tarde só encontra caixa de papelão.",
+   "pause": 0.6
+  },
+  {
+   "id": "v01",
+   "who": "im_vo",
+   "text": "Tuco, meu filho, na época do meu pai a gente guardava comida no porão. Lata, saco de arroz, tudo. Nunca confiei em número de banco.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "f02",
+   "who": "im_narr",
+   "text": "A avó do Tuco tem um armário cheio. E pela primeira vez, uma lata de sardinha vale mais do que o celular mais caro da loja.",
+   "pause": 0.8
+  },
+  {
+   "id": "f03",
+   "who": "im_narr",
+   "text": "Ela não vende. Não tem como vender. Então ela divide com os vizinhos, e os vizinhos começam a se ajudar, porque sozinho ninguém aguenta.",
+   "pause": 0.8
+  },
+  {
+   "id": "g02",
+   "who": "im_narr",
+   "text": "Dia sete. À noite, o supermercado do bairro tem a vitrine quebrada. Gente saindo com caixas, carrinhos, o que conseguir carregar.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "t03",
+   "who": "im_tuco",
+   "text": "Não. Eu não vou entrar aí.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "g03",
+   "who": "im_narr",
+   "text": "O Tuco já tá com a mochila nas costas, a camiseta rasgada e a cara de quem dorme pouco. Mas ele tem uma ideia. Se não tem dinheiro, ele vai trocar.",
+   "pause": 0.8
+  },
+  {
+   "id": "h01",
+   "who": "im_narr",
+   "text": "Dia dez. Na praça, nasce uma feira de trocas. Ovo por pilha. Pilha por sabão. Sabão por uma carona até o centro.",
+   "pause": 0.6
+  },
+  {
+   "id": "h02",
+   "who": "im_tuco",
+   "text": "Moço, eu troco esse carregador por uma dúzia de ovos!",
+   "pause": 0.5,
+   "emo": 0.6
+  },
+  {
+   "id": "h03",
+   "who": "im_biel",
+   "text": "Carregador? Eu não preciso de carregador. Eu preciso de um sapato tamanho quarenta e dois.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "h04",
+   "who": "im_narr",
+   "text": "E aqui o Tuco descobre o maior problema da troca: você precisa achar alguém que tenha o que você quer, e que queira exatamente o que você tem. Ao mesmo tempo.",
+   "pause": 0.6
+  },
+  {
+   "id": "h05",
+   "who": "im_narr",
+   "text": "Os economistas chamam isso de dupla coincidência de desejos. E foi por causa dele que, há milhares de anos, a humanidade inventou o dinheiro.",
+   "pause": 0.9
+  },
+  {
+   "id": "h06",
+   "who": "im_narr",
+   "text": "Dia doze. Na padaria da dona Cida, aparece um caderninho em cima do balcão. Cada pão que alguém leva, ela anota o nome. Fiado.",
+   "pause": 0.6
+  },
+  {
+   "id": "m02",
+   "who": "im_mae",
+   "text": "A Cida falou que, quando tudo voltar, a gente acerta. Ela confia na gente.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "h07",
+   "who": "im_narr",
+   "text": "Guarda essa palavra: confia. Porque aquele caderninho, sem perceber, já é dinheiro. Só que feito de confiança, e não de papel.",
+   "pause": 0.9
+  },
+  {
+   "id": "i01",
+   "who": "im_narr",
+   "text": "Dia catorze. E então acontece uma coisa curiosa: o dinheiro volta. Só que não do banco.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "i02",
+   "who": "im_narr",
+   "text": "Na feira, todo mundo começa a aceitar a mesma coisa: pilha pequena. Ela não estraga, cabe no bolso, é fácil de contar, e todo mundo precisa. Uma dúzia de ovos? Quatro pilhas.",
+   "pause": 0.6
+  },
+  {
+   "id": "i03",
+   "who": "im_narr",
+   "text": "E isso já aconteceu de verdade. Em prisões, cigarro virou moeda. Na Segunda Guerra, em campos de prisioneiros, era o cigarro que comprava o chocolate e o sabonete. E dizem que a palavra salário vem do sal.",
+   "pause": 0.9
+  },
+  {
+   "id": "j01",
+   "who": "im_narr",
+   "text": "Dia vinte. A cidade não tem diesel pra trazer comida. Então o Tuco faz o contrário: vai até a comida.",
+   "pause": 0.6
+  },
+  {
+   "id": "j02",
+   "who": "im_narr",
+   "text": "O tio dele tem um sítio a cinquenta quilômetros. Ele vai de bicicleta.",
+   "pause": 0.6
+  },
+  {
+   "id": "k02",
+   "who": "im_tio",
+   "text": "Aqui tem comida, Tuco. Falta é braço. Você capina de manhã, e de tarde leva um saco de mandioca.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "j03",
+   "who": "im_narr",
+   "text": "Sem perceber, o Tuco virou funcionário de novo. Ele trabalha, e recebe em comida. O salário mais antigo do mundo.",
+   "pause": 0.8
+  },
+  {
+   "id": "j04",
+   "who": "im_narr",
+   "text": "Dia vinte e cinco. Na volta, a estrada está escura. Dois caras param o Tuco e olham pro saco de mandioca.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "t05",
+   "who": "im_tuco",
+   "text": "Pega metade. Mas a outra metade é da minha avó.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "j05",
+   "who": "im_narr",
+   "text": "Eles pensam um pouco. Pegam metade e deixam ele ir. Nem eles sabem mais o que é certo. E o Tuco pedala até em casa sem olhar pra trás.",
+   "pause": 0.9
+  },
+  {
+   "id": "j06",
+   "who": "im_narr",
+   "text": "No hospital do bairro, as enfermeiras continuam indo trabalhar sem salário. Os vizinhos levam marmita pra elas todo dia. É o jeito que eles acharam de pagar.",
+   "pause": 0.8
+  },
+  {
+   "id": "l01",
+   "who": "im_narr",
+   "text": "Dia trinta. A cidade de noite é outra. Metade dos bairros sem luz. Uma faixa pendurada no viaduto diz: sem dinheiro, sem lei.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "l02",
+   "who": "im_narr",
+   "text": "O exército está nas ruas, guardando os depósitos de comida e os hospitais. O Tuco anda de capuz e com um pano no rosto, por causa da fumaça e da poeira.",
+   "pause": 0.6
+  },
+  {
+   "id": "r02",
+   "who": "im_rep",
+   "text": "O governo anunciou: a partir de amanhã, cada família recebe um vale para trocar por comida nos postos oficiais.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "l03",
+   "who": "im_narr",
+   "text": "Repara no que acabou de acontecer. Um pedaço de papel, que não se come, que não esquenta e que não serve pra nada, de repente vale um saco de arroz.",
+   "pause": 0.6
+  },
+  {
+   "id": "l04",
+   "who": "im_narr",
+   "text": "Por quê? Só porque todo mundo acredita que o outro vai aceitar.",
+   "pause": 1.0,
+   "emo": 0.6
+  },
+  {
+   "id": "n01",
+   "who": "im_narr",
+   "text": "E essa é a resposta da pergunta lá do começo. O dinheiro nunca foi o papel, nem o número no aplicativo. Dinheiro é confiança. É uma promessa que milhões de pessoas fazem umas pras outras, todos os dias, sem perceber.",
+   "pause": 0.8,
+   "emo": 0.6
+  },
+  {
+   "id": "n02",
+   "who": "im_narr",
+   "text": "Quando o dinheiro some, a comida não some. O que some é a confiança de que, se você trabalhar hoje, vai poder comer amanhã. E sem essa confiança, até a cidade mais rica do mundo para em uma semana.",
+   "pause": 0.8
+  },
+  {
+   "id": "n05",
+   "who": "im_narr",
+   "text": "Pensa assim: uma nota de cem reais custa uns trinta centavos pra fabricar. O resto do valor dela vem de uma coisa só: todo mundo concorda que ela vale cem.",
+   "pause": 0.8
+  },
+  {
+   "id": "n03",
+   "who": "im_narr",
+   "text": "Por isso, quando um país imprime dinheiro demais, como a Alemanha em mil novecentos e vinte e três, ou a Argentina e a Venezuela mais recentemente, a confiança vai embora, e o dinheiro vira papel de novo.",
+   "pause": 0.8
+  },
+  {
+   "id": "n04",
+   "who": "im_narr",
+   "text": "E por isso, na crise da Argentina de dois mil e um, milhões de pessoas fizeram exatamente o que o Tuco fez: criaram clubes de troca, com uma moeda de papel só deles.",
+   "pause": 0.8
+  },
+  {
+   "id": "o01",
+   "who": "im_narr",
+   "text": "Dia trinta e um. O Tuco acorda. O sol entra pela janela. O celular vibra.",
+   "pause": 0.8
+  },
+  {
+   "id": "t04",
+   "who": "im_tuco",
+   "text": "Dois mil, trezentos e quarenta e sete reais... Voltou?",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "o02",
+   "who": "im_narr",
+   "text": "Foi tudo um sonho? Talvez. Mas agora o Tuco olha pra uma nota de dez reais e sabe o que ela é de verdade: uma promessa. E ele vai pensar duas vezes antes de gastar tudo num tênis.",
+   "pause": 0.8
+  },
+  {
+   "id": "z01",
+   "who": "im_narr",
+   "text": "E você? Se acordasse amanhã com o saldo zerado, qual seria a primeira coisa que você faria? Escreve aqui nos comentários.",
+   "pause": 0.6
+  },
+  {
+   "id": "z02",
+   "who": "im_narr",
+   "text": "E se você gostou, se inscreve no canal, porque o próximo imagina só é ainda mais doido.",
+   "pause": 0.5
+  }
+ ]
+}

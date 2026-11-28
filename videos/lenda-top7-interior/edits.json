@@ -1,0 +1,75 @@
+{
+ "auto": false,
+ "stingers": [
+  {
+   "t": 0.5,
+   "text": "TOP 7",
+   "sub": "DO INTERIOR",
+   "top": 76
+  },
+  {
+   "t": 45.89,
+   "text": "E O Nº 1...",
+   "sub": "É O PIOR DE TODOS",
+   "top": 76
+  },
+  {
+   "t": 54.93,
+   "text": "NÃO SE MEXA",
+   "top": 76
+  }
+ ],
+ "punches": [
+  {
+   "t": 5.43,
+   "scale": 1.08
+  },
+  {
+   "t": 13.1,
+   "scale": 1.08
+  },
+  {
+   "t": 20.69,
+   "scale": 1.08
+  },
+  {
+   "t": 28.0,
+   "scale": 1.08
+  },
+  {
+   "t": 35.02,
+   "scale": 1.08
+  },
+  {
+   "t": 42.07,
+   "scale": 1.08
+  },
+  {
+   "t": 49.14,
+   "scale": 1.08
+  },
+  {
+   "t": 53.69,
+   "scale": 1.12
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "title": "O aviso"
+  },
+  {
+   "t": 5.33,
+   "title": "Nº 7 a 5"
+  },
+  {
+   "t": 27.9,
+   "title": "Nº 4 a 2"
+  },
+  {
+   "t": 49.04,
+   "title": "O Nº 1"
+  }
+ ],
+ "subscribe": 16
+}

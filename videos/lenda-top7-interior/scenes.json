@@ -1,0 +1,376 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "captions": true,
+ "badge": {
+  "title": "LENDAS DO BRASIL",
+  "ep": "EP.19"
+ },
+ "music": {
+  "bpm": 80,
+  "key": "D"
+ },
+ "notes": "AS 7 LENDAS MAIS PERIGOSAS DO INTERIOR, Brasil Z toon look: a countdown from 7 to 1 reusing the cast and sets of EP.4-18 (Porca, Mula, Matinta, Pisadeira, Lobisomem, Corpo Seco, Mapinguari), framed by a lonely house with seven pairs of red eyes. Threat colour red. Shot list in tools/make-scenes.py.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "object",
+   "mood": "tense",
+   "ambience": [
+    "night"
+   ],
+   "keys": [
+    {
+     "id": "h",
+     "at": 9,
+     "sfx": "sting",
+     "t": 3.071
+    },
+    {
+     "id": "c",
+     "at": 13,
+     "sfx": "thud",
+     "t": 4.309
+    }
+   ],
+   "t0": 0,
+   "t1": 5.335
+  },
+  {
+   "id": "n7",
+   "from": 16,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "night"
+   ],
+   "keys": [
+    {
+     "id": "m",
+     "at": 19,
+     "sfx": "impact",
+     "t": 6.389
+    }
+   ],
+   "t0": 5.335,
+   "t1": 7.786
+  },
+  {
+   "id": "a7",
+   "from": 23,
+   "type": "object",
+   "mood": "energetic",
+   "ambience": [
+    "steps"
+   ],
+   "keys": [
+    {
+     "id": "r",
+     "at": 33,
+     "sfx": "grunt",
+     "t": 11.237
+    }
+   ],
+   "t0": 7.786,
+   "t1": 12.997
+  },
+  {
+   "id": "n6",
+   "from": 38,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "night"
+   ],
+   "keys": [
+    {
+     "id": "m",
+     "at": 41,
+     "sfx": "impact",
+     "t": 14.039
+    }
+   ],
+   "t0": 12.997,
+   "t1": 15.01
+  },
+  {
+   "id": "a6",
+   "from": 44,
+   "type": "object",
+   "mood": "energetic",
+   "ambience": [
+    "steps"
+   ],
+   "keys": [
+    {
+     "id": "e",
+     "at": 49,
+     "sfx": "whoosh",
+     "t": 16.972
+    },
+    {
+     "id": "o",
+     "at": 53,
+     "sfx": "sting",
+     "t": 18.113
+    }
+   ],
+   "t0": 15.01,
+   "t1": 20.586
+  },
+  {
+   "id": "n5",
+   "from": 61,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "night"
+   ],
+   "keys": [
+    {
+     "id": "m",
+     "at": 64,
+     "sfx": "impact",
+     "t": 21.696
+    }
+   ],
+   "t0": 20.586,
+   "t1": 24.032
+  },
+  {
+   "id": "a5",
+   "from": 70,
+   "type": "object",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "c",
+     "at": 74,
+     "sfx": "pop",
+     "t": 25.446
+    }
+   ],
+   "t0": 24.032,
+   "t1": 27.897
+  },
+  {
+   "id": "n4",
+   "from": 82,
+   "type": "object",
+   "mood": "silence",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "m",
+     "at": 85,
+     "sfx": "impact",
+     "t": 29.06
+    }
+   ],
+   "t0": 27.897,
+   "t1": 31.336
+  },
+  {
+   "id": "a4",
+   "from": 91,
+   "type": "object",
+   "mood": "dark",
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "a",
+     "at": 92,
+     "sfx": "sting",
+     "t": 31.729
+    },
+    {
+     "id": "p",
+     "at": 97,
+     "sfx": "thud",
+     "t": 33.352
+    }
+   ],
+   "t0": 31.336,
+   "t1": 34.918
+  },
+  {
+   "id": "n3",
+   "from": 101,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "night"
+   ],
+   "keys": [
+    {
+     "id": "m",
+     "at": 104,
+     "sfx": "impact",
+     "t": 35.982
+    }
+   ],
+   "t0": 34.918,
+   "t1": 38.038
+  },
+  {
+   "id": "a3",
+   "from": 109,
+   "type": "object",
+   "mood": "tense",
+   "ambience": [
+    "night"
+   ],
+   "keys": [
+    {
+     "id": "b",
+     "at": 112,
+     "sfx": "grunt",
+     "t": 38.938
+    },
+    {
+     "id": "g",
+     "at": 116,
+     "sfx": "whoosh",
+     "t": 39.998
+    }
+   ],
+   "t0": 38.038,
+   "t1": 41.971
+  },
+  {
+   "id": "n2",
+   "from": 120,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "night"
+   ],
+   "keys": [
+    {
+     "id": "m",
+     "at": 123,
+     "sfx": "impact",
+     "t": 42.992
+    }
+   ],
+   "t0": 41.971,
+   "t1": 44.891
+  },
+  {
+   "id": "a2",
+   "from": 130,
+   "type": "object",
+   "mood": "silence",
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "e",
+     "at": 139,
+     "sfx": "sting",
+     "t": 47.174
+    }
+   ],
+   "t0": 44.891,
+   "t1": 49.036
+  },
+  {
+   "id": "n1",
+   "from": 144,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "n",
+     "at": 147,
+     "sfx": "impact",
+     "t": 50.04
+    },
+    {
+     "id": "m",
+     "at": 149,
+     "sfx": "grunt",
+     "t": 50.426
+    }
+   ],
+   "t0": 49.036,
+   "t1": 51.186
+  },
+  {
+   "id": "a1",
+   "from": 150,
+   "type": "object",
+   "mood": "dark",
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "b",
+     "at": 158,
+     "sfx": "impact",
+     "t": 53.483
+    }
+   ],
+   "t0": 51.186,
+   "t1": 54.629
+  },
+  {
+   "id": "quiet",
+   "from": 161,
+   "type": "object",
+   "mood": "silence",
+   "keys": [
+    {
+     "id": "s",
+     "at": 166,
+     "sfx": "sting",
+     "t": 56.378
+    }
+   ],
+   "t0": 54.629,
+   "t1": 57.915
+  },
+  {
+   "id": "end",
+   "from": 168,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "night"
+   ],
+   "keys": [
+    {
+     "id": "q",
+     "at": 173,
+     "sfx": "grunt",
+     "t": 59.648
+    }
+   ],
+   "t0": 57.915,
+   "t1": 63.921
+  }
+ ],
+ "duration": 63.921
+}

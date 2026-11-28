@@ -1,0 +1,68 @@
+{
+ "duration": 63.921,
+ "lines": [
+  {
+   "id": "n01",
+   "who": "t7_narr",
+   "text": "Se você mora no interior, pelo menos uma dessas sete já passou perto da sua casa.",
+   "t0": 0.3,
+   "t1": 5.035
+  },
+  {
+   "id": "n02",
+   "who": "t7_narr",
+   "text": "Número sete: a Porca dos Sete Leitões. Aparece na encruzilhada depois da meia-noite. Se ela te ver, ela não cansa de correr.",
+   "t0": 5.535,
+   "t1": 12.697
+  },
+  {
+   "id": "n03",
+   "who": "t7_narr",
+   "text": "Número seis: a Mula sem Cabeça. Galopa soltando fogo pelo pescoço. Esconda as unhas e os olhos, que é isso que ela procura.",
+   "t0": 13.197,
+   "t1": 20.286
+  },
+  {
+   "id": "n04",
+   "who": "t7_narr",
+   "text": "Número cinco: a Matinta Pereira. Você escuta um assobio fino no telhado. Prometa café pra ela, ou o assobio não para.",
+   "t0": 20.786,
+   "t1": 27.597
+  },
+  {
+   "id": "n05",
+   "who": "t7_narr",
+   "text": "Número quatro: a Pisadeira. Quem dorme de barriga cheia acorda sem conseguir se mexer, com ela sentada no peito.",
+   "t0": 28.097,
+   "t1": 34.618
+  },
+  {
+   "id": "n06",
+   "who": "t7_narr",
+   "text": "Número três: o Lobisomem. Sexta-feira de lua cheia, o sétimo filho vira bicho. E ele sempre volta pro galinheiro.",
+   "t0": 35.118,
+   "t1": 41.671
+  },
+  {
+   "id": "n07",
+   "who": "t7_narr",
+   "text": "Número dois: o Corpo Seco. Foi tão ruim em vida que nem a terra quis ficar com ele. Ele espera na beira da estrada.",
+   "t0": 42.171,
+   "t1": 48.736
+  },
+  {
+   "id": "n08",
+   "who": "t7_narr",
+   "text": "E o número um: o Mapinguari. Um gigante com um olho só e uma boca na barriga. Na mata, quando tudo fica em silêncio...",
+   "t0": 49.236,
+   "t1": 57.215
+  },
+  {
+   "id": "n09",
+   "who": "t7_narr",
+   "text": "ele já te viu. Qual delas já passou perto da sua casa?",
+   "t0": 58.115,
+   "t1": 62.321
+  }
+ ]
+}
