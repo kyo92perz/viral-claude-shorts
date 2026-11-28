@@ -257,7 +257,7 @@ CT.shots([
   { id: 'sorry', fn(t: number, u: number, s: Scene, st: tmS) { tNoSpace(); st.light('day', { view: [0.3, -1] }); tCam(st, u, tP(S, 0.2, 1.35, W_ + 3.2), tP(S, 0.1, 1.3, W_ + 3.0), tP(S, 0, 1.25, W_ + 0.3), tP(S, 0, 1.25, W_ + 0.3), 36, 2); st.dof(2.8, tP(S, 0, 1.25, W_ + 0.3));
     tmPerson(st, 1, 'tucog', tP(S, 0, 0, W_ + 0.3), 1.6, { e: 'half', m: tTalk('im_tuco', t, 'wavy'), a: [150, 20], t: 8 }); tPic(st, 'dust', tP(S, 0, 1.6, W_ - 0.3), 1.6, 1000, 200, tSmoke); } },
   { id: 'day185', fn(t: number, u: number, s: Scene, st: tmS) { tNoSpace(); st.light('day', { view: [0.3, -1] }); const x = tRide(st, t, u, s, C, -110, 14, -4.9, 8, 2.4, 3); tHud(st, '185', '920 KM/H'); tSpeed(st, 0.6);
-    tmPerson(st, 1, 'tucog', tP(C, x, 0, -4.9), 1.6, t > tK(s, 'w') ? { ...tRun(t, 26), a: [25, 165] } : tRun(t, 26)); tPic(st, 'pl', tP(C, x + 1.5, 5.2 + Math.sin(t) * 0.2, -9), 9, 400, 160, tPlane); } },
+    tmPerson(st, 1, 'tucog', tP(C, x, 0, -4.9), 1.6, t > tK(s, 'w') ? { ...tRun(t, 26), a: [25, 165] } : tRun(t, 26)); tPic(st, 'pl', tP(C, x + 1.5, 3.6 + Math.sin(t) * 0.2, -12), 8, 400, 160, tPlane); } },
   { id: 'sound', fn(t: number, u: number, s: Scene, st: tmS) { tNoSpace(); st.light('day', { view: [0, -1] }); tCam(st, u, tP(U, 0, 6, 25), tP(U, 0, 6, 22), tP(U, 0, 6, 0), tP(U, 0, 6, 0), 40, 0);
     tSign(st, 'kmh', '1.236 KM/H', tP(U, 0, 9, -2), 14, '#f6c744', INK, s.t0 + 0.4); tSign(st, 'som', 'A VELOCIDADE DO SOM', tP(U, 0, 3.5, -1), 16, '#e0302a', '#fff', tK(s, 's')); tHud(st, '195', '1.236 KM/H'); } },
   { id: 'boom', fn(t: number, u: number, s: Scene, st: tmS) { tNoSpace(); st.light('day', { view: [0.3, -1] }); const b = tK(s, 'b'), x = -30 + (t - s.t0) * 12;
@@ -286,7 +286,7 @@ CT.shots([
   { id: 'brazil', fn(t: number, u: number, s: Scene, st: tmS) { tNoSpace(); st.light('day', { view: [0, -1] }); tCam(st, u, tP(U, 0, 7, 24), tP(U, 0, 7, 21), tP(U, 0, 7, 0), tP(U, 0, 7, 0), 40, 0); tHud(st, '260', '8.400 KM/H');
     const k = tC((t - tK(s, 'l')) / 3); tPic(st, 'map' + Math.round(k * 30), tP(U, -4, 6.2, -2), 8.6, 700, 820, (g) => tMap(g, k)); tSign(st, 'mh', '30 MINUTOS', tP(U, 7, 8, -1), 7, '#e0302a', '#fff', tK(s, 'l') + 2.6); } },
   { id: 'japan', fn(t: number, u: number, s: Scene, st: tmS) { tSpace({ earth: [[0, 0, 0], 20], spin: 1.2 + (t - s.t0) * 0.5 }); st.light('day', { view: [0, -1] }); tCam(st, u, tP(TM_SP, 0, 12, 70), tP(TM_SP, 4, 10, 62), tP(TM_SP, 0, 0, 0), tP(TM_SP, 0, 0, 0), 44, 2); tHud(st, '280', '15.000 KM/H');
-    const a = (t - s.t0) * 1.4; tmPerson(st, 1, 'tucos', tP(TM_SP, Math.sin(a) * 22, Math.cos(a) * 4 + 4, Math.cos(a) * 22), 3.4, tRun(t, 30), false); tSign(st, 'jp', 'ALMOÇO NO JAPÃO', tP(TM_SP, 0, 15, 22), 18, '#fbf7ef', '#e0302a', tK(s, 'j')); } },
+    const a = (t - s.t0) * 1.4; tmPerson(st, 1, 'tucos', tP(TM_SP, Math.sin(a) * 22, Math.cos(a) * 4 + 4, Math.cos(a) * 22), 3.4, tRun(t, 30), false); tSign(st, 'jp', 'ALMOÇO NO JAPÃO', tP(TM_SP, 26, 4, 18), 14, '#fbf7ef', '#e0302a', tK(s, 'j')); } },
   { id: 'hashi', fn(t: number, u: number, s: Scene, st: tmS) { tNoSpace(); st.light('golden', { view: [0.3, -1] }); tCam(st, u, tP(K, 0.6, 1.4, 1.6), tP(K, 0.4, 1.4, 1.3), tP(K, 0.3, 1.2, -1.8), tP(K, 0.3, 1.2, -1.8), 40, 2); st.dof(3, tP(K, 0.3, 1.2, -1.8));
     tmPerson(st, 2, 'mae', tP(K, -0.6, 0, -2), 1.65, { e: 'half', m: tTalk('im_mae', t, 'flat'), a: [12, 90] }); tmPerson(st, 1, 'tucos', tP(K, 0.9, 0, -2.1), 1.6, { e: 'closed', m: 'grin', a: [10, 120] });
     tPic(st, 'bowl', tP(K, 0.3, 0.95, -1.7), 0.6, 400, 300, tBowl); } },
@@ -294,7 +294,7 @@ CT.shots([
     const k = tC((t - s.t0) / (s.t1 - s.t0 - 0.5)); tPic(st, 'can' + Math.round(k * 10), tP(U, 0, 7, -2), 17, 900, 700, (g) => tCannon(g, k)); } },
   // ================================================ day 300-330
   { id: 'orbit', fn(t: number, u: number, s: Scene, st: tmS) { const o = tK(s, 'o'), k = tC((t - o + 0.5) / 2.5), a = (t - s.t0) * 0.5;
-    tSpace({ earth: [[0, -40, 0], 40], spin: t * 0.1, iss: [8, 8 + k * 4, 6] }); st.light('day', { view: [0, -1] }); tCam(st, u, tP(TM_SP, -4, 4, 18), tP(TM_SP, -2, 8, 16), tP(TM_SP, 0, 2, 6), tP(TM_SP, 0, 7, 6), 44, 3); tHud(st, '300', '27.600 KM/H');
+    tSpace({ earth: [[0, -40, 0], 40], spin: t * 0.1, iss: [8, 8 + k * 4, 6] }); st.light('day', { view: [0, -1] }); tCam(st, u, tP(TM_SP, -4, 6, 18), tP(TM_SP, -2, 10, 16), tP(TM_SP, 0, 3.4, 6), tP(TM_SP, 0, 8, 6), 44, 3); tHud(st, '300', '27.600 KM/H');
     tmPerson(st, 1, 'tucos', tP(TM_SP, Math.sin(a) * 2, 0.2 + k * 7, 6), 3, tRun(t, 30, 'wide', k > 0.3 ? 'grin' : 'o'), false); tSpeed(st, 0.4); } },
   { id: 'sunsets', fn(t: number, u: number, s: Scene, st: tmS) { const a = (t - s.t0) * 1.2; tSpace({ earth: [[0, 0, 0], 20], spin: t * 0.6, sun: [[140, 20, -200], 30] }); st.light('day', { view: [0, -1] });
     tCam(st, u, tP(TM_SP, 0, 18, 72), tP(TM_SP, 6, 14, 66), tP(TM_SP, 0, 0, 0), tP(TM_SP, 0, 0, 0), 44, 2); tmPerson(st, 1, 'tucos', tP(TM_SP, Math.cos(a) * 28, Math.sin(a) * 5, Math.sin(a) * 28), 4, tRun(t, 26), false);
