@@ -1,0 +1,89 @@
+{
+ "duration": 71.345,
+ "lines": [
+  {
+   "id": "n01",
+   "who": "eua_jd_eu",
+   "text": "Se você ouvir uma mulher gritando no meio do mato, à noite, em Nova Jersey... não vai olhar. Não é uma mulher.",
+   "t0": 0.3,
+   "t1": 6.288
+  },
+  {
+   "id": "n02",
+   "who": "eua_jd_eu",
+   "text": "O meu tio Ray tinha uma cabana bem no meio da floresta de pinheiros, no sul de Nova Jersey. Quilômetros de mato. Sem sinal.",
+   "t0": 6.888,
+   "t1": 14.68
+  },
+  {
+   "id": "r01",
+   "who": "eua_jd_tio",
+   "text": "O povo diz que uma mulher teve treze filhos aqui. O último criou asas e saiu voando pela chaminé.",
+   "t0": 15.18,
+   "t1": 21.776
+  },
+  {
+   "id": "n03",
+   "who": "eua_jd_eu",
+   "text": "Ele riu. Mas naquela noite, o cachorro não parava de rosnar pra janela.",
+   "t0": 22.376,
+   "t1": 26.391
+  },
+  {
+   "id": "n04",
+   "who": "eua_jd_eu",
+   "text": "Aí a gente ouviu. Um grito. Agudo e comprido. Parecia uma mulher, mas errado.",
+   "t0": 26.891,
+   "t1": 31.964
+  },
+  {
+   "id": "n05",
+   "who": "eua_jd_eu",
+   "text": "O tio Ray pegou a lanterna e foi lá fora. Eu fiquei olhando da varanda.",
+   "t0": 32.764,
+   "t1": 36.965
+  },
+  {
+   "id": "n06",
+   "who": "eua_jd_eu",
+   "text": "A luz bateu em alguma coisa no telhado do galpão. Cascos. Depois um rabo comprido. Depois asas, de morcego gigante.",
+   "t0": 37.465,
+   "t1": 44.387
+  },
+  {
+   "id": "n07",
+   "who": "eua_jd_eu",
+   "text": "E em cima... uma cabeça de cavalo. Com olhos vermelhos.",
+   "t0": 44.987,
+   "t1": 48.515
+  },
+  {
+   "id": "r02",
+   "who": "eua_jd_tio",
+   "text": "Jake! Pra dentro! Tranca a porta!",
+   "t0": 49.215,
+   "t1": 51.296
+  },
+  {
+   "id": "n08",
+   "who": "eua_jd_eu",
+   "text": "Ele pulou pro céu, e o galpão inteiro tremeu. A gente ouviu asas em cima do telhado a noite toda.",
+   "t0": 51.896,
+   "t1": 57.476
+  },
+  {
+   "id": "n09",
+   "who": "eua_jd_eu",
+   "text": "De manhã, tinha marca de casco na neve. No nosso telhado. Indo direto pra chaminé.",
+   "t0": 58.076,
+   "t1": 63.358
+  },
+  {
+   "id": "n10",
+   "who": "eua_jd_eu",
+   "text": "Então, se um dia você tiver no mato, à noite, e ouvir uma mulher gritar... fica dentro de casa.",
+   "t0": 64.058,
+   "t1": 69.745
+  }
+ ]
+}

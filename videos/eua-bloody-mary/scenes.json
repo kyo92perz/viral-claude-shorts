@@ -1,0 +1,289 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "captions": true,
+ "badge": {
+  "title": "LENDAS DOS EUA",
+  "ep": "EP.1"
+ },
+ "music": {
+  "bpm": 68,
+  "key": "D"
+ },
+ "notes": "BLOODY MARY, Brasil Z toon look, English: a 13th birthday sleepover, the dark bathroom mirror, the candle, the reflection that keeps the candle lit and smiles, Mary behind the glass, the words written from the other side. The only threat colour is red. Shot list in tools/make-scenes.py.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "object",
+   "mood": "tense",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "h",
+     "at": 12,
+     "sfx": "sting",
+     "t": 3.492
+    }
+   ],
+   "t0": 0,
+   "t1": 4.262
+  },
+  {
+   "id": "title",
+   "from": 15,
+   "type": "object",
+   "mood": "dark",
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "t",
+     "at": 18,
+     "sfx": "impact",
+     "t": 4.798
+    }
+   ],
+   "t0": 4.262,
+   "t1": 5.848
+  },
+  {
+   "id": "party",
+   "from": 21,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.3,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "d",
+     "at": 36,
+     "sfx": "hit",
+     "t": 10.883
+    }
+   ],
+   "t0": 5.848,
+   "t1": 12.124
+  },
+  {
+   "id": "dare",
+   "from": 38,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "o",
+     "at": 39,
+     "sfx": "click",
+     "t": 12.597
+    }
+   ],
+   "t0": 12.124,
+   "t1": 17.327
+  },
+  {
+   "id": "stand",
+   "from": 52,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "t0": 17.327,
+   "t1": 21.853
+  },
+  {
+   "id": "chant",
+   "from": 67,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "a",
+     "at": 67,
+     "sfx": "heart",
+     "t": 22.053
+    },
+    {
+     "id": "b",
+     "at": 69,
+     "sfx": "heart",
+     "t": 23.476
+    }
+   ],
+   "t0": 21.853,
+   "t1": 25.5
+  },
+  {
+   "id": "out",
+   "from": 71,
+   "type": "object",
+   "mood": "silence",
+   "delay": -0.3,
+   "keys": [
+    {
+     "id": "o",
+     "at": 80,
+     "sfx": "off",
+     "t": 28.23
+    }
+   ],
+   "t0": 25.5,
+   "t1": 29.549
+  },
+  {
+   "id": "laugh",
+   "from": 82,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "t0": 29.549,
+   "t1": 31.074
+  },
+  {
+   "id": "lit",
+   "from": 87,
+   "type": "object",
+   "mood": "dark",
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "l",
+     "at": 97,
+     "sfx": "sting",
+     "t": 34.197
+    }
+   ],
+   "t0": 31.074,
+   "t1": 34.943
+  },
+  {
+   "id": "smile",
+   "from": 98,
+   "type": "object",
+   "mood": "silence",
+   "delay": -0.3,
+   "keys": [
+    {
+     "id": "s",
+     "at": 102,
+     "sfx": "impact",
+     "t": 36.196
+    }
+   ],
+   "t0": 34.943,
+   "t1": 38.326
+  },
+  {
+   "id": "again",
+   "from": 107,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "t0": 38.326,
+   "t1": 40.765
+  },
+  {
+   "id": "lights",
+   "from": 113,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "x",
+     "at": 114,
+     "sfx": "scream",
+     "t": 41.156
+    },
+    {
+     "id": "c",
+     "at": 116,
+     "sfx": "click",
+     "t": 41.7
+    }
+   ],
+   "t0": 40.765,
+   "t1": 46.057
+  },
+  {
+   "id": "morning",
+   "from": 129,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.3,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "w",
+     "at": 135,
+     "sfx": "sting",
+     "t": 48.786
+    }
+   ],
+   "t0": 46.057,
+   "t1": 50.122
+  },
+  {
+   "id": "words",
+   "from": 138,
+   "type": "object",
+   "mood": "dark",
+   "ambience": [
+    "drone"
+   ],
+   "t0": 50.122,
+   "t1": 52.289
+  },
+  {
+   "id": "end",
+   "from": 142,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "end",
+     "at": 154,
+     "dt": 0.602,
+     "sfx": "sting",
+     "t": 56.369
+    }
+   ],
+   "t0": 52.289,
+   "t1": 57.739
+  }
+ ],
+ "duration": 57.739
+}

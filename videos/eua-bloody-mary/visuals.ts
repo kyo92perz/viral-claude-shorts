@@ -1,5 +1,5 @@
 // <lines>
-const BM_LINES = [{"who": "us_narrf", "t0": 0.3, "t1": 8.013}, {"who": "us_narrf", "t0": 8.613, "t1": 13.961}, {"who": "us_girl", "t0": 14.461, "t1": 19.162}, {"who": "us_narrf", "t0": 19.762, "t1": 23.917}, {"who": "us_narrf", "t0": 24.417, "t1": 27.192}, {"who": "us_narrf", "t0": 28.092, "t1": 31.64}, {"who": "us_narrf", "t0": 32.34, "t1": 37.708}, {"who": "us_narrf", "t0": 38.408, "t1": 42.347}, {"who": "us_ghost", "t0": 43.147, "t1": 45.547}, {"who": "us_narrf", "t0": 46.247, "t1": 51.037}, {"who": "us_narrf", "t0": 51.637, "t1": 55.7}, {"who": "us_narrf", "t0": 56.4, "t1": 59.623}];
+const BM_LINES = [{"who": "eua_bm_eu", "t0": 0.3, "t1": 5.548}, {"who": "eua_bm_eu", "t0": 6.148, "t1": 11.824}, {"who": "eua_bm_amiga", "t0": 12.324, "t1": 16.927}, {"who": "eua_bm_eu", "t0": 17.527, "t1": 21.553}, {"who": "eua_bm_eu", "t0": 22.053, "t1": 24.9}, {"who": "eua_bm_eu", "t0": 25.8, "t1": 29.049}, {"who": "eua_bm_eu", "t0": 29.749, "t1": 34.543}, {"who": "eua_bm_eu", "t0": 35.243, "t1": 37.726}, {"who": "eua_mary", "t0": 38.526, "t1": 40.265}, {"who": "eua_bm_eu", "t0": 40.965, "t1": 45.757}, {"who": "eua_bm_eu", "t0": 46.357, "t1": 51.789}, {"who": "eua_bm_eu", "t0": 52.489, "t1": 56.139}];
 // </lines>
 // =====================================================================
 //  BLOODY MARY: the shots. Cast and sets in world.ts, the shot list in tools/make-scenes.py.
@@ -16,7 +16,7 @@ const bmClose = (k: string, s: number, bg: string, id = k) => `${bg}${bmChar(k, 
 
 defineVisuals({
   // ---------------- the hook: Mary's red eyes in a dark mirror, frame 1
-  hook: { bg: '#1a2230', html: () => bzShot(`${bmBath()}${bmGlass('h', bmChar('mary', 540, 2050, 2.4))}${bmCandle('cd', 860, 1640, 1.1)}`, `${bmSay('hk', "DON'T TURN AROUND", 540, 1560, -4, '#b0101a', '#fff', 92)}${bzVignette(0.6)}`),
+  hook: { bg: '#1a2230', html: () => bzShot(`${bmBath()}${bmGlass('h', bmChar('mary', 540, 2050, 2.4))}${bmCandle('cd', 860, 1640, 1.1)}`, `${bmSay('hk', 'NÃO VIRA PRA TRÁS', 540, 1560, -4, '#b0101a', '#fff', 92)}${bzVignette(0.6)}`),
     anim(tl, s, K, $) { bzFace(tl, $('#mary'), s.t0, 'dead', 'flat'); bzFace(tl, $('#mary'), K('h'), 'glow', 'grin'); bzHook(tl, $('#hk'), s.t0); bmFlicker(tl, $('#cd'), s.t0, s.t1);
       bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.12, 540, 700); bzHandheld(tl, $('#cam'), s.t0, s.t1, 3); } },
   title: { bg: '#0e141e', html: () => bzShot(`${bmBath()}${bmCandle('cd', 860, 1640, 1.1)}`, `${bmSay('tt', 'BLOODY MARY', 540, 400, -4, '#b0101a', '#fff', 140)}${bzFlash('fl', '#b0101a')}${bzVignette(0.7)}`),

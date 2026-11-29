@@ -1,0 +1,62 @@
+{
+ "auto": false,
+ "stingers": [
+  {
+   "t": 6.85,
+   "text": "5 MENINAS",
+   "top": 76,
+   "sub": "1 ESPELHO"
+  },
+  {
+   "t": 27.0,
+   "text": "APAGOU",
+   "top": 76
+  },
+  {
+   "t": 38.93,
+   "text": "ELA FALOU",
+   "top": 76
+  }
+ ],
+ "punches": [
+  {
+   "t": 4.66,
+   "scale": 1.08
+  },
+  {
+   "t": 25.9,
+   "scale": 1.08
+  },
+  {
+   "t": 35.34,
+   "scale": 1.08
+  },
+  {
+   "t": 38.73,
+   "scale": 1.08
+  },
+  {
+   "t": 41.16,
+   "scale": 1.08
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "title": "A festa"
+  },
+  {
+   "t": 5.85,
+   "title": "O espelho"
+  },
+  {
+   "t": 25.5,
+   "title": "O reflexo"
+  },
+  {
+   "t": 46.06,
+   "title": "De manhã"
+  }
+ ],
+ "subscribe": 16
+}

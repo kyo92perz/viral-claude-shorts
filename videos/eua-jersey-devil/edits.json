@@ -1,0 +1,62 @@
+{
+ "auto": false,
+ "stingers": [
+  {
+   "t": 7.59,
+   "text": "NO MEIO DO MATO",
+   "top": 76,
+   "sub": "SEM SINAL"
+  },
+  {
+   "t": 27.09,
+   "text": "O GRITO",
+   "top": 76
+  },
+  {
+   "t": 44.99,
+   "text": "CABEÇA DE CAVALO",
+   "top": 76
+  }
+ ],
+ "punches": [
+  {
+   "t": 5.15,
+   "scale": 1.08
+  },
+  {
+   "t": 26.99,
+   "scale": 1.08
+  },
+  {
+   "t": 37.66,
+   "scale": 1.08
+  },
+  {
+   "t": 45.09,
+   "scale": 1.08
+  },
+  {
+   "t": 52.1,
+   "scale": 1.08
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "title": "O aviso"
+  },
+  {
+   "t": 6.59,
+   "title": "A cabana"
+  },
+  {
+   "t": 37.27,
+   "title": "O telhado"
+  },
+  {
+   "t": 57.78,
+   "title": "De manhã"
+  }
+ ],
+ "subscribe": 16
+}

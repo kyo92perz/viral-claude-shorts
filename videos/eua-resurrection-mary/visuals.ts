@@ -1,5 +1,5 @@
 // <lines>
-const RM_LINES = [{"who": "us_man", "t0": 0.3, "t1": 6.087}, {"who": "us_man", "t0": 6.687, "t1": 12.732}, {"who": "us_man", "t0": 13.232, "t1": 19.193}, {"who": "us_ghost", "t0": 19.793, "t1": 22.357}, {"who": "us_man", "t0": 22.957, "t1": 26.824}, {"who": "us_man", "t0": 27.424, "t1": 33.0}, {"who": "us_ghost", "t0": 33.6, "t1": 36.49}, {"who": "us_man", "t0": 37.29, "t1": 40.571}, {"who": "us_man", "t0": 41.271, "t1": 46.045}, {"who": "us_man", "t0": 46.745, "t1": 51.106}, {"who": "us_man", "t0": 51.706, "t1": 58.823}, {"who": "us_man", "t0": 59.423, "t1": 63.491}];
+const RM_LINES = [{"who": "eua_rm_eu", "t0": 0.3, "t1": 8.075}, {"who": "eua_rm_eu", "t0": 8.675, "t1": 15.157}, {"who": "eua_rm_eu", "t0": 15.657, "t1": 21.919}, {"who": "eua_mary", "t0": 22.52, "t1": 24.772}, {"who": "eua_rm_eu", "t0": 25.372, "t1": 30.903}, {"who": "eua_rm_eu", "t0": 31.503, "t1": 37.407}, {"who": "eua_mary", "t0": 38.007, "t1": 39.872}, {"who": "eua_rm_eu", "t0": 40.672, "t1": 44.268}, {"who": "eua_rm_eu", "t0": 44.968, "t1": 51.232}, {"who": "eua_rm_eu", "t0": 51.932, "t1": 57.408}, {"who": "eua_rm_eu", "t0": 58.008, "t1": 66.711}, {"who": "eua_rm_eu", "t0": 67.311, "t1": 73.989}];
 // </lines>
 // =====================================================================
 //  RESURRECTION MARY: the shots. Cast and sets in world.ts, the shot list in tools/make-scenes.py.
@@ -20,7 +20,7 @@ const rmWipe = (tl: gsap.core.Timeline, $: (q: string) => string, t0: number, t1
 
 defineVisuals({
   // ---------------- the hook: a girl in white under a lamp, frame 1
-  hook: { bg: '#060812', html: () => bzShot(`${rmRoad()}${bzGlow('mg', 540, 1300, 380, '#9ad8ff', 0.25)}${rmChar('mary', 540, 1800, 1.5)}${rmSnow('sn', 2)}`, `${rmSay('hk', "DON'T STOP", 540, 1560, -4, '#9ad8ff', BZ.ink, 110)}${bzVignette(0.65)}`),
+  hook: { bg: '#060812', html: () => bzShot(`${rmRoad()}${bzGlow('mg', 540, 1300, 380, '#9ad8ff', 0.25)}${rmChar('mary', 540, 1800, 1.5)}${rmSnow('sn', 2)}`, `${rmSay('hk', 'NÃO PARA', 540, 1560, -4, '#9ad8ff', BZ.ink, 110)}${bzVignette(0.65)}`),
     anim(tl, s, K, $) { bzFace(tl, $('#mary'), s.t0, 'half', 'smile'); bzPose(tl, $('#mary'), s.t0 + 0.4, { aR: -150 }, 0.3); tl.fromTo($('#mary .aR'), { rotation: -150 }, { rotation: -120, duration: 0.4, yoyo: true, repeat: 5 }, s.t0 + 0.7);
       bzFace(tl, $('#mary'), K('h'), 'glow', 'flat'); bzHook(tl, $('#hk'), s.t0); bzParticlesGo(tl, $('#sn'), 'dust', s.t0, s.t1); bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.12, 540, 1000); } },
   title: { bg: '#060812', html: () => bzShot(`${rmRoad()}<g id="hl">${bzGlow('h1', 380, 1500, 260, '#fff4c0', 0.4)}${bzGlow('h2', 700, 1500, 260, '#fff4c0', 0.4)}</g>${rmSnow('sn', 3)}`, `${rmSay('tt', 'RESURRECTION MARY', 540, 400, -4, '#9ad8ff', BZ.ink, 110)}${bzFlash('fl', '#9ad8ff')}${bzVignette(0.7)}`),

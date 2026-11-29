@@ -1,0 +1,291 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "captions": true,
+ "badge": {
+  "title": "LENDAS DOS EUA",
+  "ep": "EP.3"
+ },
+ "music": {
+  "bpm": 64,
+  "key": "B"
+ },
+ "notes": "RESURRECTION MARY, Brasil Z toon look, English: Archer Avenue in Chicago on a snowy night, a girl in a white dress at the roadside, the inside of the car, her ice-cold hand, the cemetery gates, the empty seat, the white dress walking between the graves. Threat colour cold pale blue. Shot list in tools/make-scenes.py.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "object",
+   "mood": "tense",
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "h",
+     "at": 9,
+     "sfx": "sting",
+     "t": 4.266
+    }
+   ],
+   "t0": 0,
+   "t1": 5.464
+  },
+  {
+   "id": "title",
+   "from": 11,
+   "type": "object",
+   "mood": "dark",
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "t",
+     "at": 13,
+     "sfx": "impact",
+     "t": 6.229
+    }
+   ],
+   "t0": 5.464,
+   "t1": 8.375
+  },
+  {
+   "id": "drive",
+   "from": 16,
+   "type": "object",
+   "mood": "calm",
+   "delay": -0.3,
+   "ambience": [
+    "hum"
+   ],
+   "t0": 8.375,
+   "t1": 15.457
+  },
+  {
+   "id": "see",
+   "from": 30,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "hum"
+   ],
+   "keys": [
+    {
+     "id": "s",
+     "at": 32,
+     "sfx": "hit",
+     "t": 16.158
+    },
+    {
+     "id": "g",
+     "at": 43,
+     "sfx": "sting",
+     "t": 19.915
+    }
+   ],
+   "t0": 15.457,
+   "t1": 22.32
+  },
+  {
+   "id": "ask",
+   "from": 47,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "t0": 22.32,
+   "t1": 25.172
+  },
+  {
+   "id": "cold",
+   "from": 54,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "hum"
+   ],
+   "keys": [
+    {
+     "id": "c",
+     "at": 64,
+     "sfx": "sting",
+     "t": 29.627
+    }
+   ],
+   "t0": 25.172,
+   "t1": 31.303
+  },
+  {
+   "id": "smell",
+   "from": 67,
+   "type": "object",
+   "mood": "silence",
+   "delay": -0.2,
+   "ambience": [
+    "hum"
+   ],
+   "keys": [
+    {
+     "id": "f",
+     "at": 79,
+     "sfx": "shimmer",
+     "t": 36.499
+    }
+   ],
+   "t0": 31.303,
+   "t1": 37.707
+  },
+  {
+   "id": "stop",
+   "from": 81,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.3,
+   "ambience": [
+    "drone"
+   ],
+   "t0": 37.707,
+   "t1": 40.472
+  },
+  {
+   "id": "gates",
+   "from": 88,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "g",
+     "at": 94,
+     "sfx": "impact",
+     "t": 42.301
+    }
+   ],
+   "t0": 40.472,
+   "t1": 44.768
+  },
+  {
+   "id": "turn",
+   "from": 98,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "hum"
+   ],
+   "keys": [
+    {
+     "id": "e",
+     "at": 110,
+     "dt": -0.1,
+     "sfx": "sting",
+     "t": 48.639
+    }
+   ],
+   "t0": 44.768,
+   "t1": 49.488
+  },
+  {
+   "id": "empty",
+   "from": 112,
+   "type": "object",
+   "mood": "silence",
+   "t0": 49.488,
+   "t1": 51.632
+  },
+  {
+   "id": "walk",
+   "from": 116,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.3,
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "w",
+     "at": 123,
+     "sfx": "shimmer",
+     "t": 54.33
+    }
+   ],
+   "t0": 51.632,
+   "t1": 57.708
+  },
+  {
+   "id": "legend",
+   "from": 129,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.3,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "y",
+     "at": 143,
+     "sfx": "hit",
+     "t": 63.079
+    }
+   ],
+   "t0": 57.708,
+   "t1": 64.23
+  },
+  {
+   "id": "home",
+   "from": 146,
+   "type": "object",
+   "mood": "sad",
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "t0": 64.23,
+   "t1": 67.111
+  },
+  {
+   "id": "end",
+   "from": 153,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "w",
+     "at": 159,
+     "sfx": "sting",
+     "t": 69.691
+    },
+    {
+     "id": "end",
+     "at": 166,
+     "dt": 1.036,
+     "sfx": "impact",
+     "t": 74.219
+    }
+   ],
+   "t0": 67.111,
+   "t1": 75.589
+  }
+ ],
+ "duration": 75.589
+}

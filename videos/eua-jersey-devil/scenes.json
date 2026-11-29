@@ -1,0 +1,320 @@
+{
+ "style": "flat2d",
+ "fps": 30,
+ "format": "9:16",
+ "captions": true,
+ "badge": {
+  "title": "LENDAS DOS EUA",
+  "ep": "EP.2"
+ },
+ "music": {
+  "bpm": 72,
+  "key": "E"
+ },
+ "notes": "THE JERSEY DEVIL, Brasil Z toon look, English: a cabin in the snowy Pine Barrens at night, the dog growling at the window, a scream, the flashlight on the shed roof revealing hooves, tail, wings and a horse head with red eyes, hoof prints on the roof in the morning. Threat colour red. Shot list in tools/make-scenes.py.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "object",
+   "mood": "tense",
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "h",
+     "at": 5,
+     "sfx": "scream",
+     "t": 1.732
+    }
+   ],
+   "t0": 0,
+   "t1": 4.746
+  },
+  {
+   "id": "title",
+   "from": 16,
+   "type": "object",
+   "mood": "dark",
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "t",
+     "at": 20,
+     "sfx": "impact",
+     "t": 5.663
+    }
+   ],
+   "t0": 4.746,
+   "t1": 6.588
+  },
+  {
+   "id": "cabin",
+   "from": 22,
+   "type": "object",
+   "mood": "calm",
+   "delay": -0.3,
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "n",
+     "at": 44,
+     "sfx": "pop",
+     "t": 14.031
+    }
+   ],
+   "t0": 6.588,
+   "t1": 14.98
+  },
+  {
+   "id": "ray",
+   "from": 46,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "w",
+     "at": 59,
+     "sfx": "whoosh",
+     "t": 19.588
+    }
+   ],
+   "t0": 14.98,
+   "t1": 22.176
+  },
+  {
+   "id": "dog",
+   "from": 65,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "g",
+     "at": 75,
+     "sfx": "growl",
+     "t": 25.354
+    }
+   ],
+   "t0": 22.176,
+   "t1": 26.591
+  },
+  {
+   "id": "scream",
+   "from": 78,
+   "type": "object",
+   "mood": "silence",
+   "delay": -0.3,
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "s",
+     "at": 83,
+     "sfx": "scream",
+     "t": 28.318
+    }
+   ],
+   "t0": 26.591,
+   "t1": 32.564
+  },
+  {
+   "id": "flash",
+   "from": 92,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "c",
+     "at": 97,
+     "sfx": "click",
+     "t": 33.875
+    }
+   ],
+   "t0": 32.564,
+   "t1": 37.265
+  },
+  {
+   "id": "parts",
+   "from": 107,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "h",
+     "at": 117,
+     "sfx": "thud",
+     "t": 40.554
+    },
+    {
+     "id": "t",
+     "at": 120,
+     "sfx": "whoosh",
+     "t": 41.612
+    },
+    {
+     "id": "w",
+     "at": 123,
+     "sfx": "whoosh",
+     "t": 42.9
+    }
+   ],
+   "t0": 37.265,
+   "t1": 44.687
+  },
+  {
+   "id": "head",
+   "from": 127,
+   "type": "object",
+   "mood": "silence",
+   "delay": -0.3,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "h",
+     "at": 131,
+     "sfx": "sting",
+     "t": 45.995
+    },
+    {
+     "id": "e",
+     "at": 135,
+     "sfx": "impact",
+     "t": 47.444
+    }
+   ],
+   "t0": 44.687,
+   "t1": 49.115
+  },
+  {
+   "id": "inside",
+   "from": 137,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.1,
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "l",
+     "at": 140,
+     "sfx": "thud",
+     "t": 50.286
+    }
+   ],
+   "t0": 49.115,
+   "t1": 51.696
+  },
+  {
+   "id": "fly",
+   "from": 143,
+   "type": "object",
+   "mood": "energetic",
+   "delay": -0.2,
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "j",
+     "at": 144,
+     "sfx": "boom",
+     "t": 52.135
+    },
+    {
+     "id": "w",
+     "at": 155,
+     "sfx": "whoosh",
+     "t": 55.297
+    }
+   ],
+   "t0": 51.696,
+   "t1": 57.776
+  },
+  {
+   "id": "roof",
+   "from": 163,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.3,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "p",
+     "at": 166,
+     "sfx": "tick",
+     "t": 59.084
+    },
+    {
+     "id": "c",
+     "at": 176,
+     "sfx": "sting",
+     "t": 62.564
+    }
+   ],
+   "t0": 57.776,
+   "t1": 63.858
+  },
+  {
+   "id": "end",
+   "from": 178,
+   "type": "object",
+   "mood": "dark",
+   "delay": -0.2,
+   "ambience": [
+    "night",
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "s",
+     "at": 192,
+     "sfx": "scream",
+     "t": 68.042
+    },
+    {
+     "id": "end",
+     "at": 196,
+     "dt": 0.548,
+     "sfx": "impact",
+     "t": 69.975
+    }
+   ],
+   "t0": 63.858,
+   "t1": 71.345
+  }
+ ],
+ "duration": 71.345
+}

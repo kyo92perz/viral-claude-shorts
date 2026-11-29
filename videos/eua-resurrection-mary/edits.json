@@ -1,0 +1,62 @@
+{
+ "auto": false,
+ "stingers": [
+  {
+   "t": 9.38,
+   "text": "CHICAGO",
+   "top": 76,
+   "sub": "2 DA MANHÃ"
+  },
+  {
+   "t": 41.47,
+   "text": "O CEMITÉRIO",
+   "top": 76
+  },
+  {
+   "t": 49.79,
+   "text": "O BANCO VAZIO",
+   "top": 76
+  }
+ ],
+ "punches": [
+  {
+   "t": 5.86,
+   "scale": 1.08
+  },
+  {
+   "t": 15.86,
+   "scale": 1.08
+  },
+  {
+   "t": 25.57,
+   "scale": 1.08
+  },
+  {
+   "t": 40.87,
+   "scale": 1.08
+  },
+  {
+   "t": 45.17,
+   "scale": 1.08
+  }
+ ],
+ "chapters": [
+  {
+   "t": 0,
+   "title": "O aviso"
+  },
+  {
+   "t": 8.38,
+   "title": "A carona"
+  },
+  {
+   "t": 40.47,
+   "title": "O portão"
+  },
+  {
+   "t": 57.71,
+   "title": "A lenda"
+  }
+ ],
+ "subscribe": 16
+}

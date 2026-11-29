@@ -1,0 +1,89 @@
+{
+ "duration": 75.589,
+ "lines": [
+  {
+   "id": "n01",
+   "who": "eua_rm_eu",
+   "text": "Se uma moça de vestido branco pedir carona na Archer Avenue... não para. Simplesmente não para.",
+   "t0": 0.3,
+   "t1": 8.075
+  },
+  {
+   "id": "n02",
+   "who": "eua_rm_eu",
+   "text": "Chicago, inverno, duas da manhã. Eu tava voltando de um baile pela Archer Avenue.",
+   "t0": 8.675,
+   "t1": 15.157
+  },
+  {
+   "id": "n03",
+   "who": "eua_rm_eu",
+   "text": "Aí eu vi ela. Na beira da estrada, na neve. Uma moça de vestido branco. Sem casaco.",
+   "t0": 15.657,
+   "t1": 21.919
+  },
+  {
+   "id": "m01",
+   "who": "eua_mary",
+   "text": "Você me leva pra casa? É pertinho.",
+   "t0": 22.52,
+   "t1": 24.772
+  },
+  {
+   "id": "n04",
+   "who": "eua_rm_eu",
+   "text": "Ela entrou. A mão dela encostou na minha. Tava fria. Fria como gelo.",
+   "t0": 25.372,
+   "t1": 30.903
+  },
+  {
+   "id": "n05",
+   "who": "eua_rm_eu",
+   "text": "Ela não falava. Só olhava pela janela. E tinha cheiro de flor. Flor velha.",
+   "t0": 31.503,
+   "t1": 37.407
+  },
+  {
+   "id": "m02",
+   "who": "eua_mary",
+   "text": "Para aqui. É aqui que eu moro.",
+   "t0": 38.007,
+   "t1": 39.872
+  },
+  {
+   "id": "n06",
+   "who": "eua_rm_eu",
+   "text": "A gente tava na frente do portão do Cemitério Resurrection.",
+   "t0": 40.672,
+   "t1": 44.268
+  },
+  {
+   "id": "n07",
+   "who": "eua_rm_eu",
+   "text": "Eu virei pra perguntar o que ela queria dizer... e o banco tava vazio. A porta continuava fechada.",
+   "t0": 44.968,
+   "t1": 51.232
+  },
+  {
+   "id": "n08",
+   "who": "eua_rm_eu",
+   "text": "Pela grade do portão, eu vi um vestido branco, andando entre os túmulos.",
+   "t0": 51.932,
+   "t1": 57.408
+  },
+  {
+   "id": "n09",
+   "who": "eua_rm_eu",
+   "text": "Dizem que o nome dela é Mary. Ela morreu voltando de um baile, quase cem anos atrás. E até hoje tenta voltar pra casa.",
+   "t0": 58.008,
+   "t1": 66.711
+  },
+  {
+   "id": "n10",
+   "who": "eua_rm_eu",
+   "text": "Então, se uma moça de branco acenar pra você na Archer Avenue... continua dirigindo.",
+   "t0": 67.311,
+   "t1": 73.989
+  }
+ ]
+}

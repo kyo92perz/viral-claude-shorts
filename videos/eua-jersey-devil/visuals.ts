@@ -1,5 +1,5 @@
 // <lines>
-const JD_LINES = [{"who": "us_narr", "t0": 0.3, "t1": 6.163}, {"who": "us_narr", "t0": 6.763, "t1": 14.04}, {"who": "us_man", "t0": 14.54, "t1": 20.073}, {"who": "us_narr", "t0": 20.673, "t1": 24.626}, {"who": "us_narr", "t0": 25.126, "t1": 30.52}, {"who": "us_narr", "t0": 31.32, "t1": 36.1}, {"who": "us_narr", "t0": 36.6, "t1": 43.998}, {"who": "us_narr", "t0": 44.598, "t1": 47.62}, {"who": "us_man", "t0": 48.32, "t1": 51.624}, {"who": "us_narr", "t0": 52.224, "t1": 57.848}, {"who": "us_narr", "t0": 58.448, "t1": 64.489}, {"who": "us_narr", "t0": 65.189, "t1": 70.335}];
+const JD_LINES = [{"who": "eua_jd_eu", "t0": 0.3, "t1": 6.288}, {"who": "eua_jd_eu", "t0": 6.888, "t1": 14.68}, {"who": "eua_jd_tio", "t0": 15.18, "t1": 21.776}, {"who": "eua_jd_eu", "t0": 22.376, "t1": 26.391}, {"who": "eua_jd_eu", "t0": 26.891, "t1": 31.964}, {"who": "eua_jd_eu", "t0": 32.764, "t1": 36.965}, {"who": "eua_jd_eu", "t0": 37.465, "t1": 44.387}, {"who": "eua_jd_eu", "t0": 44.987, "t1": 48.515}, {"who": "eua_jd_tio", "t0": 49.215, "t1": 51.296}, {"who": "eua_jd_eu", "t0": 51.896, "t1": 57.476}, {"who": "eua_jd_eu", "t0": 58.076, "t1": 63.358}, {"who": "eua_jd_eu", "t0": 64.058, "t1": 69.745}];
 // </lines>
 // =====================================================================
 //  THE JERSEY DEVIL: the shots. Cast and sets in world.ts, the shot list in tools/make-scenes.py.
@@ -22,7 +22,7 @@ const jdSnow = (id: string, seed = 1) => bzParticles(id, 'dust', 40, [0, 0, 1080
 defineVisuals({
   // ---------------- the hook: red eyes between the pines, frame 1
   hook: { bg: '#060a1a', html: () => bzShot(`${jdWoods(4)}<g id="ey">${bzGlow('eg', 640, 980, 120, '#ff2a1a', 0.5)}<ellipse cx="610" cy="980" rx="16" ry="10" fill="#ff2a1a"/><ellipse cx="670" cy="980" rx="16" ry="10" fill="#ff2a1a"/></g>${jdPine(820, 1350, 1.3)}${jdPine(240, 1380, 1.4)}${jdSnow('sn', 2)}`,
-      `${jdSay('hk', "DON'T GO LOOK", 540, 1560, -4, '#c8201a', '#fff', 100)}${bzVignette(0.7)}`),
+      `${jdSay('hk', 'NÃO VAI OLHAR', 540, 1560, -4, '#c8201a', '#fff', 100)}${bzVignette(0.7)}`),
     anim(tl, s, K, $) { bzHook(tl, $('#hk'), s.t0); bzParticlesGo(tl, $('#sn'), 'dust', s.t0, s.t1); tl.fromTo($('#ey'), { opacity: 1 }, { opacity: 0.1, duration: 0.07, yoyo: true, repeat: 1 }, K('h') + 0.4);
       bzPush(tl, $('#cam'), s.t0, s.t1, 1, 1.15, 640, 980); bzHandheld(tl, $('#cam'), s.t0, s.t1, 4); } },
   title: { bg: '#060a1a', html: () => bzShot(`${jdWoods(5)}<g id="sil" opacity="0">${jdDevil('jd', 540, 1200, 0.7)}</g>`, `${jdSay('tt', 'O DIABO DE JERSEY', 540, 400, -4, '#c8201a', '#fff', 120)}${bzFlash('fl', '#c8201a')}${bzVignette(0.7)}`),

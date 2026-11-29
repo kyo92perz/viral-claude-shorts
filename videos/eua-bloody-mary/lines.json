@@ -1,0 +1,89 @@
+{
+ "duration": 57.739,
+ "lines": [
+  {
+   "id": "n01",
+   "who": "eua_bm_eu",
+   "text": "Se você falar o nome dela três vezes num espelho escuro... não vira pra trás. Ela já tá atrás de você.",
+   "t0": 0.3,
+   "t1": 5.548
+  },
+  {
+   "id": "n02",
+   "who": "eua_bm_eu",
+   "text": "Era a festa do pijama dos meus treze anos. Cinco meninas, um banheiro e um desafio idiota.",
+   "t0": 6.148,
+   "t1": 11.824
+  },
+  {
+   "id": "k01",
+   "who": "eua_bm_amiga",
+   "text": "Luz apagada. Vela acesa. Fala três vezes. A não ser que você tenha medo.",
+   "t0": 12.324,
+   "t1": 16.927
+  },
+  {
+   "id": "n03",
+   "who": "eua_bm_eu",
+   "text": "Eu não tinha medo. Fiquei na frente do espelho, com a vela tremendo na mão.",
+   "t0": 17.527,
+   "t1": 21.553
+  },
+  {
+   "id": "n04",
+   "who": "eua_bm_eu",
+   "text": "Bloody Mary. Bloody Mary.",
+   "t0": 22.053,
+   "t1": 24.9
+  },
+  {
+   "id": "n05",
+   "who": "eua_bm_eu",
+   "text": "Antes de eu falar pela terceira vez... a vela apagou sozinha.",
+   "t0": 25.8,
+   "t1": 29.049
+  },
+  {
+   "id": "n06",
+   "who": "eua_bm_eu",
+   "text": "Todo mundo riu. Eu não. Porque no espelho, o meu reflexo ainda segurava a vela acesa.",
+   "t0": 29.749,
+   "t1": 34.543
+  },
+  {
+   "id": "n07",
+   "who": "eua_bm_eu",
+   "text": "Aí o meu reflexo sorriu. Eu não tava sorrindo.",
+   "t0": 35.243,
+   "t1": 37.726
+  },
+  {
+   "id": "m01",
+   "who": "eua_mary",
+   "text": "Você não terminou. Fala de novo.",
+   "t0": 38.526,
+   "t1": 40.265
+  },
+  {
+   "id": "n08",
+   "who": "eua_bm_eu",
+   "text": "Eu gritei e acendi a luz. O espelho tava normal. Todo mundo disse que eu inventei.",
+   "t0": 40.965,
+   "t1": 45.757
+  },
+  {
+   "id": "n09",
+   "who": "eua_bm_eu",
+   "text": "Mas na manhã seguinte, tinha três palavras no vidro. Escritas do outro lado.",
+   "t0": 46.357,
+   "t1": 51.789
+  },
+  {
+   "id": "n10",
+   "who": "eua_bm_eu",
+   "text": "Então... quantas vezes você acabou de falar o nome dela na sua cabeça?",
+   "t0": 52.489,
+   "t1": 56.139
+  }
+ ]
+}
