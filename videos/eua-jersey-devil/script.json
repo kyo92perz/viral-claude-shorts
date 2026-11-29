@@ -1,0 +1,89 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "lines": [
+  {
+   "id": "n01",
+   "who": "eua_jd_eu",
+   "text": "Se você ouvir uma mulher gritando no meio do mato, à noite, em Nova Jersey... não vai olhar. Não é uma mulher.",
+   "pause": 0.6,
+   "emo": 0.65
+  },
+  {
+   "id": "n02",
+   "who": "eua_jd_eu",
+   "text": "O meu tio Ray tinha uma cabana bem no meio da floresta de pinheiros, no sul de Nova Jersey. Quilômetros de mato. Sem sinal.",
+   "pause": 0.5,
+   "emo": 0.45
+  },
+  {
+   "id": "r01",
+   "who": "eua_jd_tio",
+   "text": "O povo diz que uma mulher teve treze filhos aqui. O último criou asas e saiu voando pela chaminé.",
+   "pause": 0.6,
+   "emo": 0.55
+  },
+  {
+   "id": "n03",
+   "who": "eua_jd_eu",
+   "text": "Ele riu. Mas naquela noite, o cachorro não parava de rosnar pra janela.",
+   "pause": 0.5
+  },
+  {
+   "id": "n04",
+   "who": "eua_jd_eu",
+   "text": "Aí a gente ouviu. Um grito. Agudo e comprido. Parecia uma mulher, mas errado.",
+   "pause": 0.8,
+   "emo": 0.7
+  },
+  {
+   "id": "n05",
+   "who": "eua_jd_eu",
+   "text": "O tio Ray pegou a lanterna e foi lá fora. Eu fiquei olhando da varanda.",
+   "pause": 0.5,
+   "emo": 0.55
+  },
+  {
+   "id": "n06",
+   "who": "eua_jd_eu",
+   "text": "A luz bateu em alguma coisa no telhado do galpão. Cascos. Depois um rabo comprido. Depois asas, de morcego gigante.",
+   "pause": 0.6,
+   "emo": 0.7
+  },
+  {
+   "id": "n07",
+   "who": "eua_jd_eu",
+   "text": "E em cima... uma cabeça de cavalo. Com olhos vermelhos.",
+   "pause": 0.7,
+   "emo": 0.75
+  },
+  {
+   "id": "r02",
+   "who": "eua_jd_tio",
+   "text": "Jake! Pra dentro! Tranca a porta!",
+   "pause": 0.6,
+   "emo": 0.9
+  },
+  {
+   "id": "n08",
+   "who": "eua_jd_eu",
+   "text": "Ele pulou pro céu, e o galpão inteiro tremeu. A gente ouviu asas em cima do telhado a noite toda.",
+   "pause": 0.6,
+   "emo": 0.65
+  },
+  {
+   "id": "n09",
+   "who": "eua_jd_eu",
+   "text": "De manhã, tinha marca de casco na neve. No nosso telhado. Indo direto pra chaminé.",
+   "pause": 0.7,
+   "emo": 0.7
+  },
+  {
+   "id": "n10",
+   "who": "eua_jd_eu",
+   "text": "Então, se um dia você tiver no mato, à noite, e ouvir uma mulher gritar... fica dentro de casa.",
+   "pause": 0.4,
+   "emo": 0.6
+  }
+ ]
+}

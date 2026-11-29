@@ -1,0 +1,90 @@
+{
+ "lead": 0.3,
+ "tail": 1.2,
+ "lines": [
+  {
+   "id": "n01",
+   "who": "eua_bm_eu",
+   "text": "Se você falar o nome dela três vezes num espelho escuro... não vira pra trás. Ela já tá atrás de você.",
+   "pause": 0.6,
+   "emo": 0.65
+  },
+  {
+   "id": "n02",
+   "who": "eua_bm_eu",
+   "text": "Era a festa do pijama dos meus treze anos. Cinco meninas, um banheiro e um desafio idiota.",
+   "pause": 0.5,
+   "emo": 0.45
+  },
+  {
+   "id": "k01",
+   "who": "eua_bm_amiga",
+   "text": "Luz apagada. Vela acesa. Fala três vezes. A não ser que você tenha medo.",
+   "pause": 0.6,
+   "emo": 0.55
+  },
+  {
+   "id": "n03",
+   "who": "eua_bm_eu",
+   "text": "Eu não tinha medo. Fiquei na frente do espelho, com a vela tremendo na mão.",
+   "pause": 0.5,
+   "emo": 0.55
+  },
+  {
+   "id": "n04",
+   "who": "eua_bm_eu",
+   "text": "Bloody Mary. Bloody Mary.",
+   "pause": 0.9,
+   "emo": 0.7
+  },
+  {
+   "id": "n05",
+   "who": "eua_bm_eu",
+   "text": "Antes de eu falar pela terceira vez... a vela apagou sozinha.",
+   "pause": 0.7,
+   "emo": 0.7
+  },
+  {
+   "id": "n06",
+   "who": "eua_bm_eu",
+   "text": "Todo mundo riu. Eu não. Porque no espelho, o meu reflexo ainda segurava a vela acesa.",
+   "pause": 0.7,
+   "emo": 0.75
+  },
+  {
+   "id": "n07",
+   "who": "eua_bm_eu",
+   "text": "Aí o meu reflexo sorriu. Eu não tava sorrindo.",
+   "pause": 0.8,
+   "emo": 0.8
+  },
+  {
+   "id": "m01",
+   "who": "eua_mary",
+   "text": "Você não terminou. Fala de novo.",
+   "pause": 0.7,
+   "emo": 0.7
+  },
+  {
+   "id": "n08",
+   "who": "eua_bm_eu",
+   "text": "Eu gritei e acendi a luz. O espelho tava normal. Todo mundo disse que eu inventei.",
+   "pause": 0.6,
+   "emo": 0.6
+  },
+  {
+   "id": "n09",
+   "who": "eua_bm_eu",
+   "text": "Mas na manhã seguinte, tinha três palavras no vidro. Escritas do outro lado.",
+   "pause": 0.7,
+   "emo": 0.65
+  },
+  {
+   "id": "n10",
+   "who": "eua_bm_eu",
+   "text": "Então... quantas vezes você acabou de falar o nome dela na sua cabeça?",
+   "pause": 0.4,
+   "emo": 0.6
+  }
+ ]
+}

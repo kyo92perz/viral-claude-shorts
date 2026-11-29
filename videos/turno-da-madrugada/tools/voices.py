@@ -156,6 +156,13 @@ VOICES = {
     "ps_vo": ("pm_santa", 0.92, st(-2) + ",acompressor=threshold=0.1:ratio=3:makeup=2,equalizer=f=150:t=q:w=1:g=2"),
     # AMERICAN LEGENDS (canal dos EUA, em inglês; ver canais.md): narradores e papéis comuns. Episódios novos podem somar ids "us_<ep>_<papel>".
     "us_narr": ("am_michael", 0.98, "acompressor=threshold=0.1:ratio=3:makeup=2,equalizer=f=160:t=q:w=1:g=1.5"),
+    # LENDAS DOS EUA (série em português, dublada)
+    "eua_bm_eu": ("pf_dora", 1.02, st(2) + ",equalizer=f=250:t=q:w=1:g=1.5"),
+    "eua_bm_amiga": ("pf_dora", 1.08, st(4.5)),
+    "eua_mary": ("pf_dora", 0.86, st(-3.5) + ",aecho=0.6:0.55:60:0.3,highpass=f=200,lowpass=f=4800"),
+    "eua_jd_eu": ("pm_alex", 1.0, st(2) + ",equalizer=f=200:t=q:w=1:g=1.5"),
+    "eua_jd_tio": ("piper:cadu", 0.97, st(-2) + ",equalizer=f=150:t=q:w=1:g=2"),
+    "eua_rm_eu": ("pm_santa", 0.98, st(-1) + ",acompressor=threshold=0.1:ratio=3:makeup=2,equalizer=f=140:t=q:w=1:g=2"),
     "us_narrf": ("af_heart", 1.0, "equalizer=f=220:t=q:w=1:g=1.5"),
     "us_kid": ("am_michael", 1.05, st(3)),
     "us_girl": ("af_bella", 1.05, st(2)),
