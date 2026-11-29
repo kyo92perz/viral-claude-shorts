@@ -39,3 +39,10 @@ teste inicial. Antes de culpar o nicho, conferir: país do canal = Estados Unido
 conteúdo para crianças", vídeos públicos sem restrição, e de quais países vieram as poucas views (Studio → Público).
 Próxima aposta discutida: nicho "What if / ciência" em inglês (Shorts de ciência, espaço e história têm as maiores
 medianas entre canais sem rosto, segundo análise de 1.790 canais de nov/2026).
+
+## Fim da série "Lendas do Brasil" — relato do usuário, 29/nov/2026
+A série terminou no EP.19 (top 7 das lendas do interior, 1:44). O usuário relatou que o canal "rendeu view, mas não
+tanto, já tava parando": as lendas esgotaram o tema principal. Pedido: um nicho novo de Shorts animados. Opções
+avaliadas na conversa de 29/nov (notas de 0 a 35): superstições/"regras da vó" (a mais alta, reaproveita a fórmula
+parente + regra que fez 18 mil), "e se…?" com o Tuco, histórias animadas do dia a dia brasileiro e microdrama animado
+em capítulos.
