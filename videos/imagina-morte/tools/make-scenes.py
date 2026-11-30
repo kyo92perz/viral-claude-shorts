@@ -1,0 +1,82 @@
+#!/usr/bin/env python3
+"""IMAGINA SÓ: "E se você pudesse ver o que acontece depois da sua morte?" -> words.json, scenes.json, speech windows in visuals-cartoon.ts.
+Run from the repo root:  python3 videos/imagina-morte/tools/make-scenes.py && node core/scenes.ts videos/imagina-morte"""
+import os, sys, json
+V = os.path.join(os.path.dirname(os.path.abspath(__file__)), '..'); sys.path.insert(0, os.path.join(V, '..', '..', 'core'))
+from shots import build
+
+C, P, E, Q, W, EP, T, SAD, TR, D, S0 = 'calm', 'playful', 'energetic', 'curious', 'wonder', 'epic', 'tense', 'sad', 'triumphant', 'dark', 'silence'
+RM, CR, WI, DR = ['room'], ['crowd'], ['wind'], ['drone']
+SHOTS = [
+ ('hook', 'a01', 0, None, W, RM, [('v', 'a01', 9, 0, 'shimmer')]),
+ ('hook2', 'a01', 19, None, SAD, RM, []),
+ ('tease1', 'a02', 0, -0.2, SAD, RM, []),
+ ('tease2', 'a02', 8, None, SAD, WI, []),
+ ('tease3', 'a02', 17, None, W, DR, []),
+ ('title', 'a03', 0, -0.2, EP, DR, [('t', 'a03', 2, 0, 'impact')]),
+ ('court', 'b01', 0, -0.3, P, CR, []),
+ ('fall', 'b01', 11, None, T, CR, [('p', 'b01', 16, 0, 'hit'), ('c', 'b01', 20, -0.3, 'thud')]),
+ ('rise', 't01', 0, -0.2, W, [], []),
+ ('heart', 'b02', 0, -0.2, T, [], [('k', 'b02', 17, 0, 'tick')]),
+ ('brain', 'c01', 0, -0.2, Q, [], [('d', 'c01', 11, 0, 'off'), ('l', 'c01', 19, 0, 'pop')]),
+ ('spike', 'c02', 0, -0.2, Q, [], [('s', 'c02', 32, 0, 'shimmer')]),
+ ('nde', 'c03', 0, -0.2, W, DR, [('t', 'c03', 14, 0, 'pop'), ('l', 'c03', 16, 0, 'pop'), ('f', 'c03', 18, 0, 'pop')]),
+ ('clock', 'c04', 0, -0.2, T, [], [('m', 'c04', 8, 0, 'tick')]),
+ ('film', 't02', 0, -0.2, W, DR, [('a', 't02', 9, 0, 'pop'), ('v', 't02', 12, 0, 'pop'), ('b', 't02', 17, 0, 'pop')]),
+ ('cpr', 'd01', 0, -0.2, T, RM, [('c', 'd01', 10, 0, 'boom'), ('d', 'd01', 11, 0, 'boom')]),
+ ('ceiling', 'd01', 14, None, SAD, RM, []),
+ ('obito', 'm01', 0, -0.3, S0, [], []),
+ ('hear', 'd02', 0, -0.3, Q, [], [('o', 'd02', 10, 0, 'pop'), ('c', 'd02', 21, 0, 'pop')]),
+ ('speak', 'd03', 0, -0.2, SAD, RM, []),
+ ('run', 'e01', 0, -0.2, T, ['steps'], []),
+ ('mae', 'ma01', 0, -0.2, T, RM, []),
+ ('grita', 't03', 0, -0.2, SAD, RM, []),
+ ('pass', 'e02', 0, -0.2, SAD, RM, [('p', 'e02', 18, 0, 'shimmer')]),
+ ('wake', 'f01', 0, -0.4, SAD, CR, [('c', 'f01', 13, 0, 'pop')]),
+ ('guests', 'f02', 0, -0.2, SAD, CR, [('m', 'f02', 9, 0, 'pop'), ('v', 'f02', 22, 0, 'pop')]),
+ ('biel', 'k01', 0, -0.2, SAD, [], []),
+ ('notice', 'f03', 0, -0.2, Q, [], [('x', 'f03', 20, 0, 'hit'), ('h', 'f03', 30, 0, 'shimmer')]),
+ ('laugh', 'f04', 0, -0.2, P, CR, []),
+ ('dad', 'f05', 0, -0.2, SAD, [], []),
+ ('paitalk', 'p01', 0, -0.2, SAD, [], []),
+ ('tucopai', 't06', 0, -0.2, SAD, [], []),
+ ('vo', 'v01', 0, -0.2, SAD, [], []),
+ ('tucovo', 't04', 0, -0.2, SAD, [], []),
+ ('burial', 'g01', 0, -0.4, SAD, WI, []),
+ ('stone', 'g03', 0, -0.2, SAD, WI, [('d', 'g03', 19, 0, 'shimmer')]),
+ ('question', 'g02', 0, -0.2, Q, WI, []),
+ ('rigor', 'h01', 0, -0.3, Q, [], []),
+ ('myth', 'h02', 0, -0.2, P, [], [('m', 'h02', 17, 0, 'impact')]),
+ ('donor', 'h03', 0, -0.2, W, RM, [('d', 'h03', 10, 0, 'pop'), ('c', 'h03', 21, 0, 'heart')]),
+ ('where', 'i01', 0, -0.4, W, DR, []),
+ ('tunnel', 'i02', 0, -0.2, W, DR, [('t', 'i02', 15, 0, 'whoosh'), ('l', 'i02', 17, 0, 'shimmer')]),
+ ('kin', 'i04', 0, -0.2, W, DR, []),
+ ('aware', 'i03', 0, -0.2, Q, [], [('q', 'i03', 19, 0, 'pop')]),
+ ('heaven', 'j01', 0, -0.3, W, [], [('c', 'j01', 19, 0, 'shimmer')]),
+ ('reinc', 'j02', 0, -0.2, W, [], [('r', 'j02', 22, 0, 'pop')]),
+ ('silence', 'j03', 0, -0.2, S0, [], []),
+ ('nobody', 'j04', 0, -0.2, W, [], []),
+ ('light', 'k02', 0, -0.3, W, DR, [('p', 'k02', 14, 0, 'shimmer'), ('v', 'k02', 21, 0, 'sting')]),
+ ('volta', 'ma02', 0, -0.2, SAD, [], []),
+ ('rewind', 'l01', 0, -0.3, T, [], []),
+ ('truth', 'l02', 0, -0.2, T, CR, [('q', 'l02', 27, 0, 'tick')]),
+ ('pulse', 'm02', 0, -0.2, TR, CR, []),
+ ('wakeup', 'l03', 0, -0.2, TR, CR, [('s', 'l03', 1, 0, 'boom'), ('o', 'l03', 9, 0, 'shimmer')]),
+ ('ouvi', 't05', 0, -0.2, TR, [], []),
+ ('after', 'n01', 0, -0.4, C, RM, []),
+ ('sunday', 'n02', 0, -0.2, P, RM, []),
+ ('biel2', 'n02', 9, None, P, [], [('o', 'n02', 18, 0, 'pop')]),
+ ('mina2', 'n02', 19, None, P, [], []),
+ ('lesson', 'n03', 0, -0.2, TR, [], []),
+ ('think', 'n04', 0, -0.2, C, RM, []),
+ ('samu', 'o01', 0, -0.3, C, [], []),
+ ('ask', 'z01', 0, -0.3, P, [], []),
+ ('sub', 'z02', 0, -0.2, P, [], []),
+]
+build(V, SHOTS, {'style': '2.5d_cartoon', 'fps': 24, 'format': '16:9', 'renderScale': 0.6, 'captions': True,
+      'music': {'bpm': 84, 'key': 'D'},
+      'notes': 'IMAGINA SÓ: what if you could watch what happens after your death? Tuco (17) collapses in PE class; his blue spirit watches the hospital, the corridor, the wake, the burial, what science knows about the body and the brain, then the tunnel, the light, heaven, reincarnation and silence, until his mother calls him back: it was a cardiac arrest and he is resuscitated. HUD: day + moment. Shot list in tools/make-scenes.py.'},
+      talk='IM_LINES', visuals='visuals-cartoon.ts')
+sp = os.path.join(V, 'scenes.json'); d = json.load(open(sp))
+for sc in d['scenes']: sc['title'] = ' '
+json.dump(d, open(sp, 'w'), ensure_ascii=False, indent=1)
