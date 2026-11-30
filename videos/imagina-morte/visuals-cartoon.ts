@@ -1,5 +1,5 @@
 // <lines>
-const IM_LINES: { who: string; t0: number; t1: number }[] = [];
+const IM_LINES = [{"who": "im_narr", "t0": 0.3, "t1": 8.64}, {"who": "im_narr", "t0": 9.44, "t1": 16.841}, {"who": "im_narr", "t0": 17.641, "t1": 24.672}, {"who": "im_narr", "t0": 25.672, "t1": 32.258}, {"who": "im_tuco", "t0": 32.858, "t1": 36.508}, {"who": "im_narr", "t0": 37.108, "t1": 43.491}, {"who": "im_narr", "t0": 44.091, "t1": 52.128}, {"who": "im_narr", "t0": 52.728, "t1": 65.858}, {"who": "im_narr", "t0": 66.658, "t1": 73.366}, {"who": "im_narr", "t0": 74.166, "t1": 83.457}, {"who": "im_tuco", "t0": 84.257, "t1": 89.544}, {"who": "im_narr", "t0": 90.344, "t1": 96.942}, {"who": "im_med", "t0": 97.542, "t1": 100.2}, {"who": "im_narr", "t0": 101.2, "t1": 112.242}, {"who": "im_narr", "t0": 113.042, "t1": 117.833}, {"who": "im_narr", "t0": 118.833, "t1": 122.415}, {"who": "im_mae", "t0": 123.015, "t1": 126.223}, {"who": "im_tuco", "t0": 126.823, "t1": 131.624}, {"who": "im_narr", "t0": 132.424, "t1": 139.372}, {"who": "im_narr", "t0": 140.372, "t1": 147.945}, {"who": "im_narr", "t0": 148.545, "t1": 157.056}, {"who": "im_biel", "t0": 157.656, "t1": 163.313}, {"who": "im_narr", "t0": 164.113, "t1": 174.607}, {"who": "im_narr", "t0": 175.507, "t1": 183.964}, {"who": "im_narr", "t0": 184.564, "t1": 190.205}, {"who": "im_pai", "t0": 190.805, "t1": 199.252}, {"who": "im_tuco", "t0": 200.252, "t1": 202.349}, {"who": "im_vo", "t0": 203.349, "t1": 208.984}, {"who": "im_tuco", "t0": 209.984, "t1": 213.118}, {"who": "im_narr", "t0": 214.118, "t1": 218.619}, {"who": "im_narr", "t0": 219.419, "t1": 227.775}, {"who": "im_narr", "t0": 228.775, "t1": 234.788}, {"who": "im_narr", "t0": 235.588, "t1": 245.537}, {"who": "im_narr", "t0": 246.137, "t1": 254.642}, {"who": "im_narr", "t0": 255.442, "t1": 265.235}, {"who": "im_narr", "t0": 266.235, "t1": 276.773}, {"who": "im_narr", "t0": 277.573, "t1": 284.146}, {"who": "im_narr", "t0": 284.946, "t1": 294.652}, {"who": "im_narr", "t0": 295.252, "t1": 303.511}, {"who": "im_narr", "t0": 304.311, "t1": 315.505}, {"who": "im_narr", "t0": 316.305, "t1": 325.112}, {"who": "im_narr", "t0": 325.912, "t1": 332.495}, {"who": "im_narr", "t0": 333.095, "t1": 340.626}, {"who": "im_narr", "t0": 341.226, "t1": 347.61}, {"who": "im_narr", "t0": 348.21, "t1": 353.505}, {"who": "im_narr", "t0": 354.305, "t1": 362.347}, {"who": "im_narr", "t0": 363.347, "t1": 369.593}, {"who": "im_mae", "t0": 370.393, "t1": 372.666}, {"who": "im_narr", "t0": 373.666, "t1": 376.985}, {"who": "im_narr", "t0": 377.585, "t1": 387.642}, {"who": "im_med", "t0": 388.442, "t1": 391.307}, {"who": "im_narr", "t0": 392.307, "t1": 398.31}, {"who": "im_tuco", "t0": 399.11, "t1": 400.496}, {"who": "im_narr", "t0": 401.496, "t1": 406.504}, {"who": "im_narr", "t0": 407.104, "t1": 415.089}, {"who": "im_narr", "t0": 415.889, "t1": 422.649}, {"who": "im_narr", "t0": 423.649, "t1": 432.023}, {"who": "im_narr", "t0": 433.023, "t1": 442.05}, {"who": "im_narr", "t0": 442.85, "t1": 452.436}, {"who": "im_narr", "t0": 453.236, "t1": 461.019}, {"who": "im_narr", "t0": 461.619, "t1": 465.778}];
 // </lines>
 // =====================================================================
 //  IMAGINA SÓ, AFTER DEATH (2.5D): every scene poses the camera, the light, the cast and the props from t. World in
@@ -44,7 +44,7 @@ const tSign = (st: tmS, key: string, text: string, at: tm_V3, w: number, bg = '#
   st.card({ key: `tm-sign-${key}-${text}`, cw, ch, at, w, h: (w * ch) / cw, draw: (p: any) => {
     const g: CanvasRenderingContext2D = p.g; g.fillStyle = '#1e2350'; g.beginPath(); (g as any).roundRect(6, 6, cw - 12, ch - 12, 40); g.fill();
     g.fillStyle = bg; g.beginPath(); (g as any).roundRect(18, 16, cw - 36, ch - 34, 32); g.fill();
-    g.fillStyle = fg; g.font = '900 112px "Arial Black", Arial, sans-serif'; g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, cw / 2, ch / 2 + 6);
+    g.fillStyle = fg; let fs = 112; g.font = `900 ${fs}px "Arial Black", Arial, sans-serif`; const mw = g.measureText(text).width; if (mw > cw - 80) { fs = Math.floor(fs * (cw - 80) / mw); g.font = `900 ${fs}px "Arial Black", Arial, sans-serif`; } g.textAlign = 'center'; g.textBaseline = 'middle'; g.fillText(text, cw / 2, ch / 2 + 6);
   } });
 };
 // a picture card drawn with the canvas (props, diagrams); fn draws on a cw x ch canvas
@@ -127,7 +127,7 @@ const fx = (st: tmS, k: string, t: number) => tTalk(k, t);
 const mtCourtCam = (st: tmS, u: number) => tCam(st, u, tP(Q, -3, 2.2, 12), tP(Q, 1, 2.0, 10), tP(Q, -2, 1.0, 1), tP(Q, 1, 1.0, 1), 44, 0);
 const mtHospCam = (st: tmS, u: number, z = 3) => tCam(st, u, tP(H, 0.6, 3.4, z), tP(H, 0.2, 3.2, z - 0.8), tP(H, 0, 0.8, -2), tP(H, 0, 0.9, -2.1), 50, 0);
 const mtBody = (st: tmS, e = 'closed', m = 'flat') => tLie(st, 'tucoe', tP(H, 0, 1.05, -2.1), 1.9, { e, m });
-const mtWake = (st: tmS, t: number, many = true) => { tLie(st, 'tucoe', tP(P, 0, 1.2, -2.6), 1.7, { e: 'closed', m: 'flat' });
+const mtWake = (st: tmS, t: number, many = true, body = true) => { if (body) tLie(st, 'tucoe', tP(P, 0, 1.2, -2.6), 1.7, { e: 'closed', m: 'flat' });
   tPic(st, 'photo', tP(P, -2.9, 1.3, -3.2), 0.6, 300, 380, (g) => { g.fillStyle = '#c8a050'; g.fillRect(0, 0, 300, 380); g.fillStyle = '#cfe8f4'; g.fillRect(24, 24, 252, 332); g.fillStyle = '#fff'; g.beginPath(); g.arc(150, 170, 80, 0, 7); g.fill(); g.strokeStyle = INK; g.lineWidth = 8; g.stroke(); g.fillStyle = '#18141a'; g.beginPath(); g.arc(150, 120, 70, Math.PI, 0); g.fill(); g.beginPath(); g.arc(150, 190, 30, 0.2, 2.9); g.stroke(); tTxt(g, 'TUCO', 150, 320, 40); });
   tPic(st, 'flames', tP(P, -1.55, 1.85, -1.95), 0.18, 64, 96, (g) => { g.fillStyle = '#ffd860'; g.beginPath(); g.ellipse(32, 56, 16, 34, 0, 0, 7); g.fill(); }); tPic(st, 'flames', tP(P, 1.55, 1.85, -1.95), 0.18, 64, 96, (g) => { g.fillStyle = '#ffd860'; g.beginPath(); g.ellipse(32, 56, 16, 34, 0, 0, 7); g.fill(); });
   if (many) { tmPerson(st, 21, 'maep', tP(P, -1.3, 0, -1.3), 1.65, { e: 'closed', m: 'wavy', a: [20, 60] }); tmPerson(st, 22, 'vovo', tP(P, 1.4, 0, -1.2), 1.45, { e: 'closed', m: 'flat' });
@@ -147,8 +147,8 @@ CT.shots([
   { id: 'tease1', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, -1, 2.0, 6), tP(P, 0.5, 2.0, 5), tP(P, 0, 1.1, -2.4), tP(P, 0, 1.1, -2.4), 46, 0); mtWake(st, t); tGhost(st, t, tP(P, 2.6, 0.8, -1.8), 1.5, { e: 'half', m: 'wavy' }); } },
   { id: 'tease2', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); tCam(st, u, tP(CM, 4, 2.2, 7), tP(CM, 2, 2.0, 6), tP(CM, 0, 0.8, -2), tP(CM, 0, 0.8, -2), 46, 0); mtMourners(st); mtCem(st, t);
     tGhost(st, t, tP(CM, -1.4, 0.3, -3.4), 1.5, { e: 'half', m: 'flat' }); } },
-  { id: 'tease3', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); const d = t - s.t0; tCam(st, u, tP(TU, 0, 0, 2), tP(TU, 0, 0, -6), tP(TU, 0, 0, -50), tP(TU, 0, 0, -60), 60, 0);
-    tGhost(st, t, tP(TU, 0, -1.4, -9 - d * 0.8), 1.6, { e: 'wide', m: 'o', a: [40, 40] }); } },
+  { id: 'tease3', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); const d = t - s.t0; tCam(st, u, tP(TU, 0, 0, 1), tP(TU, 0, 0, -1), tP(TU, 0, -0.4, -50), tP(TU, 0, -0.4, -50), 55, 0);
+    tGhost(st, t, tP(TU, 0, -1.3, -3.2 - d * 0.15), 1.6, { e: 'wide', m: 'o', a: [40, 40] }); } },
   { id: 'title', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); tCam(st, u, tP(HV, 0, 3, 14), tP(HV, 0, 3.4, 11), tP(HV, 0, 4, -10), tP(HV, 0, 4.4, -10), 50, 0);
     tGhost(st, t, tP(HV, 0, 0.4, 3), 1.6, { e: 'wide', m: 'o', a: [30, 30] }); tSign(st, 'tt', 'O QUE ACONTECE DEPOIS?', tP(HV, 0, 7.2, -2), 9, '#fbf7ef', INK, tK(s, 't')); } },
   // ---------------- the fall
@@ -170,14 +170,14 @@ CT.shots([
     tHud(st, '1', '00:10'); tSign(st, 'lamp', 'NÃO DESLIGA DE UMA VEZ', tP(U, 0, 1.6, -1.5), 12, '#f6c744', INK, tK(s, 'l')); } },
   { id: 'spike', fn(t: number, u: number, s: Scene, st: tmS) { tStudio(st, u); const k = tC((t - s.t0) / Math.max(1, tK(s, 's') - s.t0 + 0.4)); tPic(st, 'spike' + Math.round(k * 20), tP(U, 0, 6, -2), 15, 900, 500, (g) => tSpike(g, k));
     tSign(st, 'y', 'ESTUDO DE 2023', tP(U, 0, 11.2, -1.5), 8, '#fbf7ef', INK, s.t0 + 0.4); tFlash(st, tBurst(t, tK(s, 's'), 0.5) * 0.6, '255,240,160'); } },
-  { id: 'nde', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); const d = t - s.t0; tCam(st, u, tP(TU, 0, 0.2, 2), tP(TU, 0, 0, -4), tP(TU, 0, 0, -50), tP(TU, 0, 0, -60), 60, 0);
-    tGhost(st, t, tP(TU, 0, -1.3, -8 - d * 0.6), 1.6, { e: 'wide', m: 'o', a: [40, 40] }); tSign(st, 'tn', 'O TÚNEL', tP(TU, -3.2, 1.6, -9), 2.6, '#fbf7ef', INK, tK(s, 't')); tSign(st, 'lz', 'A LUZ', tP(TU, 3.2, 1.6, -9), 2.2, '#f6c744', INK, tK(s, 'l'));
-    tSign(st, 'fm', 'O FILME DA VIDA', tP(TU, 0, 2.6, -9), 3.4, '#e0302a', '#fff', tK(s, 'f')); } },
+  { id: 'nde', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); const d = t - s.t0; tCam(st, u, tP(TU, 0, 0, 1), tP(TU, 0, 0, -0.5), tP(TU, 0, -0.3, -50), tP(TU, 0, -0.3, -50), 55, 0);
+    tGhost(st, t, tP(TU, 0, -1.3, -3.4 - d * 0.1), 1.6, { e: 'wide', m: 'o', a: [40, 40] }); tSign(st, 'tn', 'O TÚNEL', tP(TU, -2.0, 0.6, -4), 1.4, '#fbf7ef', INK, tK(s, 't')); tSign(st, 'lz', 'A LUZ', tP(TU, 2.0, 0.6, -4), 1.2, '#f6c744', INK, tK(s, 'l'));
+    tSign(st, 'fm', 'O FILME DA VIDA', tP(TU, 0, 1.25, -4), 2.2, '#e0302a', '#fff', tK(s, 'f')); } },
   { id: 'clock', fn(t: number, u: number, s: Scene, st: tmS) { tStudio(st, u); const k = tC((t - s.t0) / (s.t1 - s.t0)); tPic(st, 'clk' + Math.round(k * 24), tP(U, -4, 6, -2), 10, 500, 500, (g) => tClk(g, k));
     tSign(st, 'm46', '4 A 6 MINUTOS', tP(U, 6, 8, -1.5), 8, '#e0302a', '#fff', tK(s, 'm')); tSign(st, 'cada', 'CADA SEGUNDO CONTA', tP(U, 6, 4.2, -1.5), 8, '#f6c744', INK, tK(s, 'm') + 1.5); } },
-  { id: 'film', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); const d = t - s.t0; tCam(st, u, tP(TU, 0, 0.3, 1), tP(TU, 0, 0.3, -1.5), tP(TU, 0, 0, -12), tP(TU, 0, 0, -12), 55, 0);
-    tGhost(st, t, tP(TU, 0, -1.4, -7), 1.6, { e: 'dot', m: tTalk('im_tuco', t, 'smile'), a: [30, 30] });
-    ([['bolo', 'a', -3.2], ['vo', 'v', 0], ['bici', 'b', 3.2]] as [string, string, number][]).forEach(([k, key, x]) => { const a = tAppear(t, tK(s, key)); if (a > 0) tPic(st, 'mem-' + k, tP(TU, x, 1.6 + (1 - a) * 0.6, -8), 2.2 * (0.4 + 0.6 * a), 400, 340, (g) => tMem(g, k)); }); } },
+  { id: 'film', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); const d = t - s.t0; tCam(st, u, tP(TU, 0, 0, 1), tP(TU, 0, 0, 0), tP(TU, 0, -0.2, -12), tP(TU, 0, -0.2, -12), 55, 0);
+    tGhost(st, t, tP(TU, 0, -1.3, -3.6), 1.6, { e: 'dot', m: tTalk('im_tuco', t, 'smile'), a: [30, 30] });
+    ([['bolo', 'a', -3.2], ['vo', 'v', 0], ['bici', 'b', 3.2]] as [string, string, number][]).forEach(([k, key, x]) => { const a = tAppear(t, tK(s, key)); if (a > 0) tPic(st, 'mem-' + k, tP(TU, x * 0.55, 0.8 + (1 - a) * 0.3, -4.5), 1.2 * (0.4 + 0.6 * a), 400, 340, (g) => tMem(g, k)); }); } },
   // ---------------- the hospital
   { id: 'cpr', fn(t: number, u: number, s: Scene, st: tmS) { st.light('store'); const c1 = tK(s, 'c'); mtHospCam(st, u); mtBody(st); const pump = Math.sin(t * 12) > 0;
     tmPerson(st, 1, 'med', tP(H, 1.4, 0, -1.8), 1.75, { e: 'angry', m: 'open', a: pump ? [120, 120] : [100, 100] }); tmPerson(st, 2, 'enf', tP(H, -1.5, 0, -1.2), 1.65, { e: 'wide', m: 'o', a: [80, 30] });
@@ -185,7 +185,7 @@ CT.shots([
   { id: 'ceiling', fn(t: number, u: number, s: Scene, st: tmS) { st.light('store'); tCam(st, u, tP(H, -0.5, 4.6, -0.6), tP(H, -0.3, 4.4, -0.9), tP(H, 0, 0.8, -2.1), tP(H, 0, 0.8, -2.1), 55, 0); mtBody(st);
     tmPerson(st, 1, 'med', tP(H, 1.4, 0, -1.8), 1.75, { e: 'angry', m: 'open', a: Math.sin(t * 12) > 0 ? [120, 120] : [100, 100] }); tmPerson(st, 2, 'enf', tP(H, -1.5, 0, -1.2), 1.65, { e: 'wide', m: 'o' });
     tGhost(st, t, tP(H, -0.8, 2.4, -0.4), 1.0, { e: 'wide', m: 'o', a: [60, 60] }); } },
-  { id: 'obito', fn(t: number, u: number, s: Scene, st: tmS) { st.light('store'); tCam(st, u, tP(H, 1.2, 1.7, 1.2), tP(H, 1.0, 1.7, 0.8), tP(H, 1.4, 1.6, -1.8), tP(H, 1.4, 1.6, -1.8), 36, 0); st.dof(8, tP(H, 1.4, 1.6, -1.8));
+  { id: 'obito', fn(t: number, u: number, s: Scene, st: tmS) { st.light('store'); tCam(st, u, tP(H, 0.9, 1.5, 2.4), tP(H, 0.9, 1.5, 2.0), tP(H, 1.4, 1.3, -1.8), tP(H, 1.4, 1.3, -1.8), 44, 0); st.dof(8, tP(H, 1.4, 1.6, -1.8));
     tmPerson(st, 1, 'med', tP(H, 1.4, 0, -1.8), 1.75, { e: 'closed', m: tTalk('im_med', t, 'flat'), a: [10, 10] }); tPic(st, 'wclock', tP(H, 2.6, 2.4, -3.95), 0.6, 300, 300, (g) => { ol(g, 12); g.fillStyle = '#fbf7ef'; g.beginPath(); g.arc(150, 150, 130, 0, 7); g.fill(); g.stroke(); g.lineWidth = 10; g.beginPath(); g.moveTo(150, 150); g.lineTo(150 + 60, 150 + 50); g.moveTo(150, 150); g.lineTo(150 + 30, 150 + 105); g.stroke(); });
     tHud(st, '1', '14:32'); } },
   { id: 'hear', fn(t: number, u: number, s: Scene, st: tmS) { tStudio(st, u); tPic(st, 'ear' + Math.floor(t * 4) % 8, tP(U, -5, 6, -2), 10, 600, 500, (g) => tEar(g, (Math.floor(t * 4) % 8) / 8 + 0.3));
@@ -204,7 +204,7 @@ CT.shots([
   // ---------------- the wake
   { id: 'wake', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, -3, 2.6, 7), tP(P, 0, 2.4, 6.5), tP(P, 0, 1.0, -2), tP(P, 0, 1.0, -2), 50, 0); mtWake(st, t); tHud(st, '2', 'O VELÓRIO');
     tmPerson(st, 26, 'tio', tP(P, 5.4, 0, -3.4), 1.75, { e: 'half', m: 'flat', a: [10, 90] }); tSign(st, 'cafe', 'CAFÉ', tP(P, 5.6, 1.9, -4.2), 1.2, '#fbf7ef', INK, tK(s, 'c')); } },
-  { id: 'guests', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); const d = t - s.t0; tCam(st, u, tP(P, -4, 1.6, 3.6), tP(P, 2.6, 1.6, 3.6), tP(P, -4, 1.3, 0.4), tP(P, 2.6, 1.3, 0.4), 40, 0);
+  { id: 'guests', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); const d = t - s.t0; tCam(st, u, tP(P, -1.0, 1.6, 6.2), tP(P, -0.6, 1.6, 5.6), tP(P, -0.8, 1.2, 0.5), tP(P, -0.6, 1.2, 0.5), 48, 0);
     tmPerson(st, 1, 'prof', tP(P, -4, 0, 0.4), 1.75, { e: 'half', m: 'flat' }); tmPerson(st, 2, 'mina', tP(P, -0.8, 0, 0.6), 1.5, { e: 'closed', m: 'wavy' }); tmPerson(st, 3, 'tio', tP(P, 2.4, 0, 0.4), 1.75, { e: 'half', m: 'flat' });
     tSign(st, 'pr', 'O PROFESSOR', tP(P, -4, 2.3, 0.4), 1.4, '#fbf7ef', INK, s.t0 + 0.3); tSign(st, 'mn', 'A MENINA DA SALA', tP(P, -0.8, 2.1, 0.6), 1.7, '#f29ab8', INK, tK(s, 'm')); tSign(st, 'vz', 'O VIZINHO', tP(P, 2.4, 2.3, 0.4), 1.3, '#fbf7ef', INK, tK(s, 'v')); } },
   { id: 'biel', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, 1.2, 1.5, 0.6), tP(P, 1.0, 1.5, 0.2), tP(P, 0.6, 1.3, -1.6), tP(P, 0.6, 1.3, -1.6), 36, 0); st.dof(9, tP(P, 0.6, 1.3, -1.6));
@@ -216,13 +216,13 @@ CT.shots([
     [['p3', -4.2, 1.4], ['p6', -3.0, 1.0], ['tio', -1.8, 1.3], ['p4', -0.6, 1.6]].forEach(([k, x, z], i) => tmPerson(st, 40 + i, k as string, tP(P, x as number, 0, z as number), 1.7, { e: 'closed', m: ha && i % 2 ? 'grin' : 'wavy', a: [20, i === 0 ? 120 : 30] })); } },
   { id: 'dad', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, 2.6, 1.6, 3.4), tP(P, 3.2, 1.6, 2.8), tP(P, 6.0, 1.2, -1.2), tP(P, 6.0, 1.2, -1.2), 40, 0); st.dof(7, tP(P, 6, 1.2, -1.2));
     tmPerson(st, 1, 'pai', tP(P, 6.0, 0, -1.2), 1.8, { e: 'half', m: 'flat', a: [10, 10], t: -10 }); mtWake(st, t, false); } },
-  { id: 'paitalk', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, 4.8, 1.75, 0.8), tP(P, 5.0, 1.75, 0.4), tP(P, 6.0, 1.6, -1.2), tP(P, 6.0, 1.6, -1.2), 34, 0); st.dof(10, tP(P, 6, 1.6, -1.2));
+  { id: 'paitalk', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, 4.2, 1.5, 2.2), tP(P, 4.4, 1.5, 1.8), tP(P, 6.0, 1.3, -1.2), tP(P, 6.0, 1.3, -1.2), 42, 0); st.dof(10, tP(P, 6, 1.6, -1.2));
     tmPerson(st, 1, 'pai', tP(P, 6.0, 0, -1.2), 1.8, { e: 'closed', m: tTalk('im_pai', t, 'flat'), a: [10, 10], t: -10 }); } },
   { id: 'tucopai', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, 4.4, 1.5, 1.6), tP(P, 4.6, 1.5, 1.2), tP(P, 5.6, 1.2, -1.1), tP(P, 5.6, 1.2, -1.1), 38, 0);
     tmPerson(st, 1, 'pai', tP(P, 6.0, 0, -1.2), 1.8, { e: 'closed', m: 'flat', a: [10, 10], t: -10 }); tGhost(st, t, tP(P, 5.0, 0.05, -0.9), 1.6, { e: 'half', m: tTalk('im_tuco', t, 'wavy'), a: [10, 110] }); } },
   { id: 'vo', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, 1.6, 1.4, 0.8), tP(P, 1.5, 1.4, 0.4), tP(P, 1.2, 1.2, -1.3), tP(P, 1.2, 1.2, -1.3), 36, 0); st.dof(9, tP(P, 1.2, 1.2, -1.3));
     tmPerson(st, 1, 'vovo', tP(P, 1.2, 0, -1.3), 1.45, { e: 'closed', m: tTalk('im_vo', t, 'smile'), a: [10, 40] }); } },
-  { id: 'tucovo', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, 0.4, 1.5, 1.2), tP(P, 0.6, 1.5, 0.8), tP(P, 0.6, 1.2, -1.2), tP(P, 0.6, 1.2, -1.2), 40, 0);
+  { id: 'tucovo', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, 0.4, 1.4, 2.4), tP(P, 0.6, 1.4, 2.0), tP(P, 0.6, 1.1, -1.2), tP(P, 0.6, 1.1, -1.2), 44, 0);
     tmPerson(st, 1, 'vovo', tP(P, 1.2, 0, -1.3), 1.45, { e: 'closed', m: 'smile', a: [10, 40] }); tGhost(st, t, tP(P, 0.1, 0.05, -1.0), 1.6, { e: 'closed', m: tTalk('im_tuco', t, 'wavy'), a: [60, 10] });
     tPic(st, 'tear', tP(P, 0.2, 1.62, -0.9), 0.12, 60, 90, (g) => { g.fillStyle = '#7ac8ff'; g.beginPath(); g.moveTo(30, 0); g.quadraticCurveTo(60, 60, 30, 88); g.quadraticCurveTo(0, 60, 30, 0); g.fill(); }); } },
   // ---------------- the burial
@@ -241,25 +241,25 @@ CT.shots([
     tLie(st, 'p3', tP(H, 0, 1.05, -2.1), 1.9, { e: k >= 1 ? 'dot' : 'closed', m: k >= 1 ? 'smile' : 'flat' }); tSign(st, 'doa', 'DOAÇÃO DE ÓRGÃOS', tP(H, 0, 2.7, -3), 2.6, '#3aa05a', '#fff', tK(s, 'd'));
     if (t > c - 0.3) tPic(st, 'hb' + (Math.sin(t * 10) > 0 ? 1 : 0), tL(tP(H, -3, 2.2, -1), tP(H, 0, 1.3, -2.0), tE(k)), 0.6, 400, 400, (g) => tHeart(g, Math.sin(t * 10) > 0 ? 1 : 0)); } },
   // ---------------- beyond
-  { id: 'where', fn(t: number, u: number, s: Scene, st: tmS) { st.light('golden', { view: [0, -1] }); const d = t - s.t0; tCam(st, u, tP(HV, 0, -6, 18), tP(HV, 0, -2, 16), tP(HV, 0, -4, 0), tP(HV, 0, 0, 0), 50, 0);
+  { id: 'where', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); const d = t - s.t0; tCam(st, u, tP(HV, 0, -6, 18), tP(HV, 0, -2, 16), tP(HV, 0, -4, 0), tP(HV, 0, 0, 0), 50, 0);
     tGhost(st, t, tP(HV, 0, -7 + d * 0.9, 6), 1.6, { e: 'dot', m: 'o', a: [140, 140] }); } },
-  { id: 'tunnel', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); const d = t - s.t0; tCam(st, u, tP(TU, 0, 0.2, 2), tP(TU, 0, 0, -10), tP(TU, 0, 0, -50), tP(TU, 0, 0, -60), 60, 0);
-    tGhost(st, t, tP(TU, 0, -1.3, -7 - d * 1.2), 1.6, { e: 'dot', m: 'smile', a: [30, 30] }); tSign(st, 'paz', 'PAZ', tP(TU, 0, 2.2, -16 - d * 1.2), 3, '#fbf7ef', INK, tK(s, 'l') + 1.2); } },
+  { id: 'tunnel', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); const d = t - s.t0; tCam(st, u, tP(TU, 0, 0, 1), tP(TU, 0, 0, -1.5), tP(TU, 0, -0.3, -50), tP(TU, 0, -0.3, -50), 55, 0);
+    tGhost(st, t, tP(TU, 0, -1.3, -4 - d * 0.2), 1.6, { e: 'dot', m: 'smile', a: [30, 30] }); tSign(st, 'paz', 'PAZ', tP(TU, 0, 1.1, -8), 2, '#fbf7ef', INK, tK(s, 'l') + 1.2); } },
   { id: 'aware', fn(t: number, u: number, s: Scene, st: tmS) { tStudio(st, u); const n = t > tK(s, 'q') ? 4 : 0; tPic(st, 'ppl' + n, tP(U, 0, 5.4, -2), 18, 1100, 320, (g) => tPeople(g, n));
     tSign(st, 'aw', 'ESTUDO DE 2023', tP(U, 0, 10.4, -1.5), 9, '#fbf7ef', INK, s.t0 + 0.3); tSign(st, 'q4', '4 EM CADA 10 LEMBRAVAM', tP(U, 0, 1.4, -1.2), 14, '#f6c744', INK, tK(s, 'q')); } },
-  { id: 'kin', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); tCam(st, u, tP(TU, 0, 0.2, 1), tP(TU, 0, 0.2, -2), tP(TU, 0, 0, -20), tP(TU, 0, 0, -20), 55, 0);
-    tGhost(st, t, tP(TU, -1.2, -1.4, -8), 1.6, { e: 'wide', m: 'o' }); [['p3', 1.4, -11], ['tio', 2.6, -13]].forEach(([k, x, z], i) => { tGlow(st, tP(TU, x as number, -0.2, z as number), 2.6, 0.6); tmPerson(st, 50 + i, k as string, tP(TU, x as number, -1.4, z as number), 1.7, { e: 'closed', m: 'smile', a: [90, 10] }, false); }); } },
+  { id: 'kin', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); tCam(st, u, tP(TU, 0, 0, 1), tP(TU, 0, 0, 0), tP(TU, 0, -0.3, -20), tP(TU, 0, -0.3, -20), 55, 0);
+    tGhost(st, t, tP(TU, -1.0, -1.3, -3.6), 1.6, { e: 'wide', m: 'o' }); [['p3', 1.0, -6], ['tio', 2.0, -7]].forEach(([k, x, z], i) => { tGlow(st, tP(TU, x as number, -0.2, z as number), 2.6, 0.6); tmPerson(st, 50 + i, k as string, tP(TU, x as number, -1.4, z as number), 1.7, { e: 'closed', m: 'smile', a: [90, 10] }, false); }); } },
   { id: 'heaven', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); tCam(st, u, tP(HV, 3, 2.6, 12), tP(HV, 0, 3.2, 9), tP(HV, 0, 4, -10), tP(HV, 0, 4.6, -10), 50, 0);
     tGhost(st, t, tP(HV, 0, 0.4, 1), 1.6, { e: 'dot', m: 'smile', a: [20, 20] }); tSign(st, 'ceu', 'CÉU', tP(HV, 5.5, 6.5, -4), 3, '#f6c744', INK, tK(s, 'c')); } },
   { id: 'reinc', fn(t: number, u: number, s: Scene, st: tmS) { tStudio(st, u); tPic(st, 'cyc' + Math.floor(t * 6) % 12, tP(U, 0, 6, -2), 11, 600, 600, (g) => tCycle(g, (Math.floor(t * 6) % 12) * 0.5236));
     tGhost(st, t, tP(U, 0, 2.6, -1.4), 3.6, { e: 'dot', m: 'smile' }, 0.6); tSign(st, 'esp', 'ESPIRITISMO', tP(U, -9, 9.6, -1.2), 7, '#fbf7ef', INK, s.t0 + 0.4); tSign(st, 're', 'REENCARNAÇÃO', tP(U, 8, 2.4, -1.2), 8, '#7ac8ff', INK, tK(s, 'r')); } },
-  { id: 'silence', fn(t: number, u: number, s: Scene, st: tmS) { st.light('blackout'); tCam(st, u, tP(TU, 0, 0, 2), tP(TU, 0, 0, 0), tP(TU, 0, -0.4, -20), tP(TU, 0, -0.4, -20), 50, 0);
-    tGhost(st, t, tP(TU, 0, -1.4, -9), 1.6, { e: 'closed', m: 'smile' }, 0.4); } },
-  { id: 'nobody', fn(t: number, u: number, s: Scene, st: tmS) { st.light('golden', { view: [0, -1] }); tCam(st, u, tP(HV, 0, 3, 16), tP(HV, 0, 3, 13), tP(HV, 0, 3, -2), tP(HV, 0, 3, -2), 50, 0);
+  { id: 'silence', fn(t: number, u: number, s: Scene, st: tmS) { st.light('blackout'); tCam(st, u, tP(TU, 0, 0, 1), tP(TU, 0, 0, 0), tP(TU, 0, -0.3, -20), tP(TU, 0, -0.3, -20), 50, 0);
+    tGhost(st, t, tP(TU, 0, -1.3, -3.6), 1.6, { e: 'closed', m: 'smile' }, 0.4); tFlash(st, 0.55, '4,6,16'); } },
+  { id: 'nobody', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); tCam(st, u, tP(HV, 0, 3, 16), tP(HV, 0, 3, 13), tP(HV, 0, 3, -2), tP(HV, 0, 3, -2), 50, 0);
     tGhost(st, t, tP(HV, 0, 0.4, 4), 1.6, { e: 'half', m: 'flat', t: Math.sin(t) * 10 }); tSign(st, 's1', 'CÉU', tP(HV, -6, 5, 0), 3.4, '#f6c744', INK, s.t0 + 0.3); tSign(st, 's2', 'OUTRA VIDA', tP(HV, 0, 6.4, -1), 4.4, '#7ac8ff', INK, s.t0 + 0.6); tSign(st, 's3', 'SILÊNCIO', tP(HV, 6, 5, 0), 4, '#5a6280', '#fff', s.t0 + 0.9); } },
-  { id: 'light', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); const p = tK(s, 'p'), d = Math.max(0, t - p); tCam(st, u, tP(TU, 0.6, 0, -2), tP(TU, 0.3, -0.2, -6), tP(TU, 0, -0.4, -40), tP(TU, 0, -0.4, -40), 55, 0);
-    tGhost(st, t, tP(TU, 0, -1.4, -9 - Math.min(1.2, d * 1.2)), 1.6, { ...tWalk(t, 3, t > tK(s, 'v') ? 'wide' : 'dot', 'smile'), t: t > tK(s, 'v') ? 14 : 0 }); tFlash(st, tC((t - s.t0) / (s.t1 - s.t0)) * 0.35, '255,250,230'); } },
-  { id: 'volta', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); tCam(st, u, tP(Q, 0.4, 1.0, 3.6), tP(Q, 0.3, 1.0, 3.0), tP(Q, 0.2, 0.9, 1.6), tP(Q, 0.2, 0.9, 1.6), 34, 0); st.dof(10, tP(Q, 0.2, 0.9, 1.6));
+  { id: 'light', fn(t: number, u: number, s: Scene, st: tmS) { st.light('night'); const p = tK(s, 'p'), d = Math.max(0, t - p); tCam(st, u, tP(TU, 0.4, 0, 1), tP(TU, 0.2, -0.1, -0.5), tP(TU, 0, -0.4, -40), tP(TU, 0, -0.4, -40), 55, 0);
+    tGhost(st, t, tP(TU, 0, -1.3, -3.6 - Math.min(1.2, d * 0.8)), 1.6, { ...tWalk(t, 3, t > tK(s, 'v') ? 'wide' : 'dot', 'smile'), t: t > tK(s, 'v') ? 14 : 0 }); tFlash(st, tC((t - s.t0) / (s.t1 - s.t0)) * 0.35, '255,250,230'); } },
+  { id: 'volta', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); tCam(st, u, tP(Q, 0.8, 1.2, 5.0), tP(Q, 0.6, 1.1, 4.4), tP(Q, 0.2, 0.6, 1.6), tP(Q, 0.2, 0.6, 1.6), 42, 0); st.dof(10, tP(Q, 0.2, 0.9, 1.6));
     tmPerson(st, 1, 'mae', tP(Q, 0.2, -0.55, 1.6), 1.65, { e: 'closed', m: tTalk('im_mae', t, 'wavy'), a: [100, 100] }); } },
   // ---------------- the twist
   { id: 'rewind', fn(t: number, u: number, s: Scene, st: tmS) { st.light('store'); const back = 1 - tC((t - s.t0) / (s.t1 - s.t0)); mtHospCam(st, back); mtBody(st); tmPerson(st, 1, 'med', tP(H, 1.4, 0, -1.8), 1.75, { e: 'angry', m: 'open', a: [110, 110] });
@@ -267,15 +267,15 @@ CT.shots([
   { id: 'truth', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); tCam(st, u, tP(Q, 2.2, 2.6, 5.4), tP(Q, 1.6, 2.2, 4.4), tP(Q, 0, 0.4, 1.5), tP(Q, 0, 0.5, 1.5), 44, 0); const pump = Math.sin(t * 12) > 0;
     tLie(st, 'tucoe', tP(Q, 0, 0.25, 1.5), 1.9, { e: 'closed', m: 'flat' }); tmPerson(st, 1, 'med', tP(Q, 0.9, 0, 1.0), 1.75, { e: 'angry', m: 'open', a: pump ? [130, 130] : [110, 110] }); tmPerson(st, 2, 'mae', tP(Q, -1.2, 0, 2.2), 1.65, { e: 'closed', m: 'wavy', a: [120, 120] });
     tmPerson(st, 3, 'biel', tP(Q, -2.4, 0, 0.6), 1.55, { e: 'wide', m: 'o' }); tHud(st, '1', '14:31'); tSign(st, 'q4', 'MENOS DE 4 MINUTOS', tP(Q, 0, 2.7, 0), 2.8, '#f6c744', INK, tK(s, 'q')); } },
-  { id: 'pulse', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); tCam(st, u, tP(Q, 1.6, 1.6, 2.6), tP(Q, 1.4, 1.6, 2.2), tP(Q, 0.9, 1.5, 1.0), tP(Q, 0.9, 1.5, 1.0), 34, 0, [t, s.t0 + 0.2, 0.05]);
+  { id: 'pulse', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); tCam(st, u, tP(Q, 1.8, 1.5, 4.0), tP(Q, 1.6, 1.5, 3.6), tP(Q, 0.6, 1.2, 1.0), tP(Q, 0.6, 1.2, 1.0), 42, 0, [t, s.t0 + 0.2, 0.05]);
     tmPerson(st, 1, 'med', tP(Q, 0.9, 0, 1.0), 1.75, { e: 'wide', m: tTalk('im_med', t, 'grin'), a: [160, 40] }); tPic(st, 'ecgG' + Math.floor(t * 6) % 6, tP(Q, -0.6, 1.4, 1.2), 1.1, 640, 360, (g) => tEcg(g, (Math.floor(t * 6) % 6) / 6, false, '64')); } },
-  { id: 'wakeup', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); const o = tK(s, 'o'); tCam(st, u, tP(Q, 0.2, 1.4, 3.0), tP(Q, 0.1, 1.2, 2.6), tP(Q, 0, 0.4, 1.5), tP(Q, 0, 0.4, 1.5), 40, 0);
-    tLie(st, 'tucoe', tP(Q, 0, 0.25, 1.5), 1.9, { e: t > o ? 'half' : 'closed', m: 'flat' }); tmPerson(st, 2, 'mae', tP(Q, -1.0, 0, 2.0), 1.65, { e: 'closed', m: 'wavy', a: [120, 100] }); tFlash(st, tBurst(t, tK(s, 's'), 0.35) * 0.7, '200,230,255'); } },
-  { id: 'ouvi', fn(t: number, u: number, s: Scene, st: tmS) { st.light('golden', { view: [0, -1] }); tCam(st, u, tP(Q, 0.3, 0.9, 2.6), tP(Q, 0.2, 0.9, 2.3), tP(Q, 0, 0.4, 1.5), tP(Q, 0, 0.4, 1.5), 32, 0); st.dof(10, tP(Q, 0, 0.4, 1.5));
-    tLie(st, 'tucoe', tP(Q, 0, 0.25, 1.5), 1.9, { e: 'half', m: tTalk('im_tuco', t, 'smile') }); tmPerson(st, 2, 'mae', tP(Q, -0.9, 0, 1.9), 1.65, { e: 'closed', m: 'grin', a: [120, 100] }); } },
+  { id: 'wakeup', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0, -1] }); const o = tK(s, 'o'); tCam(st, u, tP(Q, 0.6, 2.6, 4.6), tP(Q, 0.4, 2.3, 4.0), tP(Q, -0.3, 0.4, 1.6), tP(Q, -0.3, 0.4, 1.6), 44, 0);
+    tLie(st, 'tucoe', tP(Q, 0, 0.25, 1.5), 1.9, { e: t > o ? 'half' : 'closed', m: 'flat' }); tmPerson(st, 2, 'mae', tP(Q, -1.3, 0, 0.9), 1.65, { e: 'closed', m: 'wavy', a: [120, 100] }); tFlash(st, tBurst(t, tK(s, 's'), 0.35) * 0.7, '200,230,255'); } },
+  { id: 'ouvi', fn(t: number, u: number, s: Scene, st: tmS) { st.light('golden', { view: [0, -1] }); tCam(st, u, tP(Q, 0.4, 1.8, 3.8), tP(Q, 0.3, 1.7, 3.4), tP(Q, -0.2, 0.4, 1.6), tP(Q, -0.2, 0.4, 1.6), 40, 0); st.dof(10, tP(Q, 0, 0.4, 1.5));
+    tLie(st, 'tucoe', tP(Q, 0, 0.25, 1.5), 1.9, { e: 'half', m: tTalk('im_tuco', t, 'smile') }); tmPerson(st, 2, 'mae', tP(Q, -1.3, 0, 0.9), 1.65, { e: 'closed', m: 'grin', a: [120, 100] }); } },
   // ---------------- after
   { id: 'after', fn(t: number, u: number, s: Scene, st: tmS) { st.light('golden', { view: [0, -1] }); tCam(st, u, tP(H, 2, 1.6, 2), tP(H, 1.6, 1.6, 1.4), tP(H, 0, 1.0, -2), tP(H, 0, 1.0, -2), 44, 0);
-    tmPerson(st, 1, 'tucoe', tP(H, 0.4, 0.5, -1.6), 1.6, { e: 'dot', m: 'smile', a: [10, 10] }); tSign(st, 'eqm', 'EXPERIÊNCIA DE QUASE-MORTE', tP(H, 0, 2.6, -3.2), 3.2, '#fbf7ef', INK, s.t0 + 0.6); } },
+    tmPerson(st, 1, 'tucoe', tP(H, 1.2, 0, -1.2), 1.6, { e: 'dot', m: 'smile', a: [10, 10] }); tSign(st, 'eqm', 'EXPERIÊNCIA DE QUASE-MORTE', tP(H, 0, 2.6, -3.2), 3.2, '#fbf7ef', INK, s.t0 + 0.6); } },
   { id: 'sunday', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0.3, -1] }); tCam(st, u, tP(K, 0.3, 1.6, 2.2), tP(K, 0.5, 1.6, 1.6), tP(K, 0.3, 1.0, -1.8), tP(K, 0.3, 1.0, -1.8), 44, 0); st.dof(5, tP(K, 0.3, 1, -1.8));
     tmPerson(st, 1, 'tuco', tP(K, -0.6, 0, -1.0), 1.6, { e: 'closed', m: 'grin', a: [70, 20] }); tmPerson(st, 2, 'vovo', tP(K, 1.3, 0, -1.0), 1.45, { e: 'closed', m: 'grin', a: [20, 60] }); tHud(st, '7', 'DOMINGO'); } },
   { id: 'biel2', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0.3, -1] }); tCam(st, u, tP(S, -1, 1.5, 6), tP(S, 0, 1.5, 5.6), tP(S, 0, 1.0, 0.5), tP(S, 0, 1.0, 0.5), 42, 0);
@@ -289,9 +289,18 @@ CT.shots([
     tSign(st, 'les', 'COMO VOCÊ TRATA AS PESSOAS', tP(S, 0.3, 3.0, 0.3), 4.6, '#f6c744', INK, s.t0 + (s.t1 - s.t0) * 0.6); } },
   { id: 'think', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0.3, -1] }); tCam(st, u, tP(RM, 0.4, 1.4, 2.2), tP(RM, 0.4, 1.4, 1.6), tP(RM, 0.4, 1.2, -1), tP(RM, 0.4, 1.2, -1), 40, 0); st.dof(8, tP(RM, 0.4, 1.2, -1));
     tmPerson(st, 1, 'tuco', tP(RM, 0.4, 0, -1), 1.6, { e: 'half', m: 'flat', a: [10, 80] }); tSign(st, 'vel', 'O QUE IAM CONTAR SOBRE VOCÊ?', tP(RM, 0.4, 2.2, -1.6), 2.8, '#fbf7ef', INK, s.t0 + 1); } },
+  { id: 'fila', fn(t: number, u: number, s: Scene, st: tmS) { tStudio(st, u); tPic(st, 'ppl10', tP(U, 0, 7, -2), 18, 1100, 320, (g) => tPeople(g, 10));
+    tSign(st, 'fl', 'FILA DO TRANSPLANTE', tP(U, 0, 11.4, -1.5), 11, '#fbf7ef', INK, s.t0 + 0.3); tSign(st, 'av', 'AVISE A SUA FAMÍLIA', tP(U, 0, 2.4, -1.2), 13, '#3aa05a', '#fff', tK(s, 'a')); } },
+  { id: 'limit', fn(t: number, u: number, s: Scene, st: tmS) { tStudio(st, u); tPic(st, 'brain8', tP(U, -5, 6, -2), 9, 600, 500, (g) => tBrain(g, 1));
+    tSign(st, 'np', 'NÃO É PROVA', tP(U, 5.5, 8, -1.5), 8, '#e0302a', '#fff', s.t0 + 0.6); tSign(st, 'ae', 'A CIÊNCIA AINDA ESTUDA', tP(U, 5.5, 4.2, -1.5), 9, '#f6c744', INK, tK(s, 'e')); } },
+  { id: 'oriente', fn(t: number, u: number, s: Scene, st: tmS) { tStudio(st, u); tPic(st, 'cyc' + Math.floor(t * 6) % 12, tP(U, 0, 6, -2), 11, 600, 600, (g) => tCycle(g, (Math.floor(t * 6) % 12) * 0.5236));
+    tSign(st, 'bu', 'BUDISMO', tP(U, -9, 9.6, -1.2), 6, '#f6c744', INK, s.t0 + 0.3); tSign(st, 'hi', 'HINDUÍSMO', tP(U, 9, 9.6, -1.2), 6, '#f29a4a', INK, s.t0 + 0.6); tSign(st, 'li', 'LIBERTAR DO CICLO', tP(U, 0, 1.6, -1.2), 11, '#fbf7ef', INK, s.t0 + (s.t1 - s.t0) * 0.55); } },
+  { id: 'today', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0.3, -1] }); tCam(st, u, tP(RM, 0.4, 1.4, 2.0), tP(RM, 0.4, 1.45, 1.5), tP(RM, 0.4, 1.3, -1), tP(RM, 0.4, 1.3, -1), 38, 0); st.dof(8, tP(RM, 0.4, 1.2, -1));
+    tmPerson(st, 1, 'tuco', tP(RM, 0.4, 0, -1), 1.6, { e: 'dot', m: 'grin', a: [10, 150] }); tPic(st, 'ph', tP(RM, 0.75, 1.55, -0.95), 0.22, 200, 360, (g) => { g.fillStyle = '#1e2350'; g.beginPath(); (g as any).roundRect(0, 0, 200, 360, 30); g.fill(); g.fillStyle = '#5ab0ff'; g.fillRect(16, 30, 168, 290); });
+    tSign(st, 'lv', 'LIGA PRA SUA VÓ', tP(RM, 0.4, 2.3, -1.6), 2.4, '#f6c744', INK, tK(s, 'v')); } },
   { id: 'samu', fn(t: number, u: number, s: Scene, st: tmS) { tStudio(st, u); tPic(st, 'samu' + Math.floor(t * 10) % 6, tP(U, 0, 6, -2), 15, 900, 500, (g) => tSamu(g, (Math.floor(t * 10) % 6) / 6));
     tSign(st, 'mc', 'MASSAGEM CARDÍACA SALVA VIDAS', tP(U, 0, 11, -1.5), 16, '#fbf7ef', INK, s.t0 + 0.3); } },
-  { id: 'ask', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, 0, 1.8, 5), tP(P, 0, 1.8, 4.2), tP(P, 0, 1.3, 0), tP(P, 0, 1.3, 0), 44, 0); mtWake(st, t, false);
+  { id: 'ask', fn(t: number, u: number, s: Scene, st: tmS) { st.light('lamp'); tCam(st, u, tP(P, 0, 1.8, 5), tP(P, 0, 1.8, 4.2), tP(P, 0, 1.3, 0), tP(P, 0, 1.3, 0), 44, 0); mtWake(st, t, false, false);
     tmPerson(st, 1, 'tuco', tP(P, 0, 0, 0.4), 1.6, { e: 'dot', m: 'grin', a: [10, 150] }); tSign(st, 'who', 'QUEM IA ESTAR LÁ?', tP(P, 0, 2.5, 0), 2.8, '#f6c744', INK, s.t0 + 1); } },
   { id: 'sub', fn(t: number, u: number, s: Scene, st: tmS) { st.light('day', { view: [0.3, -1] }); tCam(st, u, tP(S, 0, 1.6, 6), tP(S, 0, 1.6, 5), tP(S, 0, 1.2, 0.5), tP(S, 0, 1.2, 0.5), 42, 0);
     tmPerson(st, 1, 'tuco', tP(S, -1.2, 0, 0.5), 1.6, { e: 'dot', m: 'grin', a: [10, 120] }); const k = tC((t - s.t0 - 1.5) / 0.3); tPic(st, 'subb' + (k > 0.5 ? 1 : 0), tP(S, 1.0, 1.4, 0.6), 2.2, 900, 260, (g) => tSub(g, k)); } },

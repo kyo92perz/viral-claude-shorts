@@ -1,0 +1,1110 @@
+{
+ "style": "2.5d_cartoon",
+ "fps": 24,
+ "format": "16:9",
+ "renderScale": 0.6,
+ "captions": true,
+ "music": {
+  "bpm": 84,
+  "key": "D"
+ },
+ "notes": "IMAGINA SÓ: what if you could watch what happens after your death? Tuco (17) collapses in PE class; his blue spirit watches the hospital, the corridor, the wake, the burial, what science knows about the body and the brain, then the tunnel, the light, heaven, reincarnation and silence, until his mother calls him back: it was a cardiac arrest and he is resuscitated. HUD: day + moment. Shot list in tools/make-scenes.py.",
+ "scenes": [
+  {
+   "id": "hook",
+   "from": 0,
+   "type": "object",
+   "mood": "wonder",
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "v",
+     "at": 9,
+     "sfx": "shimmer",
+     "t": 2.823
+    }
+   ],
+   "title": " ",
+   "t0": 0,
+   "t1": 6.243
+  },
+  {
+   "id": "hook2",
+   "from": 19,
+   "type": "object",
+   "mood": "sad",
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 6.243,
+   "t1": 9.24
+  },
+  {
+   "id": "tease1",
+   "from": 28,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 9.24,
+   "t1": 11.415
+  },
+  {
+   "id": "tease2",
+   "from": 36,
+   "type": "object",
+   "mood": "sad",
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 11.415,
+   "t1": 13.44
+  },
+  {
+   "id": "tease3",
+   "from": 45,
+   "type": "object",
+   "mood": "wonder",
+   "ambience": [
+    "drone"
+   ],
+   "title": " ",
+   "t0": 13.44,
+   "t1": 17.441
+  },
+  {
+   "id": "title",
+   "from": 60,
+   "type": "object",
+   "mood": "epic",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "t",
+     "at": 62,
+     "sfx": "impact",
+     "t": 18.036
+    }
+   ],
+   "title": " ",
+   "t0": 17.441,
+   "t1": 25.372
+  },
+  {
+   "id": "court",
+   "from": 89,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.3,
+   "ambience": [
+    "crowd"
+   ],
+   "title": " ",
+   "t0": 25.372,
+   "t1": 29.491
+  },
+  {
+   "id": "fall",
+   "from": 100,
+   "type": "object",
+   "mood": "tense",
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "p",
+     "at": 105,
+     "sfx": "hit",
+     "t": 30.864
+    },
+    {
+     "id": "c",
+     "at": 109,
+     "dt": -0.3,
+     "sfx": "thud",
+     "t": 31.712
+    }
+   ],
+   "title": " ",
+   "t0": 29.491,
+   "t1": 32.658
+  },
+  {
+   "id": "rise",
+   "from": 110,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 32.658,
+   "t1": 36.908
+  },
+  {
+   "id": "heart",
+   "from": 120,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "k",
+     "at": 137,
+     "sfx": "tick",
+     "t": 42.357
+    }
+   ],
+   "title": " ",
+   "t0": 36.908,
+   "t1": 43.891
+  },
+  {
+   "id": "brain",
+   "from": 140,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "d",
+     "at": 151,
+     "sfx": "off",
+     "t": 47.535
+    },
+    {
+     "id": "l",
+     "at": 159,
+     "sfx": "pop",
+     "t": 50.045
+    }
+   ],
+   "title": " ",
+   "t0": 43.891,
+   "t1": 52.528
+  },
+  {
+   "id": "spike",
+   "from": 165,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "s",
+     "at": 197,
+     "sfx": "shimmer",
+     "t": 62.443
+    }
+   ],
+   "title": " ",
+   "t0": 52.528,
+   "t1": 66.458
+  },
+  {
+   "id": "nde",
+   "from": 208,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "t",
+     "at": 222,
+     "sfx": "pop",
+     "t": 71.064
+    },
+    {
+     "id": "l",
+     "at": 224,
+     "sfx": "pop",
+     "t": 71.51
+    },
+    {
+     "id": "f",
+     "at": 226,
+     "sfx": "pop",
+     "t": 71.856
+    }
+   ],
+   "title": " ",
+   "t0": 66.458,
+   "t1": 73.966
+  },
+  {
+   "id": "clock",
+   "from": 231,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "m",
+     "at": 239,
+     "sfx": "tick",
+     "t": 76.066
+    }
+   ],
+   "title": " ",
+   "t0": 73.966,
+   "t1": 84.057
+  },
+  {
+   "id": "film",
+   "from": 261,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "a",
+     "at": 270,
+     "sfx": "pop",
+     "t": 86.68
+    },
+    {
+     "id": "v",
+     "at": 273,
+     "sfx": "pop",
+     "t": 87.733
+    },
+    {
+     "id": "b",
+     "at": 278,
+     "sfx": "pop",
+     "t": 88.638
+    }
+   ],
+   "title": " ",
+   "t0": 84.057,
+   "t1": 90.144
+  },
+  {
+   "id": "cpr",
+   "from": 281,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "c",
+     "at": 291,
+     "sfx": "boom",
+     "t": 93.211
+    },
+    {
+     "id": "d",
+     "at": 292,
+     "sfx": "boom",
+     "t": 93.581
+    }
+   ],
+   "title": " ",
+   "t0": 90.144,
+   "t1": 94.318
+  },
+  {
+   "id": "ceiling",
+   "from": 295,
+   "type": "object",
+   "mood": "sad",
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 94.318,
+   "t1": 97.242
+  },
+  {
+   "id": "obito",
+   "from": 306,
+   "type": "object",
+   "mood": "silence",
+   "delay": -0.3,
+   "title": " ",
+   "t0": 97.242,
+   "t1": 100.9
+  },
+  {
+   "id": "hear",
+   "from": 314,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.3,
+   "keys": [
+    {
+     "id": "o",
+     "at": 324,
+     "sfx": "pop",
+     "t": 103.711
+    },
+    {
+     "id": "c",
+     "at": 335,
+     "sfx": "pop",
+     "t": 106.862
+    }
+   ],
+   "title": " ",
+   "t0": 100.9,
+   "t1": 112.842
+  },
+  {
+   "id": "speak",
+   "from": 351,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 112.842,
+   "t1": 118.633
+  },
+  {
+   "id": "run",
+   "from": 369,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "steps"
+   ],
+   "title": " ",
+   "t0": 118.633,
+   "t1": 122.815
+  },
+  {
+   "id": "mae",
+   "from": 381,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 122.815,
+   "t1": 126.623
+  },
+  {
+   "id": "grita",
+   "from": 391,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 126.623,
+   "t1": 132.224
+  },
+  {
+   "id": "pass",
+   "from": 400,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "p",
+     "at": 418,
+     "sfx": "shimmer",
+     "t": 137.424
+    }
+   ],
+   "title": " ",
+   "t0": 132.224,
+   "t1": 139.972
+  },
+  {
+   "id": "wake",
+   "from": 424,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.4,
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "c",
+     "at": 437,
+     "sfx": "pop",
+     "t": 143.803
+    }
+   ],
+   "title": " ",
+   "t0": 139.972,
+   "t1": 148.345
+  },
+  {
+   "id": "guests",
+   "from": 452,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "m",
+     "at": 461,
+     "sfx": "pop",
+     "t": 151.268
+    },
+    {
+     "id": "v",
+     "at": 474,
+     "sfx": "pop",
+     "t": 154.922
+    }
+   ],
+   "title": " ",
+   "t0": 148.345,
+   "t1": 157.456
+  },
+  {
+   "id": "biel",
+   "from": 481,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 157.456,
+   "t1": 163.913
+  },
+  {
+   "id": "notice",
+   "from": 496,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "x",
+     "at": 516,
+     "sfx": "hit",
+     "t": 169.397
+    },
+    {
+     "id": "h",
+     "at": 526,
+     "sfx": "shimmer",
+     "t": 172.113
+    }
+   ],
+   "title": " ",
+   "t0": 163.913,
+   "t1": 175.307
+  },
+  {
+   "id": "laugh",
+   "from": 535,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "crowd"
+   ],
+   "title": " ",
+   "t0": 175.307,
+   "t1": 184.364
+  },
+  {
+   "id": "dad",
+   "from": 564,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 184.364,
+   "t1": 190.605
+  },
+  {
+   "id": "paitalk",
+   "from": 587,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 190.605,
+   "t1": 200.052
+  },
+  {
+   "id": "tucopai",
+   "from": 608,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 200.052,
+   "t1": 203.149
+  },
+  {
+   "id": "vo",
+   "from": 615,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 203.149,
+   "t1": 209.784
+  },
+  {
+   "id": "tucovo",
+   "from": 634,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 209.784,
+   "t1": 213.718
+  },
+  {
+   "id": "burial",
+   "from": 645,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.4,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 213.718,
+   "t1": 219.219
+  },
+  {
+   "id": "stone",
+   "from": 660,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "keys": [
+    {
+     "id": "d",
+     "at": 679,
+     "sfx": "shimmer",
+     "t": 223.487
+    }
+   ],
+   "title": " ",
+   "t0": 219.219,
+   "t1": 228.575
+  },
+  {
+   "id": "question",
+   "from": 693,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "ambience": [
+    "wind"
+   ],
+   "title": " ",
+   "t0": 228.575,
+   "t1": 235.288
+  },
+  {
+   "id": "rigor",
+   "from": 717,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.3,
+   "title": " ",
+   "t0": 235.288,
+   "t1": 245.937
+  },
+  {
+   "id": "myth",
+   "from": 748,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "m",
+     "at": 765,
+     "sfx": "impact",
+     "t": 250.64
+    }
+   ],
+   "title": " ",
+   "t0": 245.937,
+   "t1": 255.242
+  },
+  {
+   "id": "donor",
+   "from": 781,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "d",
+     "at": 791,
+     "sfx": "pop",
+     "t": 258.218
+    },
+    {
+     "id": "c",
+     "at": 802,
+     "sfx": "heart",
+     "t": 261.648
+    }
+   ],
+   "title": " ",
+   "t0": 255.242,
+   "t1": 266.035
+  },
+  {
+   "id": "fila",
+   "from": 813,
+   "type": "object",
+   "mood": "calm",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "a",
+     "at": 843,
+     "sfx": "pop",
+     "t": 274.889
+    }
+   ],
+   "title": " ",
+   "t0": 266.035,
+   "t1": 277.173
+  },
+  {
+   "id": "where",
+   "from": 849,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.4,
+   "ambience": [
+    "drone"
+   ],
+   "title": " ",
+   "t0": 277.173,
+   "t1": 284.746
+  },
+  {
+   "id": "tunnel",
+   "from": 872,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "t",
+     "at": 887,
+     "sfx": "whoosh",
+     "t": 290.496
+    },
+    {
+     "id": "l",
+     "at": 889,
+     "sfx": "shimmer",
+     "t": 291.075
+    }
+   ],
+   "title": " ",
+   "t0": 284.746,
+   "t1": 295.052
+  },
+  {
+   "id": "kin",
+   "from": 901,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.2,
+   "ambience": [
+    "drone"
+   ],
+   "title": " ",
+   "t0": 295.052,
+   "t1": 304.111
+  },
+  {
+   "id": "aware",
+   "from": 927,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "q",
+     "at": 946,
+     "sfx": "pop",
+     "t": 310.748
+    }
+   ],
+   "title": " ",
+   "t0": 304.111,
+   "t1": 316.105
+  },
+  {
+   "id": "limit",
+   "from": 960,
+   "type": "object",
+   "mood": "curious",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "e",
+     "at": 986,
+     "sfx": "pop",
+     "t": 324.297
+    }
+   ],
+   "title": " ",
+   "t0": 316.105,
+   "t1": 325.612
+  },
+  {
+   "id": "heaven",
+   "from": 988,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.3,
+   "keys": [
+    {
+     "id": "c",
+     "at": 1007,
+     "sfx": "shimmer",
+     "t": 331.214
+    }
+   ],
+   "title": " ",
+   "t0": 325.612,
+   "t1": 332.895
+  },
+  {
+   "id": "reinc",
+   "from": 1012,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.2,
+   "keys": [
+    {
+     "id": "r",
+     "at": 1034,
+     "sfx": "pop",
+     "t": 339.694
+    }
+   ],
+   "title": " ",
+   "t0": 332.895,
+   "t1": 341.026
+  },
+  {
+   "id": "oriente",
+   "from": 1037,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 341.026,
+   "t1": 348.01
+  },
+  {
+   "id": "silence",
+   "from": 1058,
+   "type": "object",
+   "mood": "silence",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 348.01,
+   "t1": 354.105
+  },
+  {
+   "id": "nobody",
+   "from": 1078,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 354.105,
+   "t1": 363.047
+  },
+  {
+   "id": "light",
+   "from": 1104,
+   "type": "object",
+   "mood": "wonder",
+   "delay": -0.3,
+   "ambience": [
+    "drone"
+   ],
+   "keys": [
+    {
+     "id": "p",
+     "at": 1118,
+     "sfx": "shimmer",
+     "t": 366.865
+    },
+    {
+     "id": "v",
+     "at": 1125,
+     "sfx": "sting",
+     "t": 368.675
+    }
+   ],
+   "title": " ",
+   "t0": 363.047,
+   "t1": 370.193
+  },
+  {
+   "id": "volta",
+   "from": 1129,
+   "type": "object",
+   "mood": "sad",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 370.193,
+   "t1": 373.366
+  },
+  {
+   "id": "rewind",
+   "from": 1135,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.3,
+   "title": " ",
+   "t0": 373.366,
+   "t1": 377.385
+  },
+  {
+   "id": "truth",
+   "from": 1147,
+   "type": "object",
+   "mood": "tense",
+   "delay": -0.2,
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "q",
+     "at": 1174,
+     "sfx": "tick",
+     "t": 384.726
+    }
+   ],
+   "title": " ",
+   "t0": 377.385,
+   "t1": 388.242
+  },
+  {
+   "id": "pulse",
+   "from": 1182,
+   "type": "object",
+   "mood": "triumphant",
+   "delay": -0.2,
+   "ambience": [
+    "crowd"
+   ],
+   "title": " ",
+   "t0": 388.242,
+   "t1": 392.107
+  },
+  {
+   "id": "wakeup",
+   "from": 1187,
+   "type": "object",
+   "mood": "triumphant",
+   "delay": -0.2,
+   "ambience": [
+    "crowd"
+   ],
+   "keys": [
+    {
+     "id": "s",
+     "at": 1188,
+     "sfx": "boom",
+     "t": 392.474
+    },
+    {
+     "id": "o",
+     "at": 1196,
+     "sfx": "shimmer",
+     "t": 394.388
+    }
+   ],
+   "title": " ",
+   "t0": 392.107,
+   "t1": 398.91
+  },
+  {
+   "id": "ouvi",
+   "from": 1212,
+   "type": "object",
+   "mood": "triumphant",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 398.91,
+   "t1": 401.096
+  },
+  {
+   "id": "after",
+   "from": 1216,
+   "type": "object",
+   "mood": "calm",
+   "delay": -0.4,
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 401.096,
+   "t1": 406.904
+  },
+  {
+   "id": "sunday",
+   "from": 1233,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 406.904,
+   "t1": 409.837
+  },
+  {
+   "id": "biel2",
+   "from": 1242,
+   "type": "object",
+   "mood": "playful",
+   "keys": [
+    {
+     "id": "o",
+     "at": 1250,
+     "dt": -0.1,
+     "sfx": "pop",
+     "t": 411.888
+    }
+   ],
+   "title": " ",
+   "t0": 409.837,
+   "t1": 412.835
+  },
+  {
+   "id": "mina2",
+   "from": 1252,
+   "type": "object",
+   "mood": "playful",
+   "title": " ",
+   "t0": 412.835,
+   "t1": 415.689
+  },
+  {
+   "id": "lesson",
+   "from": 1260,
+   "type": "object",
+   "mood": "triumphant",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 415.689,
+   "t1": 423.449
+  },
+  {
+   "id": "think",
+   "from": 1287,
+   "type": "object",
+   "mood": "calm",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "title": " ",
+   "t0": 423.449,
+   "t1": 432.823
+  },
+  {
+   "id": "today",
+   "from": 1318,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "ambience": [
+    "room"
+   ],
+   "keys": [
+    {
+     "id": "v",
+     "at": 1339,
+     "sfx": "pop",
+     "t": 439.544
+    }
+   ],
+   "title": " ",
+   "t0": 432.823,
+   "t1": 442.55
+  },
+  {
+   "id": "samu",
+   "from": 1349,
+   "type": "object",
+   "mood": "calm",
+   "delay": -0.3,
+   "title": " ",
+   "t0": 442.55,
+   "t1": 452.936
+  },
+  {
+   "id": "ask",
+   "from": 1380,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.3,
+   "title": " ",
+   "t0": 452.936,
+   "t1": 461.419
+  },
+  {
+   "id": "sub",
+   "from": 1408,
+   "type": "object",
+   "mood": "playful",
+   "delay": -0.2,
+   "title": " ",
+   "t0": 461.419,
+   "t1": 483.278
+  }
+ ],
+ "duration": 483.278
+}

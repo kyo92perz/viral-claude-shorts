@@ -1,0 +1,74 @@
+# Storyboard: imagina-morte (2.5d_cartoon)
+
+![storyboard](storyboard.png)
+
+| panel | scene | t (s) | type | title | stat |
+|---|---|---|---|---|---|
+| 1 | hook | 3.87 | object |   |  |
+| 2 | hook2 | 8.1 | object |   |  |
+| 3 | tease1 | 10.59 | object |   |  |
+| 4 | tease2 | 12.67 | object |   |  |
+| 5 | tease3 | 15.92 | object |   |  |
+| 6 | title | 22.36 | object |   |  |
+| 7 | court | 27.93 | object |   |  |
+| 8 | fall | 31.45 | object |   |  |
+| 9 | rise | 35.29 | object |   |  |
+| 10 | heart | 41.24 | object |   |  |
+| 11 | brain | 49.25 | object |   |  |
+| 12 | spike | 61.16 | object |   |  |
+| 13 | nde | 71.11 | object |   |  |
+| 14 | clock | 80.22 | object |   |  |
+| 15 | film | 87.83 | object |   |  |
+| 16 | cpr | 92.73 | object |   |  |
+| 17 | ceiling | 96.13 | object |   |  |
+| 18 | obito | 99.51 | object |   |  |
+| 19 | hear | 108.3 | object |   |  |
+| 20 | speak | 116.43 | object |   |  |
+| 21 | run | 121.23 | object |   |  |
+| 22 | mae | 125.18 | object |   |  |
+| 23 | grita | 130.1 | object |   |  |
+| 24 | pass | 137.03 | object |   |  |
+| 25 | wake | 145.16 | object |   |  |
+| 26 | guests | 153.99 | object |   |  |
+| 27 | biel | 161.46 | object |   |  |
+| 28 | notice | 170.98 | object |   |  |
+| 29 | laugh | 180.92 | object |   |  |
+| 30 | dad | 188.23 | object |   |  |
+| 31 | paitalk | 196.46 | object |   |  |
+| 32 | tucopai | 201.97 | object |   |  |
+| 33 | vo | 207.26 | object |   |  |
+| 34 | tucovo | 212.22 | object |   |  |
+| 35 | burial | 217.13 | object |   |  |
+| 36 | stone | 225.02 | object |   |  |
+| 37 | question | 232.74 | object |   |  |
+| 38 | rigor | 241.89 | object |   |  |
+| 39 | myth | 251.71 | object |   |  |
+| 40 | donor | 261.93 | object |   |  |
+| 41 | fila | 272.94 | object |   |  |
+| 42 | where | 281.87 | object |   |  |
+| 43 | tunnel | 291.14 | object |   |  |
+| 44 | kin | 300.67 | object |   |  |
+| 45 | aware | 311.55 | object |   |  |
+| 46 | limit | 322 | object |   |  |
+| 47 | heaven | 330.13 | object |   |  |
+| 48 | reinc | 337.94 | object |   |  |
+| 49 | oriente | 345.36 | object |   |  |
+| 50 | silence | 351.79 | object |   |  |
+| 51 | nobody | 359.65 | object |   |  |
+| 52 | light | 367.48 | object |   |  |
+| 53 | volta | 372.16 | object |   |  |
+| 54 | rewind | 375.86 | object |   |  |
+| 55 | truth | 384.12 | object |   |  |
+| 56 | pulse | 390.64 | object |   |  |
+| 57 | wakeup | 396.32 | object |   |  |
+| 58 | ouvi | 400.27 | object |   |  |
+| 59 | after | 404.7 | object |   |  |
+| 60 | sunday | 408.72 | object |   |  |
+| 61 | biel2 | 411.7 | object |   |  |
+| 62 | mina2 | 414.6 | object |   |  |
+| 63 | lesson | 420.5 | object |   |  |
+| 64 | think | 429.26 | object |   |  |
+| 65 | today | 438.85 | object |   |  |
+| 66 | samu | 448.99 | object |   |  |
+| 67 | ask | 458.2 | object |   |  |
+| 68 | sub | 474.97 | object |   |  |

@@ -1,0 +1,432 @@
+{
+ "duration": 483.278,
+ "lines": [
+  {
+   "id": "a01",
+   "who": "im_narr",
+   "text": "Imagina só: você morre. E, de repente, você tá flutuando no teto, olhando pro seu próprio corpo lá embaixo. Você vê tudo. Ouve tudo. Mas ninguém te vê.",
+   "t0": 0.3,
+   "t1": 8.64
+  },
+  {
+   "id": "a02",
+   "who": "im_narr",
+   "text": "Você vai ver a sua família no velório. Vai ver o que acontece com o seu corpo. E vai descobrir o que tem do outro lado, se é que tem alguma coisa.",
+   "t0": 9.44,
+   "t1": 16.841
+  },
+  {
+   "id": "a03",
+   "who": "im_narr",
+   "text": "E tudo o que a ciência sabe sobre a morte tá aqui. Fica até o fim, porque a última parte vai mudar o jeito que você olha pra hoje.",
+   "t0": 17.641,
+   "t1": 24.672
+  },
+  {
+   "id": "b01",
+   "who": "im_narr",
+   "text": "Esse é o Tuco. Dezessete anos. Terça-feira, aula de educação física. Ele corre, ri, sente uma pontada no peito... e cai.",
+   "t0": 25.672,
+   "t1": 32.258
+  },
+  {
+   "id": "t01",
+   "who": "im_tuco",
+   "text": "Ué... por que eu tô vendo eu mesmo lá embaixo?",
+   "t0": 32.858,
+   "t1": 36.508
+  },
+  {
+   "id": "b02",
+   "who": "im_narr",
+   "text": "O coração do Tuco parou. Os médicos chamam isso de parada cardíaca. E a partir desse segundo, começa uma contagem.",
+   "t0": 37.108,
+   "t1": 43.491
+  },
+  {
+   "id": "c01",
+   "who": "im_narr",
+   "text": "Dez segundos depois, o cérebro fica sem oxigênio, e a pessoa desmaia. Mas o cérebro não desliga como uma lâmpada. Ele vai apagando aos poucos.",
+   "t0": 44.091,
+   "t1": 52.128
+  },
+  {
+   "id": "c02",
+   "who": "im_narr",
+   "text": "Em dois mil e vinte e três, cientistas de uma universidade americana mediram o cérebro de pacientes morrendo. E, em alguns deles, logo depois que o coração parou, o cérebro teve um pico de atividade. Como se estivesse acendendo tudo de uma vez.",
+   "t0": 52.728,
+   "t1": 65.858
+  },
+  {
+   "id": "c03",
+   "who": "im_narr",
+   "text": "Alguns cientistas acham que esse pico pode explicar as histórias de quem voltou: o túnel, a luz, a vida passando como um filme.",
+   "t0": 66.658,
+   "t1": 73.366
+  },
+  {
+   "id": "c04",
+   "who": "im_narr",
+   "text": "E o tempo é curto. Depois de uns quatro a seis minutos sem oxigênio, as células do cérebro começam a sofrer danos. Por isso, numa parada cardíaca, cada segundo conta.",
+   "t0": 74.166,
+   "t1": 83.457
+  },
+  {
+   "id": "t02",
+   "who": "im_tuco",
+   "text": "Tô vendo a minha vida inteira... o meu primeiro aniversário, a minha vó, o dia que eu caí da bicicleta...",
+   "t0": 84.257,
+   "t1": 89.544
+  },
+  {
+   "id": "d01",
+   "who": "im_narr",
+   "text": "No hospital, a equipe tenta de tudo. Massagem no peito. Choque. Mais uma vez. E o Tuco assiste do teto, como se fosse um filme.",
+   "t0": 90.344,
+   "t1": 96.942
+  },
+  {
+   "id": "m01",
+   "who": "im_med",
+   "text": "Hora do óbito: catorze e trinta e dois.",
+   "t0": 97.542,
+   "t1": 100.2
+  },
+  {
+   "id": "d02",
+   "who": "im_narr",
+   "text": "E aqui vem uma coisa que pouca gente sabe: a audição pode ser um dos últimos sentidos a ir embora. Um estudo canadense viu que o cérebro de pacientes inconscientes, perto da morte, ainda reagia a sons.",
+   "t0": 101.2,
+   "t1": 112.242
+  },
+  {
+   "id": "d03",
+   "who": "im_narr",
+   "text": "Então, se um dia você estiver do lado de alguém que tá partindo, fala. Ela pode estar ouvindo.",
+   "t0": 113.042,
+   "t1": 117.833
+  },
+  {
+   "id": "e01",
+   "who": "im_narr",
+   "text": "A mãe do Tuco chega correndo pelo corredor. Ela não sabe ainda.",
+   "t0": 118.833,
+   "t1": 122.415
+  },
+  {
+   "id": "ma01",
+   "who": "im_mae",
+   "text": "Cadê o meu filho? Cadê o Tuco? Alguém me fala!",
+   "t0": 123.015,
+   "t1": 126.223
+  },
+  {
+   "id": "t03",
+   "who": "im_tuco",
+   "text": "Mãe! Mãe, eu tô aqui! Mãe, olha pra mim!",
+   "t0": 126.823,
+   "t1": 131.624
+  },
+  {
+   "id": "e02",
+   "who": "im_narr",
+   "text": "Ela não olha. Ninguém olha. O Tuco grita, abraça, tenta segurar a mão dela. Mas a mão dele passa direto, como se fosse fumaça.",
+   "t0": 132.424,
+   "t1": 139.372
+  },
+  {
+   "id": "f01",
+   "who": "im_narr",
+   "text": "Dia dois. O velório. Na capela do bairro, tem flor, tem vela, tem café na garrafa térmica, e tem gente que o Tuco nem sabia que gostava dele.",
+   "t0": 140.372,
+   "t1": 147.945
+  },
+  {
+   "id": "f02",
+   "who": "im_narr",
+   "text": "O professor de matemática que vivia dando bronca. A menina da sala que ele nunca teve coragem de chamar pra conversar. O vizinho que reclamava da bola no portão.",
+   "t0": 148.545,
+   "t1": 157.056
+  },
+  {
+   "id": "k01",
+   "who": "im_biel",
+   "text": "Ele me emprestou o tênis na final do campeonato. Eu nunca devolvi. Nunca falei obrigado.",
+   "t0": 157.656,
+   "t1": 163.313
+  },
+  {
+   "id": "f03",
+   "who": "im_narr",
+   "text": "E é aí que o Tuco percebe uma coisa estranha: quase ninguém fala do que ele tinha. Ninguém fala do celular, do tênis caro, da nota da prova. Todo mundo fala de como ele fazia as pessoas se sentirem.",
+   "t0": 164.113,
+   "t1": 174.607
+  },
+  {
+   "id": "f04",
+   "who": "im_narr",
+   "text": "E o velório brasileiro tem uma coisa curiosa: no meio do choro, alguém conta uma história engraçada do falecido, e a sala inteira ri e chora ao mesmo tempo.",
+   "t0": 175.507,
+   "t1": 183.964
+  },
+  {
+   "id": "f05",
+   "who": "im_narr",
+   "text": "Mas no canto da sala, longe de todo mundo, tem uma pessoa que não chora na frente dos outros. O pai do Tuco.",
+   "t0": 184.564,
+   "t1": 190.205
+  },
+  {
+   "id": "p01",
+   "who": "im_pai",
+   "text": "Eu vivia mandando ele estudar mais, arrumar o quarto, largar o celular. Nunca falei que tinha orgulho dele. Nem uma vez.",
+   "t0": 190.805,
+   "t1": 199.252
+  },
+  {
+   "id": "t06",
+   "who": "im_tuco",
+   "text": "Pai... eu achava que você nem ligava.",
+   "t0": 200.252,
+   "t1": 202.349
+  },
+  {
+   "id": "v01",
+   "who": "im_vo",
+   "text": "Ele vinha aqui todo domingo só pra almoçar comigo. Só isso. E era a melhor parte da minha semana.",
+   "t0": 203.349,
+   "t1": 208.984
+  },
+  {
+   "id": "t04",
+   "who": "im_tuco",
+   "text": "Vó... eu nunca soube que eu era tão importante pra você.",
+   "t0": 209.984,
+   "t1": 213.118
+  },
+  {
+   "id": "g01",
+   "who": "im_narr",
+   "text": "Dia três. O enterro. O cemitério tá cheio, e chove fininho. O caixão desce devagar.",
+   "t0": 214.118,
+   "t1": 218.619
+  },
+  {
+   "id": "g03",
+   "who": "im_narr",
+   "text": "O Tuco olha a lápide. O nome dele, a data em que nasceu, a data de hoje. E um tracinho no meio. Esse tracinho é a vida inteira dele. Dezessete anos num tracinho.",
+   "t0": 219.419,
+   "t1": 227.775
+  },
+  {
+   "id": "g02",
+   "who": "im_narr",
+   "text": "E agora a pergunta que a humanidade faz há milhares de anos: o que acontece com o corpo? E o que acontece com você?",
+   "t0": 228.775,
+   "t1": 234.788
+  },
+  {
+   "id": "h01",
+   "who": "im_narr",
+   "text": "Primeiro, o corpo. A ciência sabe essa parte bem. Algumas horas depois da morte, os músculos endurecem, é a rigidez cadavérica. Depois de um ou dois dias, eles amolecem de novo.",
+   "t0": 235.588,
+   "t1": 245.537
+  },
+  {
+   "id": "h02",
+   "who": "im_narr",
+   "text": "E sabe aquela história de que o cabelo e a unha continuam crescendo depois da morte? É mito. O que acontece é que a pele seca e encolhe, e parece que eles cresceram.",
+   "t0": 246.137,
+   "t1": 254.642
+  },
+  {
+   "id": "h03",
+   "who": "im_narr",
+   "text": "E tem uma parte bonita: se a família autorizar a doação de órgãos, um único doador pode salvar várias vidas. O coração do Tuco poderia estar batendo no peito de outra pessoa.",
+   "t0": 255.442,
+   "t1": 265.235
+  },
+  {
+   "id": "h04",
+   "who": "im_narr",
+   "text": "No Brasil, dezenas de milhares de pessoas estão na fila esperando um transplante. E quem decide a doação é a família. Por isso, se você quer ser doador, o mais importante é avisar a sua família.",
+   "t0": 266.235,
+   "t1": 276.773
+  },
+  {
+   "id": "i01",
+   "who": "im_narr",
+   "text": "Agora, a parte que a ciência não consegue responder: e você? Pra onde vai aquilo que pensava, sentia e ria dentro do Tuco?",
+   "t0": 277.573,
+   "t1": 284.146
+  },
+  {
+   "id": "i02",
+   "who": "im_narr",
+   "text": "Pessoas que tiveram uma parada cardíaca e voltaram contam histórias parecidas no mundo inteiro. Um túnel. Uma luz forte, quente, que não machuca os olhos. Uma sensação de paz.",
+   "t0": 284.946,
+   "t1": 294.652
+  },
+  {
+   "id": "i04",
+   "who": "im_narr",
+   "text": "Muita gente conta também que o tempo parecia não existir. Que alguns minutos pareciam horas. E que viram parentes que já tinham morrido, esperando por elas.",
+   "t0": 295.252,
+   "t1": 303.511
+  },
+  {
+   "id": "i03",
+   "who": "im_narr",
+   "text": "Num estudo grande, publicado em dois mil e vinte e três, dos sobreviventes de parada cardíaca entrevistados, cerca de quatro em cada dez lembravam de alguma coisa do tempo em que estiveram inconscientes.",
+   "t0": 304.311,
+   "t1": 315.505
+  },
+  {
+   "id": "i05",
+   "who": "im_narr",
+   "text": "Mas atenção: isso não prova que existe vida depois da morte. Mostra que o cérebro, no limite, pode criar experiências muito reais. E a ciência ainda está estudando.",
+   "t0": 316.305,
+   "t1": 325.112
+  },
+  {
+   "id": "j01",
+   "who": "im_narr",
+   "text": "Para muitas religiões, essa luz é o começo de outra vida. Para o cristianismo, a alma segue para o céu, para perto de Deus.",
+   "t0": 325.912,
+   "t1": 332.495
+  },
+  {
+   "id": "j02",
+   "who": "im_narr",
+   "text": "No espiritismo, que é muito forte aqui no Brasil, o espírito continua vivo e pode voltar em outra vida, para aprender mais. É a reencarnação.",
+   "t0": 333.095,
+   "t1": 340.626
+  },
+  {
+   "id": "j05",
+   "who": "im_narr",
+   "text": "No budismo e no hinduísmo, também se fala em renascer muitas vezes. E o objetivo final é se libertar desse ciclo.",
+   "t0": 341.226,
+   "t1": 347.61
+  },
+  {
+   "id": "j03",
+   "who": "im_narr",
+   "text": "Para outras pessoas, a morte é como antes de você nascer: um silêncio sem dor, sem medo e sem tempo.",
+   "t0": 348.21,
+   "t1": 353.505
+  },
+  {
+   "id": "j04",
+   "who": "im_narr",
+   "text": "E a verdade é que ninguém voltou de lá pra contar com certeza. Cada pessoa escolhe no que acreditar. Mas todas essas respostas concordam numa coisa.",
+   "t0": 354.305,
+   "t1": 362.347
+  },
+  {
+   "id": "k02",
+   "who": "im_narr",
+   "text": "O Tuco está na frente da luz. Ela puxa ele, quente, calma. Ele dá um passo. E então ele escuta uma voz, lá de baixo.",
+   "t0": 363.347,
+   "t1": 369.593
+  },
+  {
+   "id": "ma02",
+   "who": "im_mae",
+   "text": "Volta, meu filho. Por favor. Volta.",
+   "t0": 370.393,
+   "t1": 372.666
+  },
+  {
+   "id": "l01",
+   "who": "im_narr",
+   "text": "Espera. Volta a fita. Lembra do hospital? Lembra da hora do óbito?",
+   "t0": 373.666,
+   "t1": 376.985
+  },
+  {
+   "id": "l02",
+   "who": "im_narr",
+   "text": "Na verdade, o médico nunca chegou a falar aquela frase. Tudo o que o Tuco viu depois, o velório, o enterro, a luz, aconteceu em menos de quatro minutos. Enquanto a equipe ainda estava tentando.",
+   "t0": 377.585,
+   "t1": 387.642
+  },
+  {
+   "id": "m02",
+   "who": "im_med",
+   "text": "Voltou! Temos pulso! Ele voltou!",
+   "t0": 388.442,
+   "t1": 391.307
+  },
+  {
+   "id": "l03",
+   "who": "im_narr",
+   "text": "Um choque. Um bip. Depois outro. E o Tuco abre os olhos, no chão da quadra, com a mãe chorando e segurando a mão dele.",
+   "t0": 392.307,
+   "t1": 398.31
+  },
+  {
+   "id": "t05",
+   "who": "im_tuco",
+   "text": "Mãe... eu ouvi você.",
+   "t0": 399.11,
+   "t1": 400.496
+  },
+  {
+   "id": "n01",
+   "who": "im_narr",
+   "text": "O Tuco teve o que os médicos chamam de experiência de quase-morte. E ele saiu dela diferente.",
+   "t0": 401.496,
+   "t1": 406.504
+  },
+  {
+   "id": "n02",
+   "who": "im_narr",
+   "text": "Naquele mesmo domingo, ele foi almoçar com a avó. Ligou pro Biel, que devolveu o tênis e falou obrigado. E chamou a menina da sala pra conversar.",
+   "t0": 407.104,
+   "t1": 415.089
+  },
+  {
+   "id": "n03",
+   "who": "im_narr",
+   "text": "Porque ele viu, do teto, a única coisa que ficou depois que ele foi embora: não foi o que ele tinha. Foi como ele tratou as pessoas.",
+   "t0": 415.889,
+   "t1": 422.649
+  },
+  {
+   "id": "n04",
+   "who": "im_narr",
+   "text": "Pensa nisso: se hoje fosse o seu velório, o que as pessoas iam contar sobre você? E será que tem alguém pra quem você ainda não falou o que precisava falar?",
+   "t0": 423.649,
+   "t1": 432.023
+  },
+  {
+   "id": "n05",
+   "who": "im_narr",
+   "text": "E a melhor parte: você não precisa quase morrer pra descobrir isso. Dá pra começar hoje. Manda aquela mensagem. Liga pra sua vó. Fala pro seu pai que você gosta dele.",
+   "t0": 433.023,
+   "t1": 442.05
+  },
+  {
+   "id": "o01",
+   "who": "im_narr",
+   "text": "Se a parada cardíaca acontecer na sua frente, saber massagem cardíaca pode salvar uma vida. No Brasil, liga cento e noventa e dois, o SAMU, e eles te ensinam pelo telefone.",
+   "t0": 442.85,
+   "t1": 452.436
+  },
+  {
+   "id": "z01",
+   "who": "im_narr",
+   "text": "E agora me fala aqui nos comentários: se você pudesse assistir o seu próprio velório, quem você acha que ia estar lá? E o que você queria ouvir?",
+   "t0": 453.236,
+   "t1": 461.019
+  },
+  {
+   "id": "z02",
+   "who": "im_narr",
+   "text": "E se você gostou, se inscreve, porque o próximo imagina só é ainda mais doido.",
+   "t0": 461.619,
+   "t1": 465.778
+  }
+ ]
+}

@@ -1,6 +1,6 @@
 {
  "lead": 0.3,
- "tail": 8.0,
+ "tail": 17.0,
  "lines": [
   {
    "id": "a01",
@@ -182,7 +182,7 @@
   {
    "id": "t04",
    "who": "im_tuco",
-   "text": "Vó... eu não sabia que era tão importante.",
+   "text": "Vó... eu nunca soube que eu era tão importante pra você.",
    "pause": 1.0,
    "emo": 0.7
   },
@@ -223,6 +223,12 @@
    "pause": 1.0
   },
   {
+   "id": "h04",
+   "who": "im_narr",
+   "text": "No Brasil, dezenas de milhares de pessoas estão na fila esperando um transplante. E quem decide a doação é a família. Por isso, se você quer ser doador, o mais importante é avisar a sua família.",
+   "pause": 0.8
+  },
+  {
    "id": "i01",
    "who": "im_narr",
    "text": "Agora, a parte que a ciência não consegue responder: e você? Pra onde vai aquilo que pensava, sentia e ria dentro do Tuco?",
@@ -247,6 +253,12 @@
    "pause": 0.8
   },
   {
+   "id": "i05",
+   "who": "im_narr",
+   "text": "Mas atenção: isso não prova que existe vida depois da morte. Mostra que o cérebro, no limite, pode criar experiências muito reais. E a ciência ainda está estudando.",
+   "pause": 0.8
+  },
+  {
    "id": "j01",
    "who": "im_narr",
    "text": "Para muitas religiões, essa luz é o começo de outra vida. Para o cristianismo, a alma segue para o céu, para perto de Deus.",
@@ -256,6 +268,12 @@
    "id": "j02",
    "who": "im_narr",
    "text": "No espiritismo, que é muito forte aqui no Brasil, o espírito continua vivo e pode voltar em outra vida, para aprender mais. É a reencarnação.",
+   "pause": 0.6
+  },
+  {
+   "id": "j05",
+   "who": "im_narr",
+   "text": "No budismo e no hinduísmo, também se fala em renascer muitas vezes. E o objetivo final é se libertar desse ciclo.",
    "pause": 0.6
   },
   {
@@ -338,6 +356,12 @@
    "who": "im_narr",
    "text": "Pensa nisso: se hoje fosse o seu velório, o que as pessoas iam contar sobre você? E será que tem alguém pra quem você ainda não falou o que precisava falar?",
    "pause": 1.0
+  },
+  {
+   "id": "n05",
+   "who": "im_narr",
+   "text": "E a melhor parte: você não precisa quase morrer pra descobrir isso. Dá pra começar hoje. Manda aquela mensagem. Liga pra sua vó. Fala pro seu pai que você gosta dele.",
+   "pause": 0.8
   },
   {
    "id": "o01",
